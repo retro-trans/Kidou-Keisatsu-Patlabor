@@ -1,0 +1,47 @@
+83_0000|Why, you...!!
+83_0001|Go!!
+83_0002|Don't mess with me!!
+83_0003|Take that!!
+83_0004|Hyaaah!!
+83_0005|You bastard!!
+83_0006|Damn you!!
+83_0007|Eat this! Take that!!
+83_0008|Drop dead!!
+83_0009|Meet your maker!!!
+83_0010|Waaah!!
+83_0011|Eeeek!!
+83_0012|Ugh!!
+83_0013|Gwoooh!!
+83_0014|Dwaaah!!
+83_0015|Gah!!
+83_0016|Here it comes, Noa!!
+83_0017|Here it comes, Ohta!!
+83_0018|...
+83_0019|
+83_0020|Ah! I'm out of ammo!!
+83_0021|Ugh! Out of ammo!!
+83_0022|I don't have enough battery!!
+83_0023|There's not enough battery, dammit!!
+83_0024|No good! It won't move!!
+83_0025|Tch! It won't budge!!
+83_0026|Mission complete!
+83_0027|I can't move anymore...
+83_0028|I can't fight any longer!
+83_0029|The battery's dead! Ohh...
+83_0030|The battery's run dry?! Damn it all...
+83_0031|Let's go, Noa!\nRoger, Asuma!!
+83_0032|Here we go, Ohta!!\nAll riiight!
+83_0033|You've gotta get closer!
+83_0034|You need to get closer!
+83_0035|Let's not fool around.
+83_0036|Grr. I want to shoot it.
+83_0311|Who'd have thought a building like this was still standing in Tokyo?
+83_0312|It's what's left of a land flipper's dream. Nowadays nobody even knows the owner's name or where they went.
+83_0313|What a waste.
+83_0314|That's why we're putting it to use for them.
+83_0315|Haha. Guess so.
+84_0713|Mission complete!
+84_0714|I can't move anymore...
+84_0715|I can't fight any longer!
+84_0716|The battery's dead! Ohh...
+84_0717|The battery's run dry?! Damn it all...

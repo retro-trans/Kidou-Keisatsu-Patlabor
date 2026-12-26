@@ -1,0 +1,85 @@
+84_0362|There's something I want you all to hear.
+84_0363|Did something happen?
+84_0364|The drum bombs used in the Kaneda case. It's been confirmed that they were the ones stolen from Zone 13.
+84_0365|What?!
+84_0366|I'm pretty sure Ms. Sawami helped us out the first time we met her.
+84_0367|When the pigs got loose, yes.
+84_0368|To think she had a grudge against Kaneda...
+84_0369|Ohta. Do you think that's really true?
+84_0370|What do you mean? Spit it out, Yamazaki.
+84_0371|...She went out of her way to cause that huge commotion and steal the bombs. If the only reason was a grudge, then it seems really...
+84_0372|Really weird. Right.
+84_0373|Whoops, hold on a moment.
+84_0374|Hey, Gotoh. Sorry to bother you when you're busy. Figured I'd better tell you first.
+84_0375|Did one of mine mess something up again?
+84_0376|Nah, it's not that. Looks like we've got some dojo challengers here.
+84_0377|Huh?
+84_0378|We demand a match! We hereby request a duel with the Labors of Special Vehicles Section 2!
+84_0379|Whaaat?!
+84_0380|What the hell do you think you're doing?! If this is a joke, you'll be sorry!
+84_0381|So you're the dojo challengers. How commendable of you.
+84_0382|C-Captain...
+84_0383|Well, well. We are honored that the captain himself has come out to meet us. Now then, will you accept our challenge?
+84_0384|Hmm. Luckily, I mean, unluckily, Shinobu's team is away on assignment today. The section chief's out, too. What do you say, Sakaki?
+84_0385|Sakaki:\nHeh... I don't know a thing about it.
+84_0386|Just out of curiosity, why did you choose us as your opponents?
+84_0387|We, the Firearms, owing to an absolutely incredible run of bad luck, have lost three straight matches to the BB Gang. And we heard that the other day, the BB Gang lost to Section 2.
+84_0388|What are they talking about? The Firearms? The BB Gang?
+84_0389|They must mean the group that was playing war in Okutama a while ago.
+84_0390|Oh. The people who were playing survival games in Labors.
+84_0391|In other words, if we beat Section 2, it'll prove the truth: that we're stronger than the BB Gang! After all, Section 2 is renowned for both its skill and its reputation!
+84_0392|Ohh! Well said! Good man!
+84_0393|If you accept, then by all means, we'd like a match with Division 1.
+84_0394|Wh-what?!
+84_0395|I see, so that's what this is about. Oh, I guess I shouldn't be agreeing with you.{FD}Division 1 is presently away on assignment.{FD}Therefore, we of Division 2 shall be your opponents.
+84_0396|Huh? Division 2? Hey, what do we do?
+84_0397|Division 2's a bunch of washouts.
+84_0398|What's the point of beating them?
+84_0399|What was that?! Don't think you're leaving here alive, you bastards!
+84_0400|O-Ohta! Calm down, calm down!
+84_0401|I've got a bad feeling about this...
+84_0402|Me too...
+84_0403|Izumi, Ohta. Either one of you is fine. Go take them on.
+84_0404|Whaaat?! Are you serious?!
+84_0405|It's not worth sending out both units. Besides, if they lose three against one, they won't be back. It'll be a piece of cake.
+84_0406|Sakaki:\nHaha! Piece of cake, huh? This oughta be a good show.
+84_0407|Hurry up and get rid of them. I'll cheer you on.
+84_0408|Ugh. At a time like this...
+84_0409|The captain does get carried away with a joke sometimes.
+84_0410|Waah! You're acting like it's not your problem!
+84_0411|Lost your nerve? If you won't come to us, we'll come to you!
+84_0412|Finish this quickly, Ohta. Honestly, Captain Gotoh and his jokes...
+84_0413|Leave it to me, Sergeant! I can do this before breakfast. No, before lunch!
+84_0414|All that fighting spirit is exactly what worries me.
+84_0415|A worthy opponent! I'll go first! Here I come!
+84_0416|Damn. You're stronger than I thought.
+84_0417|Hey. I'm up next.
+84_0418|What? You're allowed to switch members?
+84_0419|Damn. This one's stronger than I thought!
+84_0420|All right, I'm going in!
+84_0421|Bring it on! I'll take on as many of you as you like!
+84_0422|Move. I'll take over.
+84_0423|Aww. Again?
+84_0424|It doesn't matter how many of you there are! It's useless, useless! Wahahaha!
+84_0425|Uh-oh. Ohta's gotten full of himself. What do we do?
+84_0426|This is what I was worried about.
+84_0427|Damn. I never thought Division 2 would be this good... We've got no choice! Let's use that!
+84_0428|We're going to do that?
+84_0429|All right!
+84_0430|Here we go!{FD}Jet!
+84_0431|Stream!
+84_0432|Attaaack!!
+84_0433|Jet Stream Attack!
+84_0434|W-we give up.
+84_0435|It's our total defeat.
+84_0436|As long as you understand. This, my friends, is what we call a difference in skill. Wahahaha!
+84_0437|If Division 2 are supposed to be the washouts, and they're this good, then Division 1 must be...
+84_0438|Grr! You... You're still going on about that?!
+84_0439|Haah. Good grief.
+84_0440|Our goal is, and always will be, Division 1! We'll challenge them as many times as it takes! Next time is tomorrow!
+84_0441|Division 1 won't be back until next week.
+84_0442|Next week, then!
+84_0443|I understand how you feel, but your licenses are going to be suspended for illegal operation. You won't be challenging anyone for a while.
+84_0444|Wh-what?! You knew, and you kept quiet about it?!
+84_0445|Well, you were caught in the act. Nothing I can do about it. Here you go, one red ticket.
+84_0446|Dammiiit! You dirty cowaaard!

@@ -1,0 +1,307 @@
+cAF_0000|Case File 01\nA Lonely Drink for One
+cAF_0001|Case File 02\nContractors Without Honor
+cAF_0002|Case File 03\nSailor Suit and Labor
+cAF_0003|Case File 04\nThe Great Pig Escape
+cAF_0004|Case File 05\nKichijoji Rhapsody
+cAF_0005|Case File 06\nPanic at the Seaside Resort
+cAF_0006|Case File 07\nThe Red Ingram\nPart 1: Enter Salamander
+cAF_0007|Case File 08\nThe Red Ingram\nPart 2: The Ninja Labor
+cAF_0008|Case File 09\nThe Red Ingram\nPart 3: The End of Salamander
+cAF_0009|Case File 10\nThe Survival
+cAF_0010|Case File 11\nThe Ghost of Babylon
+cAF_0011|Case File 12\nTwo Grooms
+cAF_0012|Case File 13\nRunaway Trial
+cAF_0013|Case File 14\nAsleep in the Great Cavern
+cAF_0014|Case File 15\nAssault on the President's House
+cAF_0015|Case File 16\nThe Target Is the Ingram
+cAF_0016|Case File 17\nTrouble at Tokyo Racecourse
+cAF_0017|Case File 18\nThe Bayshore Route Trap
+cAF_0018|Case File 19\nA Fragment of the Rainbow
+cAF_0019|Case File 20\nA Voice from the Past
+cAF_0020|Case File 21\nGustav
+cAF_0021|{F7:03}Sumika\n{F7:01}Father, what's wrong? Why are you shutting it down?
+cAF_0022|{F7:02}Father\n{F7:01}...
+cAF_0023|{F7:03}Sumika\n{F7:01}Tell me! Why?
+cAF_0024|{F7:02}Father\n{F7:01}...It's called streamlining. This place isn't mine anymore.
+cAF_0025|{F7:03}Sumika\n{F7:01}Then what's going to happen to your factory, Father?
+cAF_0026|{F7:02}Father\n{F7:01}Don't worry, Sumika. Part of our system will live on, at Shinohara Heavy.
+cAF_0027|{F7:02}Mitaka\n{F7:01}I'm coming in. Huh? She's out again. Ms. Sawami... Hm, Ingram clippings.
+cAF_0028|{FE}She really does love them. She had no reason to come to a lab like ours that's going downhill.
+cAF_0029|{FE}She should've gone to Shinohara or somewhere. She's got the brains for it.
+cAF_0030|{F7:03}Sawami\n{F7:01}Why, thank you.
+cAF_0031|{F7:02}Mitaka\n{F7:01}Whoa! You were here? That's not very nice of you.
+cAF_0032|{F7:03}Sawami\n{F7:01}What was that about a lab that's going downhill?
+cAF_0033|{F7:02}Mitaka\n{F7:01}Uh, well, I was just saying how much you love the Ingram.
+cAF_0034|{F7:03}Sawami\n{F7:01}Heheh... You're right. I must be in love.
+cAF_0035|{F7:02}Mitaka\n{F7:01}Huh?
+cAF_0036|{F7:03}Sawami\n{F7:01}Say, lend me a hand? You won't spend your life in a failing lab, will you?
+cAF_0037|{F7:02}Mitaka\n{F7:01}Whaaat? What do you mean?
+cAF_0038|{F7:03}Sawami\n{F7:01}Don't you want to test your skill as a researcher, just once?
+cAF_0039|{FE}Don't you think it's odd, too, that only the big companies get to develop Labors?
+cAF_0040|{F7:02}Mitaka\n{F7:01}Yeah, well, sure. But it takes money. It's just not realistic...
+cAF_0041|{F7:03}Sawami\n{F7:01}And if I said I'd take care of the money?
+cAF_0042|{F7:02}Mitaka\n{F7:01}...You serious, Ms. Sawami?
+cAF_0043|{F7:03}Sawami\n{F7:01}Yes.
+cAF_0044|{F7:02}Mitaka\n{F7:01}If you're serious, I'm in. I mean, who wouldn't be?
+cAF_0045|{F7:03}Sawami\n{F7:01}Good. Then it's settled.
+cAF_0046|{F7:03}Sawami\n{F7:01}Let me introduce you to the others.
+cAF_0047|{F7:02}Mitaka\n{F7:01}Y-you guys, too...?
+cAF_0048|{F7:03}Sawami\n{F7:01}No prying. Welcome to the Gustav Project.
+cAF_0049|{F7:02}Asuma\n{F7:01}Summer weeds are so stubborn. I hate 'em. Take that!
+cAF_0050|{F7:02}Ohta\n{F7:01}If you've got time to grumble, move your hands! Your hands!
+cAF_0051|{F7:02}Shinshi\n{F7:01}I think I'm getting sunstroke.
+cAF_0052|{F7:03}Noa\n{F7:01}It's good for the tomatoes, though.
+cAF_0053|{F7:02}Yamazaki\n{F7:01}Yes. Thanks to all this sun, they should turn out sweet again this year.
+cAF_0054|{F7:03}Kumagami\n{F7:01}Phew. This kind of work is hard on the back.
+cAF_0055|{F7:02}Asuma\n{F7:01}Going out on a call would be easier than pulling weeds.
+cAF_0056|{F7:02}Shinshi\n{F7:01}Yeah, at least there's air conditioning.
+cAF_0057|{F7:02}Ohta\n{F7:01}Hey! That's a disgraceful thing to say! Why, you...
+cAF_0058|{F7:02}Shinshi\n{F7:01}He says that, but Ohta's the one who's happiest about it.
+cAF_0059|{F7:02}Asuma\n{F7:01}That's Ohta for you.
+cAF_0060|{F7:03}Noa\n{F7:01}Ahahaha!
+cAF_0061|{F7:02}Shinshi\n{F7:01}So nothing ever turned up at the Koyanagi Laboratory after all, did it?
+cAF_0062|{F7:03}Kumagami\n{F7:01}No. Several people were questioned, but released for lack of evidence, it seems.
+cAF_0063|{F7:02}Ohta\n{F7:01}The Koyanagi Laboratory... Isn't that where Eiichi Hoba used to be?
+cAF_0064|{F7:02}Yamazaki\n{F7:01}Oh! That's it! I thought I'd heard the name somewhere.
+cAF_0065|{F7:03}Kumagami\n{F7:01}They say it used to produce a lot of brilliant researchers.
+cAF_0066|{FE}But these days, labs everywhere are shrinking.
+cAF_0067|{FE}The corporations have better facilities and better pay. I suppose that's what it comes down to.
+cAF_0068|{F7:02}Shinshi\n{F7:01}Ah. I guess you're right.
+cAF_0069|{F7:02}Gotoh\n{F7:01}Oh, is it daifuku for today's snack? I think I'll have one, too.
+cAF_0070|{F7:02}Yamazaki\n{F7:01}I was just about to bring some to your office, Captain.
+cAF_0071|{F7:02}Gotoh\n{F7:01}Oh, that's fine. I'll eat out here for a change. Shinobu's glare is killing me.
+cAF_0072|{F7:02}Shinshi\n{F7:01}She must think Division 1 would have Gustav, if they'd got back a day sooner.
+cAF_0073|{F7:02}Gotoh\n{F7:01}She's got bad timing with everything, that one. Oops, keep that to yourselves.
+cAF_0074|{F7:02}Yamazaki\n{F7:01}Then that's tea for seven. Oh, Asuma. Where's Izumi?
+cAF_0075|{F7:02}Asuma\n{F7:01}On the roof, maybe. I think she went to do the laundry. I'll go get her.
+cAF_0076|{F7:02}Asuma\n{F7:01}Hey, Noa! Hiromi says it's snack time.
+cAF_0077|{F7:03}Noa\n{F7:01}Huh? Snack time? Is it that late already?
+cAF_0078|{F7:02}Asuma\n{F7:01}The wind's strong. It really does feel like fall now.
+cAF_0079|{F7:03}Noa\n{F7:01}Mm. Hey, Asuma?
+cAF_0080|{F7:02}Asuma\n{F7:01}What?
+cAF_0081|{F7:03}Noa\n{F7:01}Ms. Sawami's still missing, isn't she?
+cAF_0082|{FE}I bet she's at some lab somewhere, trying to build a new Labor again.
+cAF_0083|{F7:02}Asuma\n{F7:01}Yeah. I wouldn't put it past her.
+cAF_0084|{F7:03}Noa\n{F7:01}I hope so. I really, really hope so.
+cAF_0085|{F7:02}Asuma\n{F7:01}Hey, Noa.
+cAF_0086|{F7:03}Noa\n{F7:01}Hm? What is it?
+cAF_0087|{F7:02}Asuma\n{F7:01}Are Labors so great? Enough to throw yourself into like that?
+cAF_0088|{F7:03}Noa\n{F7:01}What kind of question is that? But... But I love them.
+cAF_0089|{FE}I'll never stop loving them. Even if somebody uses them for bad things, that's not the Labor's fault.
+cAF_0090|{F7:02}Asuma\n{F7:01}Haha. That's a relief. You're so straightforward, Noa. It makes me believe in my job.
+cAF_0091|{F7:03}Noa\n{F7:01}Being honest is all I've got. But you cheered me up, too. Thanks, Asuma!
+cAF_0092|{F7:02}Asuma\n{F7:01}Huh? What for?
+cAF_0093|{F7:03}Noa\n{F7:01}Oh, nothing! Okay, let's go back.
+cAF_0098|{F7:02}Mitaka\n{F7:01}How do I put it? They're just so interesting.
+cAF_0099|{F7:03}Sawami\n{F7:01}In what way?
+cAF_0100|{F7:02}Mitaka\n{F7:01}They have no discipline at all. And their methods are anything but slick.
+cAF_0101|{FE}And in spite of all that, they somehow manage to wrap up their cases. That, I guess.
+cAF_0102|{F7:03}Sawami\n{F7:01}I see. Quite right. Then perhaps it's time I made their acquaintance.
+cAF_0103|{F7:02}Mitaka\n{F7:01}What do you mean, acquaintance?
+cAF_0104|{F7:03}Sawami\n{F7:01}Don't worry. I'm only going to say hello.
+cAF_0105|{F7:03}Sawami\n{F7:01}You're Izumi, aren't you?
+cAF_0106|{F7:03}Noa\n{F7:01}Y-yes?
+cAF_0107|{F7:03}Sawami\n{F7:01}How do you do? I'm so glad I could be of help to the police today.
+cAF_0108|{F7:03}Noa\n{F7:01}Oh! Are you the one who caught the trailer for us?
+cAF_0109|{F7:03}Sawami\n{F7:01}Yes.
+cAF_0110|{F7:03}Noa\n{F7:01}Um, well, thank you very much. We appreciate your cooperation. *bow*
+cAF_0111|{F7:03}Sawami\n{F7:01}It was nothing, really. All I did was block its path.
+cAF_0112|{F7:03}Noa\n{F7:01}Wow. You've got a lot of guts, though.
+cAF_0113|{F7:03}Sawami\n{F7:01}Not at all. I'm no match for you.
+cAF_0114|{F7:03}Noa\n{F7:01}Huh? Y-you think so?
+cAF_0115|{F7:03}Sawami\n{F7:01}Well, I'll be going. I only wanted to have a little talk with you. See you again.
+cAF_0116|{F7:03}Noa\n{F7:01}Hey, hey, look at this. This article.
+cAF_0117|{F7:02}Ohta\n{F7:01}That's the red one from the other day. Well? What about it?
+cAF_0118|{F7:03}Kumagami\n{F7:01}"...tried to steal a Labor, but were stopped by an unidentified Labor.
+cAF_0119|{FE}The Labor called itself 'Salamander', and its model closely resembles the police force's Ingram..."
+cAF_0120|{F7:02}Shinshi\n{F7:01}That's some high praise. "Enter the hero of justice," is it?
+cAF_0121|{F7:02}Yamazaki\n{F7:01}...But this article's a little mean, isn't it?
+cAF_0122|{F7:02}Asuma\n{F7:01}They're treating us like a pile of oversized garbage.
+cAF_0123|{F7:03}Noa\n{F7:01}Hmm...
+cAF_0124|{F7:03}Sawami\n{F7:01}Now, what should we do about this?
+cAF_0125|{F7:02}Mitaka\n{F7:01}It's fun, isn't it? Let's watch a little longer.
+cAF_0126|{F7:03}Sawami\n{F7:01}If he's a ham actor, I'll have him off the stage at once.
+cAF_0127|{F7:02}Mitaka\n{F7:01}Of course. I've got all that covered.
+cAF_0128|{F7:03}Noa\n{F7:01}Oh! Huh?
+cAF_0129|{F7:03}Sawami\n{F7:01}Hello.
+cAF_0130|{F7:03}Noa\n{F7:01}H-hi. Hello.
+cAF_0131|{F7:03}Sawami\n{F7:01}I hear things have been hard lately. A red Ingram, is it?
+cAF_0132|{F7:03}Noa\n{F7:01}Y-yeah... Kind of...
+cAF_0133|{F7:03}Sawami\n{F7:01}I came to give you this today. I thought it might be of some help.
+cAF_0134|{F7:03}Noa\n{F7:01}Wh-what is it?
+cAF_0135|{F7:03}Sawami\n{F7:01}Oh, don't be so wary. It isn't a bomb. I think you'll find it useful.
+cAF_0136|{F7:03}Noa\n{F7:01}...
+cAF_0137|{F7:03}Sawami\n{F7:01}Well then, good luck with your work.
+cAF_0138|{F7:03}Noa\n{F7:01}Ah! What's your name...?!
+cAF_0139|{F7:03}Sawami\n{F7:01}...Haven't I told you yet? I'm Sumika Sawami. Pleased to meet you.
+cAF_0140|{F7:02}TV News\n{F7:01}Its pilot was Tsutomu Kamashita, second son of the Kamashita Oil family.
+cAF_0141|{FE}Kamashita, a Labor fanatic, spent a year turning a Hercules into an Ingram copy: Salamander.
+cAF_0142|{FE}He also seems to have moved Salamander in a tanker trailer fitted with a radar-blocking device.
+cAF_0143|{FE}Kamashita has been arrested for illegal Labor modification, assault, rioting and other charges.
+cAF_0144|{F7:02}Shiro\n{F7:01}Hah. All that money, wasted. We'd have put it to much better use.
+cAF_0145|{F7:03}Sawami\n{F7:01}But it proved how poorly the police investigate. So he did us some good.
+cAF_0146|{F7:02}Mitaka\n{F7:01}We'd spotted the trailer by his second appearance, after all.
+cAF_0147|{F7:02}Shiro\n{F7:01}By the way, about Gustav's operating system...
+cAF_0148|{F7:03}Sawami\n{F7:01}Can you make it work?
+cAF_0149|{F7:02}Shiro\n{F7:01}"Leave it to me," is what I'd like to say, but there are still a few problems left.
+cAF_0150|{F7:03}Sawami\n{F7:01}Very well. It's about time we got it moving.
+cAF_0151|{F7:02}Caretaker (Shiro)\n{F7:01}Man, that was fun. I haven't done anything like that since the school festival.
+cAF_0152|{F7:02}Mitaka\n{F7:01}I was on pins and needles. You got way too into it.
+cAF_0153|{F7:03}Sawami\n{F7:01}Why not? It's about time they noticed that we exist.
+cAF_0154|{F7:02}Caretaker (Shiro)\n{F7:01}Then let the fox hunt begin.
+cAF_0155|{F7:02}Mitaka\n{F7:01}Are we the foxes?
+cAF_0156|{F7:03}Sawami\n{F7:01}That's right. But these foxes have sharp teeth.
+cAF_0157|{F7:02}Gotoh\n{F7:01}Good work, all three of you. So, how was it? Did it appear?
+cAF_0158|{F7:02}Ohta\n{F7:01}Well, sir. It was, how should I put it...
+cAF_0159|{F7:03}Noa\n{F7:01}How should you put it?
+cAF_0160|{F7:02}Ohta\n{F7:01}Was that thing really a ghost? There are scratches left on my Ingram.
+cAF_0161|{F7:03}Noa\n{F7:01}...*gulp*
+cAF_0162|{F7:02}Gotoh\n{F7:01}So it's a Labor pretending to be the ghost of a Labor. My, how confusing.
+cAF_0163|{F7:03}Kumagami\n{F7:01}Then you don't think it was a ghost either, do you, Captain?
+cAF_0164|{FE}Of course not. There's no such thing as ghosts, after all.
+cAF_0165|{F7:02}Gotoh\n{F7:01}You think so? I wonder.
+cAF_0166|{F7:03}Kumagami\n{F7:01}What do you mean, you wonder...?
+cAF_0167|{F7:02}Shinshi\n{F7:01}Oh, dear. The captain can be so mean.
+cAF_0168|{F7:03}Noa\n{F7:01}Hey, Asuma. There's a letter here from Junko.
+cAF_0169|{F7:02}Asuma\n{F7:01}Huh. So she married Kojima in the end.
+cAF_0170|{F7:03}Noa\n{F7:01}You're not surprised?
+cAF_0171|{F7:02}Asuma\n{F7:01}Being poor is no fun. That's why so few people really manage to elope.
+cAF_0172|{F7:03}Noa\n{F7:01}That's so cold! And you're a rich kid yourself, Asuma.
+cAF_0173|{F7:02}Asuma\n{F7:01}Wrong. I keep my parents' money and my own pay strictly separate.
+cAF_0174|{FE}I chose this job, so I'm happy. And there's nothing wrong with choosing a stable life, either.
+cAF_0175|{F7:03}Noa\n{F7:01}You're right. To each their own. I hope they take it slow and find happiness.
+cAF_0176|{F7:03}Kumagami\n{F7:01}A postcard's come. It says Kyosuke and Junko got married.
+cAF_0177|{F7:02}Ohta\n{F7:01}Oh? So they eloped. Good for them!
+cAF_0178|{F7:03}Kumagami\n{F7:01}Yes. It'll be hard for them from here on, but I hope they do their best.
+cAF_0179|{F7:02}Ohta\n{F7:01}Hard...? But they love each other, don't they? I'm sure they'll be fine!
+cAF_0180|{F7:03}Kumagami\n{F7:01}I suppose. But reality is harsh. You can't live on dreams alone.
+cAF_0181|{F7:02}Ohta\n{F7:01}Well, that's true, but...
+cAF_0182|{F7:03}Kumagami\n{F7:01}Love takes effort from both. I hope they never forget how they feel now.
+cAF_0183|{F7:02}Gotoh\n{F7:01}Oh? You got a letter, too?
+cAF_0184|{F7:02}Asuma\n{F7:01}What do you mean, "too"?
+cAF_0185|{F7:02}Gotoh\n{F7:01}This one's from Matsui. Izumi, I figured you'd want to be the first to know.
+cAF_0186|{F7:03}Noa\n{F7:01}Y-yes?
+cAF_0187|{F7:02}Gotoh\n{F7:01}Public Safety has no record of a Sumiko Sawada or a Sumiko Sawano.
+cAF_0188|{F7:03}Noa\n{F7:01}Huh? Then that means...
+cAF_0189|{F7:03}Kumagami\n{F7:01}No license, or you've got the name wrong, Izumi, or she lied about it.
+cAF_0190|{F7:02}Ohta\n{F7:01}Was that really the name?
+cAF_0191|{F7:03}Noa\n{F7:01}Now I'm not so sure. I do remember it had "Sawa" in it.
+cAF_0192|{F7:02}Yamazaki\n{F7:01}Sawai, Sawayama, Sawa...
+cAF_0193|{F7:02}Shinshi\n{F7:01}Sawa... Sawa... Isn't it a bit weird, all of us going "sawa, sawa"?
+cAF_0194|{F7:02}Asuma\n{F7:01}There's Sawami, too.
+cAF_0195|{F7:03}Noa\n{F7:01}Oh! It was something like that... Or was it? How do you write it?
+cAF_0196|{F7:02}Asuma\n{F7:01}"Sawa" as in marsh, and then the "ya" from "Yayoi", but read as "mi". Sawami.
+cAF_0197|{F7:02}Gotoh\n{F7:01}Guess I'll put Matsui to work one more time.
+cAF_0198|{F7:03}Kumagami\n{F7:01}17 drums of explosives are gone. The Bulldog's pilot was forced to help.
+cAF_0199|{F7:02}Gotoh\n{F7:01}Still, what is this Sawami after, coming to us just to give her name?
+cAF_0200|{F7:03}Noa\n{F7:01}I'm sorry.
+cAF_0201|{F7:02}Gotoh\n{F7:01}Don't apologize, Izumi. She said you'd meet again. So there's a next time.
+cAF_0202|{F7:02}Yamazaki\n{F7:01}Do you think she'll use the explosives?
+cAF_0203|{F7:02}Ohta\n{F7:01}Grr! It makes me so mad! She's making fools of the police!
+cAF_0204|{F7:02}Gotoh\n{F7:01}For now, call it a day and get some sleep.
+cAF_0205|{FE}The hard stuff can wait until tomorrow. Get some proper rest. All right?
+cAF_0206|{F7:02}Yamazaki\n{F7:01}Here's some tea, everyone.
+cAF_0207|{F7:02}Gotoh\n{F7:01}Oh, much obliged. We went a long way out this time. Even I'm worn out.
+cAF_0208|{F7:03}Noa\n{F7:01}Haaah...
+cAF_0209|{F7:02}Gotoh\n{F7:01}What's this, Izumi? You sigh like an old woman.
+cAF_0210|{F7:03}Noa\n{F7:01}It's nothing. I'm just a little tired.
+cAF_0211|{F7:02}Ohta\n{F7:01}Don't be so pathetic at your age! Fighting spirit! Fighting spirit!
+cAF_0212|{F7:02}Gotoh\n{F7:01}Well, rest up tonight. There's no telling when we'll get busy again.
+cAF_0213|{F7:03}Sawami\n{F7:01}Achoo!
+cAF_0214|{F7:02}Mitaka\n{F7:01}Catching a cold?
+cAF_0215|{F7:03}Sawami\n{F7:01}It's gossip. Somebody must be talking about me.
+cAF_0216|{F7:02}Mitaka\n{F7:01}Haha! You're popular.
+cAF_0217|{F7:03}Sawami\n{F7:01}I'd like to think so. Well, that completes the rehearsal.
+cAF_0218|{F7:02}Shiro\n{F7:01}Yes. The stage and the set are both perfect.
+cAF_0219|{F7:02}Mitaka\n{F7:01}All we need now is the cast.
+cAF_0220|{F7:03}Sawami\n{F7:01}They're going to appear whether they like it or not. They're the leads, after all.
+cAF_0221|{F7:02}Shiro\n{F7:01}The casting negotiations will take a little longer.
+cAF_0222|{F7:03}Sawami\n{F7:01}What's a week or two? I've already been waiting ten years.
+cAF_0223|{F7:03}Noa\n{F7:01}So there's still nothing from Matsui?
+cAF_0224|{F7:02}Gotoh\n{F7:01}Don't rush things, Izumi. You know what they say. Haste makes waste.
+cAF_0225|{F7:03}Kumagami\n{F7:01}But...
+cAF_0226|{F7:02}Gotoh\n{F7:01}True, she, or they, may not have been after President Kaneda at all.
+cAF_0227|{FE}If so, they'll make another move before long. Calm down. All right?
+cAF_0228|{F7:02}Gotoh\n{F7:01}Matsui's report came in, so I'll fill you in on it.
+cAF_0229|{FE}Apparently he can't find any link between Kaneda Construction's president and the Sawami woman.
+cAF_0230|{F7:02}Ohta\n{F7:01}That's ridiculous!
+cAF_0231|{F7:02}Gotoh\n{F7:01}It is ridiculous. But where are the other explosives, and what is she after?
+cAF_0232|{F7:02}Shinshi\n{F7:01}Meaning what?
+cAF_0233|{F7:02}Gotoh\n{F7:01}Shinohara. How did you happen to know a name as unusual as Sawami?
+cAF_0234|{F7:02}Asuma\n{F7:01}Huh? Is it unusual?
+cAF_0235|{F7:03}Noa\n{F7:01}It is. Most people would never think of it.
+cAF_0236|{F7:02}Asuma\n{F7:01}You think? Hmm, I guess I must've known somebody with that name.
+cAF_0237|{F7:02}Gotoh\n{F7:01}It wouldn't be Sawami Industries, by any chance?
+cAF_0238|{F7:02}Asuma\n{F7:01}Huh?
+cAF_0239|{F7:02}Yamazaki\n{F7:01}Is that the name of a company?
+cAF_0240|{F7:03}Kumagami\n{F7:01}The robot maker Shinohara Heavy absorbed in the early Labor days... isn't it?
+cAF_0241|{F7:02}Gotoh\n{F7:01}That's right. I'm impressed you know it.
+cAF_0242|{F7:02}Ohta\n{F7:01}Then what's the connection between that Sawami and this Sawami?!
+cAF_0243|{F7:02}Gotoh\n{F7:01}Don't know.
+cAF_0244|{F7:02}Ohta\n{F7:01}Huh?
+cAF_0245|{F7:02}Gotoh\n{F7:01}I don't know. If there were one, I feel like this would start to make sense, but...
+cAF_0246|{FE}there might be no connection at all. What I'm saying is, we can't tell yet.
+cAF_0247|{F7:03}Noa\n{F7:01}Ohh. I don't get it at all...
+cAF_0248|{F7:02}Ohta\n{F7:01}What the hell is this?! Dammit!
+cAF_0249|{F7:02}Asuma\n{F7:01}Be careful. There could be more explosions.
+cAF_0250|{F7:03}Noa\n{F7:01}Asuma, Hiromi! Are you okay?
+cAF_0251|{F7:03}Kumagami\n{F7:01}Officer Shinohara, report your situation.
+cAF_0252|{F7:02}Yamazaki\n{F7:01}It's shaking! It's shaking!
+cAF_0253|{F7:02}Shinshi\n{F7:01}The captain! Where's the captain...?
+cAF_0254|{F7:03}Kumagami\n{F7:01}What is this?! What on earth is this Labor...?
+cAF_0255|{F7:02}Asuma\n{F7:01}What is this?! What the hell is this Labor...?
+cAF_0256|{F7:02}Mitaka\n{F7:01}You needn't go yourself, Ms. Sawami. We have our lab's remote control.
+cAF_0257|{F7:03}Sawami\n{F7:01}But this is a matter of courtesy to my opponent. Well, I leave the rest to you.
+cAF_0258|{F7:02}Shiro\n{F7:01}You can count on us. Go give it everything you've got, Ms. Sawami.
+cAF_0259|{F7:03}Sawami\n{F7:01}Thank you. Well then, I'm off.
+cAF_0260|{F7:02}Father\n{F7:01}What do you think, Sumika? A sight to behold, isn't it? This is Shinohara's power.
+cAF_0261|{FE}Haha. And to think I tried to stand up to this. It's funny, isn't it?
+cAF_0262|{F7:03}Sumika\n{F7:01}...Who's that child?
+cAF_0263|{F7:02}Father\n{F7:01}...Ah. The younger Shinohara boy. Let's go say hello. Come along, Sumika.
+cAF_0264|{F7:03}Sumika\n{F7:01}Father, please! Why must you bow and scrape even to a child like that?
+cAF_0265|{F7:02}Father\n{F7:01}Please. I must make a good impression. My factory job depends on it.
+cAF_0266|{F7:03}Sumika\n{F7:01}...
+cAF_0267|{F7:02}Mitaka\n{F7:01}I can't believe it...! She jumped into the sea!
+cAF_0268|{F7:02}Shiro\n{F7:01}Ms. Sawami might have been ready for that from the start.
+cAF_0269|{F7:02}Mitaka\n{F7:01}What? Then why the hell didn't you stop her?!
+cAF_0270|{FE}Gustav's escape system isn't finished yet. I built it. I know that better than anyone.
+cAF_0271|{F7:02}Shiro\n{F7:01}She'll have taken that into account, too.
+cAF_0272|{FE}Who could ever stop someone like Ms. Sawami? Could you have?
+cAF_0273|{F7:02}Mitaka\n{F7:01}...
+cAF_0274|{F7:02}Shiro\n{F7:01}Let's hurry. The police will be here by tomorrow. Destroy all the evidence.
+cAF_0275|{F7:02}Mitaka\n{F7:01}You'd still go on with the research?! After this?! What if Ms. Sawami's...!
+cAF_0276|{F7:02}Shiro\n{F7:01}What if Ms. Sawami's dead, or they've caught her?
+cAF_0277|{FE}Yes, I'll go on. What would I do if I quit? This is all I have.
+cAF_0278|{F7:02}Mitaka\n{F7:01}...All right. Give me that file. You're burning it, right?
+cAF_0279|{F7:02}Shiro\n{F7:01}Yeah. This one, that one, that whole shelf over there. We burn it all.
+cAF_0280|{F7:02}Mitaka\n{F7:01}You really are reckless, Ms. Sawami.
+cAF_0281|{F7:03}Sawami\n{F7:01}But I got away, didn't I?
+cAF_0282|{F7:02}Shiro\n{F7:01}What will you do now?
+cAF_0283|{F7:03}Sawami\n{F7:01}I mean to go missing. I'll live on, even if I must change my name.
+cAF_0284|{F7:02}Shiro\n{F7:01}You won't be able to do research in the open anymore.
+cAF_0285|{F7:03}Sawami\n{F7:01}I'm prepared for that. It's you two who'll have it hard from tomorrow.
+cAF_0286|{F7:02}Mitaka\n{F7:01}We'll be fine. We'll say you threatened us, and we went along with it in tears.
+cAF_0287|{F7:03}Sawami\n{F7:01}...I wonder when we'll be able to meet again.
+cAF_0288|{F7:02}Shiro\n{F7:01}...
+cAF_0289|{F7:02}Mitaka\n{F7:01}...Is this okay? I'll stop the car.
+cAF_0290|{F7:03}Sawami\n{F7:01}Yes. Thank you for everything. Take care.
+cAF_0291|{F7:02}Mitaka\n{F7:01}You too, Ms. Sawami. Please eat well. You can't live on coffee alone.
+cAF_0292|{F7:02}Shiro\n{F7:01}We'll be waiting to hear from you.
+cAF_0293|{F7:03}Sawami\n{F7:01}Yes. I had fun. I feel as if I'll never have this much fun again in my life.
+cAF_0294|{FE}Thank you...
+cAF_0295|{F7:03}Sawami\n{F7:01}Father...
+cAF_0296|{F7:03}Noa\n{F7:01}Aah!
+cAF_0297|{F7:02}Asuma\n{F7:01}Sumika...!
+cAF_0298|{F7:02}Yamazaki\n{F7:01}Aaah!
+cAF_0299|{F7:03}Noa\n{F7:01}No! Nooo! I don't want it to end like this!
+cAF_0300|{F7:02}Gotoh\n{F7:01}Calm down, Izumi.
+cAF_0301|{F7:02}Asuma\n{F7:01}Captain!
+cAF_0302|{F7:02}Gotoh\n{F7:01}Too late, huh? If only we'd been a little sooner...
+cAF_0303|{F7:03}Kumagami\n{F7:01}I'll ask Chief Sakaki to send out a speedboat.
+cAF_0304|{F7:02}Shinshi\n{F7:01}We should contact the Coast Guard, too, right?
+cAF_0305|{F7:02}Gotoh\n{F7:01}Yeah. Hurry.
+cAF_0362|With the rapid advance of hyper-technology, they spread into every field...
+cAF_0363|Large multi-legged walking manipulators... Labors.
+cAF_0364|...But they also gave rise to a new threat to society known as Labor crime.
+cAF_0365|To combat the endless wave of Labor crime, the Metropolitan Police formed a special unit.
+cAF_0366|Its name: the Patrol Labor Unit... better known as Patlabor!

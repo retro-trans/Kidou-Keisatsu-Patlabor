@@ -1,0 +1,67 @@
+83_0475|Hmm...
+83_0476|Is something the matter?
+83_0477|Oh. Everybody here? We've finally reached the make-or-break point.{FD}"We can no longer leave this Salamander on the loose, playing at being a hero of justice." So says the section chief.
+83_0478|I couldn't agree more, sir. Some people are even saying that as long as Salamander's around, nobody needs Section 2. At this rate, the public will lose its trust in the entire police force.
+83_0479|If only I could get to grips with him just once. Then I know I'd catch him.
+83_0480|About that, Izumi. That mysterious gift of yours...
+83_0481|What's this about a gift?
+83_0482|U-umm, well, how should I put it...
+83_0483|After the last case, somebody handed Izumi a videotape before leaving.{FD}We took a look at it, and it's all footage from the scenes where Salamander appeared.
+83_0484|Why the hell would you keep quiet about something like that?!
+83_0485|But we only got it yesterday! We just finished watching it.
+83_0486|It did creep me out a little. There are bombs shaped like tapes, right?{FD}So I had Shinshi check it for me.
+83_0487|So, to cut a long story short, there's always an oil tanker trailer in the video. The cases and places change, but it's the same one every time.
+83_0488|A trailer... That's it! That's where he hides! I've got it!
+83_0489|Hold on, Shinshi. If he were hiding in that trailer, he'd have to show up on radar.
+83_0490|That's the part I can't work out. But that trailer is parked nearby practically every single time. That much is certain.
+83_0491|I just can't quite trust that tape.
+83_0492|I don't think it was staged, though.
+83_0493|Next time Salamander shows up, why don't we just find that trailer and keep an eye on it?
+83_0494|You're right. We'll know soon enough whether it was staged or not.{FD}All we have to do is catch Salamander.
+83_0495|...Mm, and that's where this comes in. You're being dispatched to the old Yokogawa factory in Mitaka. Only, Unit 1 is to stand by further back.
+83_0496|Is there a case?
+83_0497|Yeah. A suspicious Labor's been prowling around. Or so I hear.
+83_0498|This time I'll finish him off for good!
+83_0499|Also, Shinshi, lend me that tape. I'll get Matsui to give us a hand.
+83_0500|Understood.
+83_0501|Hold on! Shouldn't you be moving out the way the captain ordered?
+83_0502|If Salamander appears, contact me right away. I'll look for the trailer.
+83_0503|Leave it to me. All riiight, Unit 2, moving out!
+83_0504|Good luck, Ohta.
+83_0505|That's a Taisho... So that's our suspicious Labor.
+83_0506|Unit 2. It's in the way of the operation, so clean it up nice and quick.{FD}Though it might turn out to be pretty tough.
+83_0507|What? ...But, sir...
+83_0508|Leave it to me! Here I go! ...Hm?
+83_0509|Sorry to keep you waiting. Salamander has arrived!{FD}Insolent Labors who disturb the peace of this world! In place of Special Vehicles Section 2, I, Salamander, shall punish you!
+83_0510|Like hell I'll let you do as you please! Why, you... Wh-whoa!
+83_0511|Amazing. They're both so strong.
+83_0512|The Taisho's pilot is the more skilled of the two, but Salamander has the advantage in machine specs.
+83_0513|I'm going in between them! I won't let him do as he pleases!
+83_0514|Wait. The Taisho is going to lose. Any moment now.
+83_0515|What do you mean?
+83_0516|Ohta, you're up! The Taisho can't move at all anymore!
+83_0517|All right, come on, Salamander! This Ingram will take you on!
+83_0518|Hahaha! Once evil is vanquished, a hero of justice simply departs. Now then, Section 2, I leave the cleanup to you.{FD}Farewell! Hahahaha...
+83_0519|Dammit! He pulls the same trick every single time!
+83_0520|Ohta! Get back here, 50 meters to the rear, right now.
+83_0521|R-roger!
+83_0522|Wh-what's a carrier doing here?!{FD}Don't tell me... You were in cahoots with that Taisho?!
+83_0523|Bingo.
+83_0524|Not even telling your own team is a little unkind, don't you think, Captain?
+83_0525|But you caught on right away, didn't you?
+83_0526|We see how everyone spars day in and day out, so we know how each person moves. With one exception, that is.
+83_0527|Grr. I never dreamed it was Sergeant Isawa.
+83_0528|Isawa:\nI have to say, losing on purpose still doesn't feel good.
+83_0529|You dirty cheats! Damn you, Section 2!{FD}Anyone who'd trap a man by such underhanded means, I, Salamander, shall punish!
+83_0530|Quit spouting whatever suits you!{FD}Salamander, this time I'll be the one doing the punishing!
+83_0531|I'll show you the power of true justice, you useless, lying cops!
+83_0532|Ohta, there's no need to go easy on him. Give it everything you've got.
+83_0533|Huh? Are you sure, ma'am?
+83_0534|You'll be setting his ridiculous delusions straight.
+83_0535|I'm a hero of justice! I won't looose!
+83_0536|You still want more?!
+83_0537|Get moving, you idiot!
+83_0538|Get me a lawyer! I helped you make arrests!
+83_0539|It seems you're no ordinary hero of justice. You're a spoiled little rich boy playing hero.
+83_0540|...
+83_0541|Thanks to you swinging your "justice" around as you pleased, seven suspects are in the hospital and twelve people were injured. You're going to take your time and think about what that means.

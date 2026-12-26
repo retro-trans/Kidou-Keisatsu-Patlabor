@@ -1,0 +1,60 @@
+83_0542|We've had a complaint about people playing survival games near Tama Nature Park. They want us to go and give them a warning.
+83_0543|Isn't that a job for the local police? Why's it coming to us?
+83_0544|Survival games? You mean like playing Tom Sawyer? Or Robinson Crusoe?
+83_0545|No, it's closer to playing war. They have shootouts with airsoft guns. I hear it's popular with young people.
+83_0546|And the reason it's come to us is that they're doing it in Labors, you see.
+83_0547|Huh? Survival games in Labors?
+83_0548|Trust them to come up with something so stupid.
+83_0549|They're on private land, so it seems the neighbors kept quiet at first.{FD}But even airsoft guns pack quite a punch. It'd frighten anyone living nearby.
+83_0550|Tama... That's close to where that sniping incident happened. Though it sounds like that one was a paintball round.
+83_0551|Yeah. We're going out partly because of a possible link to that.{FD}We haven't confirmed who we're dealing with yet, so don't let your guard down.
+83_0552|Excuse me, we're from Special Vehicles Section 2. We've had a complaint that people are playing survival games around here.
+83_0553|Caretaker:\nAh, yes. I'm the one who called. I look after the park. They really are a nuisance. Every weekend a whole crowd of them turns up and makes a racket. And I hear a biker gang got shot at the other day and somebody was badly hurt.{FD}It has to be their doing. There's no question about it.
+83_0554|Hmm. I suppose so. Do you know where they're playing their game?
+83_0555|Caretaker:\nAbout five kilometers further on.
+83_0556|Further on, huh... Well, that's a problem. The trailers won't fit through here.{FD}Shinshi, Yamazaki. Raise the Ingrams. We're walking.
+83_0557|According to the caretaker, there are usually about three Labors. And they've got airsoft guns, too.
+83_0558|They're just toys, right?
+83_0559|Toys or not, they can snap branches and punch through sheet metal. Don't take them lightly.
+83_0560|Okaaay.
+83_0561|Noa. There they are. Labors.{FD}You there, Labor operators. Local residents have complained about you. We'd like to hear your side, so please stop your Labors and step down for a moment.
+83_0562|Bulldog:\nHey! It's an Ingram!
+83_0563|Whoo! Sweet! That's big game!
+83_0564|The prey's that command car in the back. First one to flip it wins!
+83_0565|Okaaay. Go!
+83_0566|Ah! Hey! Stop that!
+83_0567|I'm not about to get flipped over. Noa, hurry up and catch them before that happens!
+83_0568|Roger. You be careful too, Asuma!
+83_0569|There are roughly three Labors. They're reported to be carrying modified airsoft guns.
+83_0570|No problem. Leave it to me.
+83_0571|There they are. Those look like the Labors playing the game.
+83_0572|You there, Labor operators! Your game is causing trouble for the people who live around here. We want to hear your side, so get down from there for now!
+83_0573|What do you think you're doing?! What's the meaning of this, you bastards?!
+83_0574|It looks as if this is part of the game to them. Ohta, there's no need to go easy. Just be sure to catch them quickly.
+83_0575|Leave it to me. I won't let them take one step toward the command car!
+83_0576|Whoa! Wait a second! Noa, I'm in trouble over here!
+83_0577|Ohta, I need cover! I can't outrun them in the command car!
+83_0578|Stop this nonsense and get down from there!
+83_0579|Bulldog:\nHeh heh heh. Nice, keep it up!
+83_0580|Hey! Cut it out or I'll really get mad, you damn idiots!
+83_0581|Bulldog:\nNow that's more like it! It's no fun otherwise!
+83_0582|Bulldog:\nA-all right! Stop it already!
+83_0583|I bi' my tongue! It hurth! I'm bleeding!
+83_0584|We're sorry! We apologize!
+83_0585|Bulldog:\nHeh heh! I'm number ooone!
+83_0586|Ah! Asuma, look out!
+83_0587|Bulldog:\nGot it!
+83_0588|Sergeant Kumagami!
+83_0589|That's a pro for you!
+83_0590|Don't praise me in such a weird way. I was scared to death, you know!
+83_0591|Good work. I see you in a new light.
+83_0592|Well, that's what happens when I get serious.
+83_0593|Bulldog:\nWe don't know anything about any sniping. Honest!
+83_0594|Thniping? Firtht I've heard of it.
+83_0595|If you bit your tongue, shut up. You're only making this more confusing.
+83_0596|The ammunition was the plastic kind often used in survival games, too.
+83_0597|And the guns are bored for five-millimeter pellets. They couldn't fire paintballs.
+83_0598|Guess they're innocent on that count. But there's still the matter of obstructing an officer, so you'll be coming with us for a bit.
+83_0599|Bulldog:\nWe get to ride in a police car? All right! Awesome, huh?
+83_0600|I'm so gonna brag about this!
+83_0601|I don't know what to say...

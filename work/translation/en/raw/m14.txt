@@ -1,0 +1,87 @@
+84_0206|Okaaay, listen up, everyone. It seems a Labor's gotten lost in a cave at the foot of Mt. Fuji.
+84_0207|Huh? What's that supposed to mean, sir?
+84_0208|Does anyone know about the big cave they found recently near Fuji City?
+84_0209|Oh, I do. They say it's a major geological discovery.{FD}Apparently it's huge inside, more than ten meters high.
+84_0210|Even an Ingram could fit in there.
+84_0211|And somebody actually did send a Labor in to survey it. That's the Labor that's gone missing. And that's where we come in.
+84_0212|Understood. We just have to rescue that Labor, right?
+84_0213|That's right. But it's like a maze in there, and it's big, too. If we aren't careful, we'll be the ones who go missing. Stay focused when you go in.
+84_0214|Noa, there've been a lot of earthquakes around here lately.{FD}A quake could bring down the cave roof. Go carefully.
+84_0215|...
+84_0216|Noa! Did you get that?
+84_0217|Huh? Y-yeah. I'm listening.
+84_0218|...Pull yourself together, will you? Matsui's looking into that Sawami woman. All we have to do is wait.
+84_0219|I know. Unit 1, moving out.
+84_0220|Please be careful, Izumi.
+84_0221|Aaah! The way's blocked!
+84_0222|Calm down, Noa. There's got to be another way out.{FD}Take it slow, stay calm and look for the Tyrant.{FD}And don't turn off your radio, okay?
+84_0223|O-okay.
+84_0224|Don't rush. As long as you watch your battery, you'll be fine.
+84_0225|Calm down. It's okay. I'll get you out of there, no matter what.
+84_0226|Waah! Another earthquake!
+84_0227|There it is! The Tyrant!
+84_0228|You did it. Nice work.
+84_0229|Something's wrong with the Tyrant, Asuma! It looks like the operator can't control it!
+84_0230|Is the machine malfunctioning? You'll just have to force it to stop.{FD}Watch your surroundings. There might be another cave-in.
+84_0231|The Tyrant's been stopped. I've rescued the surveyor.
+84_0232|Good. Now find another passage and get out of there.
+84_0233|Eek, it's cold! What?! It's two below zero?!
+84_0234|Surveyor:\nWh-what is that?{FD}You! Shine your light on it, quickly!
+84_0235|H-hey! What's gotten into you all of a sudden?
+84_0236|I-it's a monster...
+84_0237|Surveyor:\nA-amazing... This is amazing!{FD}It's an Allosaurus, from the Jurassic period! It's absolutely incredible! We did it!
+84_0238|I-if you make that much noise, it'll happen aga...{FD}Aah!
+84_0239|We've got to get out of here! Hurry!
+84_0240|Surveyor:\nHow could this happen?!{FD}The Allosaurus! The discovery of a lifetime... Dig it out with your Labor, quickly!
+84_0241|This is no time for that! There'll be aftershocks. Hurry!
+84_0242|We made it! It's sunlight!
+84_0243|You're not hurt? You had me worried sick.
+84_0244|Asuma! We made an incredible discovery in there! A dinosaur! There was a dinosaur!
+84_0245|You've got to be kidding.
+84_0246|Surveyor:\nNo, it's true. We have to put together a new survey team right away!
+84_0247|If you get lost again, the police can't be held responsible. All right, let's pull out.
+84_0248|It's no good, Asuma... My battery's... dea...
+84_0249|Noa! What's wrong? Answer me! Noa!
+84_0250|...
+84_0251|You there, in the Labor! What happened? Operator, please respond.
+84_0252|...
+84_0253|It looks like his comm system's down, too.
+84_0254|You idiot, Noa! What are you doing?!
+84_0255|Waaah! The wall's coming down!
+84_0256|Ohta, there have been a lot of earthquakes in this area lately.{FD}One could bring down the cave roof, so proceed with caution.
+84_0257|Roger, Sergeant Kumagami. Um...
+84_0258|What is it?
+84_0259|It's about the drum bomb culprit Izumi says she saw. There hasn't been any activity at all.
+84_0260|You're right. Does it bother you?
+84_0261|Of course it does. Isn't there supposed to be more than ten drums still in their hands?
+84_0262|Ohta, may I raise it now?
+84_0263|Oh. R-right. First things first.
+84_0264|Whoa! Am I buried alive?!
+84_0265|Officer Ohta, listen carefully. The carrier can't go any further from here.{FD}There should be another exit. Keep your radio on and look for the Tyrant.
+84_0266|U-understood.
+84_0267|Move carefully, Ohta. You should keep an eye on your battery, too.
+84_0268|That's the way. You're still all right. Keep it up.
+84_0269|Gah! Another quake?!
+84_0270|I've found the Tyrant!
+84_0271|Good work. Now you only have to find the exit.
+84_0272|It's moving strangely. Could something be wrong with the controls?
+84_0273|In any case, bring the Labor to a stop. Watch your surroundings. There could be another cave-in.
+84_0274|The Tyrant's under control. The surveyor seems to be unharmed.
+84_0275|Understood. Find another passage and get out.
+84_0276|What is this place? Looks like a dead end.
+84_0277|What? Is something there?
+84_0278|What the hell is this...? A monster?
+84_0279|H-hey! Don't get so excited.{FD}Whoa!
+84_0280|Another quake! We're in danger if we don't get out of here fast!
+84_0281|There's no time for that! Worry about yourself! Hurry!
+84_0282|We did it! We made it out!
+84_0283|I'm so glad. You did very well.{FD}...Is something the matter?
+84_0284|Well... We came across something strange on the way.{FD}The surveyor said it was a dinosaur, but...
+84_0285|Really?
+84_0286|Surveyor:\nYes, that's right. We have to put together a new survey team right away!
+84_0287|Sergeant, I'm sor... My battery's... gone...
+84_0288|What's the matter?! Please report in! Ohta!
+84_0289|What's going on in there? Answer me!
+84_0290|Can't even use the radio, huh? Dammit!
+84_0291|Stop that! If you do that...!
+84_0292|Whoa! The wall! The dirt's coming down!

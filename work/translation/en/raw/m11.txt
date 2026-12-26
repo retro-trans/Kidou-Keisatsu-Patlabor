@@ -1,0 +1,66 @@
+84_0000|Something appeared last night inside a Babylon Project work zone, I'm told.
+84_0001|Appeared? What appeared?
+84_0002|A ghost.
+84_0003|Captain! Please don't make jokes in such poor taste!
+84_0004|It's no joke, as it happens.{FD}Several Labors were moving around a construction site after work had finished for the day. A guard thought it was odd, so he got in a Labor and went closer, and all of a sudden, poof... they vanished into thin air.{FD}He got scared and tried to run, only to find himself surrounded by the very Labors that had disappeared.
+84_0005|...*gulp*
+84_0006|The guard attacked on reflex, but everything he threw at them went straight through. He couldn't feel a thing connect. On top of that, his battery started draining fast.{FD}He abandoned the Labor and ran for his life. That's about the gist of it.
+84_0007|Captain, this site wouldn't happen to be Zone 49, would it?
+84_0008|Oh, you know about it, Shinohara?
+84_0009|That place is famous for being haunted. I think there was a Labor accident there a few years ago, and several people died. There should be a memorial stone.
+84_0010|Wh-what nonsense are you talking? I'm sure it was somebody's mistake!
+84_0011|Still, now that we've got a dispatch order, we have to go.{FD}Izumi and Shinohara are on night duty tonight, right? You two go and take a look.
+84_0012|Roger.
+84_0013|Understood.
+84_0014|*phew*
+84_0015|Isn't it the little lady's team on duty today?
+84_0016|Chieeef!
+84_0017|What is it, Shige?
+84_0018|Unit 1's acting up a little...
+84_0019|You telling me it can't go out?
+84_0020|Right. The repairs are gonna take a while.
+84_0021|Can't be helped. I'll go have a word with Gotoh.
+84_0022|Seems Unit 1's not in great shape. Kumagami, Ohta, sorry, but could you trade places with Izumi's team?
+84_0023|U-understood. We just have to go, right?!
+84_0024|You all right? You can switch with Shinohara if you like.
+84_0025|I'm going! I'm perfectly all right!
+84_0026|Shall I raise it, Ohta?
+84_0027|Yeah! Ready when you are!
+84_0028|There's no such thing as ghosts. I'm sure it was just an optical illusion or something.
+84_0029|Sergea...
+84_0030|Eeeeek! No!{FD}I can't see it! It's a lie! It's all nonsense!
+84_0031|A-are you all right?
+84_0032|Oh! Wait, was I just...?
+84_0033|A-anyway, I'm raising Unit 2 now.
+84_0034|Sergeant, something's wrong. My monitor's acting up.
+84_0035|Mine's breaking up, too.
+84_0036|Then it really is that ghost's...
+84_0037|Don't be ridiculous! It's only malfunctioning!{FD}We'll have to ask Chief Sakaki to do some maintenance, won't we?!
+84_0038|But I've got this strange, nasty kind of feeling...
+84_0039|O-Officer Ohta! We are on duty! Kindly refrain from idle chatter!
+84_0040|Whoa! What the hell's that?! Sergeant, do you see it?
+84_0041|...
+84_0042|It's no use. She's fainted.
+84_0043|Dammit! Ghost or goblin, a Labor's still a Labor! Come and get me!
+84_0044|My battery's draining fast. What's going on?
+84_0045|Damn! My gun went off?!
+84_0046|It's a curse! We've been hexed!
+84_0047|I can't help feeling we're being lured in. Shinshi, we're going after them!
+84_0048|P-please don't do anything reckless, okay?
+84_0049|What is this place?
+84_0050|Isn't it a materials yard? According to the map, it should be.
+84_0051|What are they doing, wandering around those steel beams?
+84_0052|They look like they're trying to tell us something.
+84_0053|I don't get it. What do you want to say?!
+84_0054|It almost looks like they're pointing down. I wonder what it is.
+84_0055|I have no idea! What am I supposed to do?!
+84_0056|For now, why don't you try moving the things around there?{FD}Oh, but you can't use your gun.
+84_0057|What's this? A memorial stone?
+84_0058|Maybe this is what they wanted to tell us, Ohta.
+84_0059|You sure? Is this what you wanted?
+84_0060|Oh! You're right. My monitor's working again!
+84_0061|Mine, too. The engine starts now as well.
+84_0062|...Mmm. Oh? Where am I?
+84_0063|Ah, you're awake? Look, the ghosts are fading away.
+84_0064|...
+84_0065|Oh, no. I've scared her again.

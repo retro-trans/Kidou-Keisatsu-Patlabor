@@ -1,0 +1,61 @@
+83_0129|We've got a tip that a yakuza office in Kabukicho, Shinjuku is about to be raided.{FD}Apparently they'll be using Labors.
+83_0130|Yakuza, using Labors? For a raid?
+83_0131|Yeah. The Nindo-gumi moved in about six months ago.{FD}Sounds like they've already had a few small scuffles with the local yakuza.
+83_0132|The Nindo-gumi... That's a nationwide syndicate.
+83_0133|It might be a bum tip, but we can't take the chance.{FD}Unit 1, head for the Nindo-gumi office. Unit 2, the Segami-kai office.
+83_0134|What're you doing? Unit 2's supposed to deploy somewhere else. Isn't this one Unit 1's job?
+83_0135|This is an entertainment district. No flashy brawling.
+83_0136|Roger. Unit 1, moving out.
+83_0137|Please be careful.
+83_0138|There's a wrecked Taisho here.
+83_0139|Nobody inside?
+83_0140|...I-Ingram...
+83_0141|Asuma, he's still in it!
+83_0142|Wait. Be careful, Noa.
+83_0143|It's okay. Looks like the Labor can't move.
+83_0144|...H-help me. Please.
+83_0145|What happened? What's going on here?
+83_0146|One more, up ahead... They got me here...
+83_0147|There's just one Labor?
+83_0148|N...no. Go after... help...
+83_0149|Huh? What was that?
+83_0150|Izumi, Asuma. Another Labor has just shown up near the Nindo-gumi!
+83_0151|Got it. Noa, that one comes first for now.
+83_0152|R-right!
+83_0153|Operator of the Taisho! Come down from your Labooor!
+83_0154|Stay out of my way! I won't go easy on anyone who stands up to me, not even a cop!
+83_0155|That's... a girl, right?
+83_0156|What the...? Anyway, we're getting nowhere until she's out of that Labor.
+83_0157|You heard him. Please come dooown!
+83_0158|Shut up! I don't have time to deal with you people!
+83_0159|Noa! Two more Labors are closing in!
+83_0160|Oi! What the hell're you lot doin' in front of our place?!
+83_0161|Nindo-gumi! How dare you act like this is your turf! This was ours to begin with!
+83_0162|Oh? Well, well, if it ain't little Mizuho from the Segami-kai.{FD}A girl ridin' around in a dangerous thing like that... Scary stuff. You've got us old guys shakin' in our boots.
+83_0163|Then tuck your tail and run on home, you numbskull.{FD}I bet you're the type who got bullied by girls as a kid and bawled about it. One little poke and you'd be sniveling.{FD}Don't think junk like this is going to scare me. Your taste is a million years out of date. Now get lost, you limp-dicked crybaby.
+83_0164|Whoooa, amazing!
+83_0165|This is no time to be impressed!
+83_0166|Why, you...! Thought you were just some little girl, and here you go gettin' cocky. You ain't goin' home in one piece!
+83_0167|Noa! Those two Hercules are illegally modified. Take them down now!
+83_0168|Roger!
+83_0169|Stop resisting and shut down your Labor.
+83_0170|Shut yer trap, dumbass! Want me to shove my hand up your ass and scoop your brains out?!
+83_0171|Why would a high schooler do something this reckless?
+83_0172|I did it because I wanted to. Get off my back.
+83_0173|We got through to her school. A teacher's coming to pick her up right away.
+83_0174|...
+83_0175|Hey, Asuma. I think that girl was crying. Don't you think she had her reasons?
+83_0176|What do you want me to do about it? I don't get what kids that age are thinking.
+83_0177|Mmm, I know, but still...
+83_0178|Mizuho... was it? Let's hear your side of it.
+83_0179|If you don't want to talk, that's fine, too.{FD}But if we don't know what's going on, the police can't come help the next time the Nindo-gumi raids you.
+83_0180|This is blackmail, isn't it?
+83_0181|Shh!
+83_0182|Last year, after Grandpa... after the boss collapsed, we kept losing members.{FD}Then those Nindo-gumi thugs started strutting around like they owned the place.{FD}Protection money, this fee, that fee... They've been shaking down honest people.
+83_0183|This is playing out just like an old yakuza movie I saw.
+83_0184|So I decided it couldn't go on like this, and that I'd settle it all in one go.
+83_0185|We understand the situation, so leave the rest to the police. We'll do right by you.
+83_0186|Can I trust you?
+83_0187|Hm... Well, you'll just have to trust us. We'll make an effort. We'll give it a try.
+83_0188|...All right. But you have to. Absolutely.{FD}If you break your promise, I'll come raid Special Vehicles Section 2 next.
+83_0189|Good grief.

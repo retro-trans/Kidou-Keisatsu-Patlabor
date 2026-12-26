@@ -1,0 +1,65 @@
+84_0494|Is everybody awake?
+84_0495|*yaaawn* Yesh, shir. Wide awake.
+84_0496|I'm still a little sleepy, though. *yawn*
+84_0497|Hey!! What are you slacking off for?! Stand up straight! So, Captain! What's happened, sir?!
+84_0498|Something that looks like a Labor has appeared on the Bayshore Route of the Metropolitan Expressway and is disrupting traffic. Does that wake you up?
+84_0499|"Looks like" means it hasn't been identified yet?
+84_0500|Actually, it seems to be a Type 7, made by Schaft.{FD}The traffic mobile unit is out there, but against that, they probably won't stand a chance.
+84_0501|That's a real, honest-to-goodness military Labor! What's something like that doing on the expressway?
+84_0502|That's what we don't know. But I do know it's not just somebody fooling around.
+84_0503|Then we can't stay here! There's not a moment to lose!
+84_0504|That's the idea. You'll get a late-night bonus, too. Do your best, everyone.
+84_0505|Asuma. This is the Rainbow Bridge.
+84_0506|Huh? You can't even see the ocean from here anymore. They've started filling it in.
+84_0507|I don't think that matters. Couples are like that, aren't they?
+84_0508|Ohh, I see. Now that really is none of our business.{FD}Noa, I'll fill you in on what we know so far.{FD}The Type 7's heading from here toward the Hamazaki Interchange.{FD}The mobile unit's cordon got broken through in no time.{FD}Well, just like the captain predicted.
+84_0509|It is a Type 7, after all.
+84_0510|So here's the plan. Ohta's team gets on the expressway at Hamazaki, and we catch it in a pincer. I hate to say it, but we're a little outmatched by a Type 7's brute strength.
+84_0511|Yeah. Just a little.
+84_0512|All right, let's get this over with. It'd be a shame to spoil the lovers' sweet time together.
+84_0513|Ahahaha! It's weird hearing you say something like that, Asuma.
+84_0514|Shut up! Noa, we can't wait for the traffic to clear, so we're heading out. Raise her up, Hiromi.
+84_0515|*giggle* ...Oh, sorry. Raising her up.
+84_0516|They say the Rainbow Bridge is a popular spot, because you can see the whole Babylon Project from it.
+84_0517|Good grief. I only hope there isn't an accident.{FD}Officer Ohta, I'll brief you while we have the chance.{FD}The Type 7 is heading this way from the direction of Odaiba.{FD}Apparently it broke through the mobile unit's cordon about 15 minutes ago.
+84_0518|Just as the captain predicted, then.
+84_0519|The plan is to catch the Type 7 in a pincer between us and Unit 1, which is getting on the expressway at Odaiba. Even for an Ingram, it's a dangerous opponent to face alone.
+84_0520|They say a lion fights with all its strength, no matter who the opponent is.
+84_0521|At this rate, Unit 1 may run into the Type 7 before we do. All right, let's send out the Ingram.
+84_0522|Roger! Shinshi, raise it!
+84_0523|Please be careful, Ohta. I'm raising it now.
+84_0524|There it is! The Type 7!
+84_0525|Good, I'll get in touch with Ohta...
+84_0526|Whoa! What the hell?!
+84_0527|Asuma, it's an explosion! Someone's planted explosives or something!
+84_0528|What?!{FD}Noa! We're going to deal with the explosives!
+84_0529|Okay. Be careful, both of you.
+84_0530|I've found it! The Type 7! It's still some distance off, but...
+84_0531|Whoa! What the hell was that?!
+84_0532|Ohta! It's no good! It's an explosion!
+84_0533|Ohta, get back! Officer Shinshi and I are going to remove the explosives! Officer Ohta, you handle the Type 7!
+84_0534|Roger!
+84_0535|You there, in the Type 7! Stop right now!
+84_0536|Type 7:\n...
+84_0537|Give it up! You can't win!
+84_0538|Dammit! You're making fools of the police!
+84_0539|Noa! The Type 7's coming this way!
+84_0540|Where's Ohta?
+84_0541|No good. He's not here yet!
+84_0542|Ohta! Hold off the Type 7, quickly!
+84_0543|What the hell are Izumi and Unit 1 doing?!
+84_0544|Unit 1 hasn't arrived yet! You have to handle it on your own, Ohta!!
+84_0545|Noa! What are you doing? We're over here!
+84_0546|Izumi! H-help...!
+84_0547|Ohta! The Type 7! Hurry!
+84_0548|Yiiikes! Tamikooo!
+84_0549|Take that! Had enough? *pant* *wheeze*
+84_0550|Okaaay, we're about done here, too.
+84_0551|We're late, but it looks like you're all right.
+84_0552|Oh! Looks like Unit 2 has arrived, too.
+84_0553|We'll have to move the Type 7.
+84_0554|I'll go get the carrier. What a pain in the neck.
+84_0555|We have to take the operator into custody, too. We'll need a car.
+84_0556|Aww! It's over already?
+84_0557|Finally got here, huh? I'm all it takes to handle something like this!
+84_0558|We're finished over here, too.

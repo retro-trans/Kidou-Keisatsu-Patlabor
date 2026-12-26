@@ -1,0 +1,48 @@
+83_0263|We've had a report that a suspicious Labor is prowling around a hotel near Inokashira Park in Kichijoji.
+83_0264|Don't you think somebody's using a Labor to go peeping?
+83_0265|Eww, Asuma, you sound like a dirty old man!
+83_0266|I was only saying. It's a joke, come on.
+83_0267|Yeah, right. Ugh, gross.
+83_0268|What are you jabbering about, wasting time on that garbage? We're moving out! Move out!
+83_0269|Yep, yep, what Ohta said.
+83_0270|Noa, this is a residential area. Take it carefully.
+83_0271|Roger. Unit 1, heading out.
+83_0272|Izumi, I'm raising her up.
+83_0288|Ohta, this is a residential area. Please act with care.
+83_0289|Shinshi, raise Unit 2!
+83_0290|Roger.
+83_0282|Operator, stop your Labor and get out of the machine immediately.
+83_0296|Attention, operator! Stop your Labor at once and get out of the machine!
+83_0283|Don't you get in my way!
+83_0300|This good-for-nothing won't even do any work, all he does is chase women's butts!
+83_0301|Husband:\nEeek! Have mercy! I'll never do it again. I swear, I really swear!
+83_0302|Your husband seems to be sorry, so how about forgiving him now?
+83_0303|I've let him off seven times, and this makes eight!
+83_0304|Whoa, that's really something. Wait, this is no time to be impressed, is it? Sorry.
+83_0305|Eight times is an awful lot, though. Isn't there some psychological reason for it?
+83_0306|Husband:\nTh-that's right! You can see for yourselves what a harsh woman she is. So I just can't help looking for a little breather, having a little nibble on the side, you know. Heh heh.
+83_0307|You're still saying things like that?! And just who's this harsh woman, huh?
+83_0308|Husband:\nKidding, kidding. Of course I'm kidding, honey.
+83_0309|Somehow... I get the feeling these two are a well-balanced couple, in their own way.
+83_0310|Mm. Like they say, even a dog won't touch a married couple's spat. That wraps up this call.
+83_0273|Come ooout! I know you're in there with a woman!{FD}If you don't come out, I'll flatten you, hotel and all!
+83_0274|Looks like it's a woman on board. What's she up to?
+83_0275|She's come in a Labor to catch her husband cheating and let him have it, that's what that is.
+83_0276|Oh! Somebody came out. Is that the husband?
+83_0291|Looks like it's a woman on board. What the hell is she doing?
+83_0292|It seems we've walked right in on the scene of an affair.
+83_0293|Oh! Somebody has come out. Would that be the husband?
+83_0277|You! This time I am never, everrr going to forgive you. Get ready!
+83_0278|Husband:\nEeeeeek! She's gonna kill me!
+83_0279|Grrr! Hold it right there! You're not getting away!
+83_0280|Oh no! That woman means it!
+83_0281|After her, Noa! Stop that old lady's Labor!
+83_0294|What a crazy old lady. Is she seriously trying to kill her husband?
+83_0295|Stop her, quickly. Ohta!
+83_0284|Husband:\nGyaaaaaah!
+83_0285|Aah! Grab him that hard with a Labor's arm and a human being will...!
+83_0286|Husband:\nUrk...
+83_0287|Oh, m-man...
+83_0297|H-hey! No more rough stuff! Cut it out, I said!
+83_0298|Shinshi, please contact an ambulance and a hospital.
+83_0299|A woman's fury really is a terrifying thing, isn't it?

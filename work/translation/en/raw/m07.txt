@@ -1,0 +1,58 @@
+83_0376|Sorry, I know you're all tired. A Labor's suddenly gone on a rampage at a road construction site by Kunitachi Station. We have to go and bring it under control.
+83_0377|What now? Another drunk?
+83_0378|No. Sounds like the operator's sober, and experienced, too.{FD}The cause seems to be the Labor, not the man.
+83_0379|A Labor running wild...?
+83_0380|That brings back some bad memories.
+83_0381|Now, now. No gloomy faces, please. Come on, we're heading out.
+83_0382|Y-yes, sir.
+83_0383|...When this is over, shall we all go for a drink? It's been a while.
+83_0384|Really?
+83_0385|Yeah. Let's get there quick and get back quick.
+83_0386|Let's take it down before the houses nearby get damaged. I bet the captain's buying tonight.
+83_0387|Wow. Is that what you were thinking about, Asuma?
+83_0388|What, you're not happy about it?
+83_0389|...I'm happy.
+83_0390|*giggle* Izumi, I'm raising her up.
+83_0391|Huh? It's here again! The red one!
+83_0392|What? No way! You sure you're not half asleep?
+83_0393|I am not!{FD}What is that thing? It looks like an Ingram.
+83_0394|It doesn't just look like one. It's the spitting image.
+83_0395|Salamander has arrived!{FD}Insolent Labors who disturb the peace of this world! In place of Special Vehicles Section 2, I, Salamander, shall punish you!
+83_0396|Who the hell is that? Noa! Stop him!
+83_0397|Ah! He's fast!
+83_0398|Whoa. He's strong.
+83_0399|Hahaha! Evil has never once prospered in this world!{FD}Now then, Section 2, I leave the cleanup to you.{FD}Farewell! Hahahaha...
+83_0400|What does he mean, "Hahaha"? That clown.
+83_0401|He's gone. He's not on the radar, either. What do we do?
+83_0402|Look for him. He's got to be hiding nearby.{FD}Something that big can't just vanish into thin air.
+83_0403|He's not anywhere, Asuma.
+83_0404|He's really not there? That can't be right. He has to be somewhere.
+83_0405|All three of us can't be half asleep...{FD}can we?
+83_0406|It's no good. I can't find him.
+83_0407|Nothing over here, either.
+83_0408|No luck after all. Damn. We'd better pull out for now.
+83_0409|I don't think it'll give you any trouble, but stay alert.
+83_0410|I know. Five minutes should be plenty. Shinshi, raise it!
+83_0411|Roger. Raising Unit 2.
+83_0412|What's that? Sergeant, another Labor's shown up!
+83_0413|That can't be... The report only mentioned one.
+83_0414|It looks exactly like an Ingram! It's a red Ingram!
+83_0415|If this is some kind of prank, it's dangerous. Ohta! Stop that one first!
+83_0416|Whoa! He's fast!
+83_0417|...He's unbelievably strong.
+83_0418|Ugh, look at all this smoke. My throat's a bit scratchy... *cough*
+83_0419|What the...?! Where'd he go? Dammit, I can't see a thing!
+83_0420|There's nothing on radar. But he must still be close by. Find him, Ohta.
+83_0421|Where are youuu?! Come ouuut!
+83_0422|Let's widen the search a little. Something that big can't simply vanish.
+83_0423|You're right. I'll try looking over here.
+83_0424|That's strange. Where could he have gone?
+83_0425|You had no luck either, Shinshi? It doesn't sit right with me. What's going on?
+83_0426|Where are youuu?! Come on ouuut!
+83_0427|Officer Ohta, that's enough.{FD}If you keep shouting, you'll disturb the neighborhood.{FD}Let's pull back for now.
+83_0428|Bulldog:\nOw, ow, ow! Carry me a little more gently, will ya?
+83_0429|There's something I'd like to ask you. About the Labor running wild...
+83_0430|Bulldog:\nThe foot pedal snapped on me. That damn piece of junk.
+83_0431|Oh. So that's all it was.
+83_0432|Bulldog:\nWhaddaya mean, "that's all"?!{FD}You lot dawdled so long that weird red thing got to use me for a plaything! And look at the state I'm in!
+83_0433|Ah, you're quite right. We'll take care that nothing like that happens again.

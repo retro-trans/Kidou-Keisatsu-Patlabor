@@ -1,0 +1,285 @@
+01-title|interbec logo|gallery/boot/s002
+01-title|opening story 1|gallery/attract0/s008
+01-title|opening story 2|gallery/attract0/s012
+01-title|opening story 3|gallery/attract0/s016
+01-title|opening story 4|gallery/attract0/s021
+01-title|opening story 5|gallery/attract0/s027
+01-title|logo appears|gallery/attract0/s037
+01-title|credits original comics|gallery/attract1/s004
+01-title|credits scenario|gallery/attract1/s010
+01-title|credits character design|gallery/attract1/s015
+01-title|credits mechanical design|gallery/attract1/s021
+01-title|title menu|gallery/boot/s016
+01-title|title menu continue|gallery/boot/s019
+01-title|continue empty slots|gallery/boot/s018
+01-title|continue saved slot|gallery/save/r003
+02-hq|main menu|gallery/save/r004
+02-hq|office menu|gallery/sound/s000
+02-hq|records menu|gallery/save/s002
+02-hq|records case 1 saved|gallery/save/s003
+02-hq|sound room|gallery/sound/s002
+02-hq|sound room SE|gallery/sound/s003
+02-hq|hangar unit 1|gallery/hangar/s002
+02-hq|hangar unit 2|play/g_unit2/s000
+02-hq|hangar spar or moves|play/g_h/s001
+02-hq|move types unit 1|gallery/hangar/s009
+02-hq|power moves|play/g_moves/s000
+02-hq|unit 2 menu|play/g_unit2/s001
+02-hq|unit 2 power moves|play/g_unit2/s003
+02-hq|unit 2 skill moves|play/g_unit2/s005
+02-hq|unit 2 combo locked|play/g_unit2/s006
+02-hq|spar gotoh offers|play/g_spar/s000
+02-hq|spar begin|play/g_spar/s010
+02-hq|spar fight|play/g_spar/s011
+02-hq|spar defence menu|play/g_spar/s014
+03-prologue|father and sumika|gallery/prologue/s001
+03-prologue|streamlining|gallery/prologue/s010
+03-prologue|mitaka|gallery/prologue/s022
+03-prologue|sawami arrives|gallery/prologue/s035
+03-prologue|sawami offer|gallery/prologue/s048
+03-prologue|weeding|play/c1_00/s020
+03-prologue|ohta angry|play/c1_00/s024
+03-prologue|asuma|play/c1_00/s025
+04-case01|case title|play/c1_00/s026
+04-case01|briefing|play/c1_01/s001
+04-case01|unit select|play/c1_01/s004
+04-case01|sortie or moves|play/c1_01/s005
+04-case01|truck 1|play/c1_01/s009
+04-case01|truck 2|play/c1_01/s011
+04-case01|truck 3|play/c1_01/s013
+04-case01|truck 4|play/c1_01/s015
+04-case01|truck 5|play/c1_01/s017
+04-case01|truck 6|play/c1_01/s020
+04-case01|map to scene|play/c1_01/s027
+04-case01|mission talk|play/c1_02/s003
+04-case01|boarding|gallery/case00/t110
+04-case01|launch|gallery/case00/t111
+04-case01|field|play/c1_02/s013
+04-case01|enemy close|play/c1_04/s009
+04-case01|enemy attacks|play/c1_04/s011
+04-case01|defence menu|gallery/d_dodge/s000
+04-case01|dodge|gallery/d_dodge/s008
+04-case01|guard|gallery/d_guard/s006
+04-case01|attack menu|gallery/am/s000
+04-case01|power menu|gallery/am/s001
+04-case01|skill menu|gallery/n1_skill/s000
+04-case01|attack punch|gallery/n1_punch/s003
+04-case01|enemy dodges|gallery/n1_punch/s007
+04-case01|defeated|gallery/over/s006
+04-case01|game over|gallery/over/s026
+04-case01|radio menu|gallery/ep1/s000
+04-case01|radio surrender|gallery/ep1/s001
+04-case01|radio talk|gallery/ep1/s003
+04-case01|he gives up|gallery/ep1/s007
+04-case01|epilogue|gallery/ep1/s015
+05-case02|case title|gallery/ep1/s027
+05-case02|briefing|play/c1_end/s021
+05-case02|unit 1 not ready|play/c1_end/s030
+05-case02|unit 2 select|play/c2_00/s000
+05-case02|map to scene|play/c2_00/s013
+05-case02|mission talk|play/c2_00/s018
+05-case02|field|play/c2_01/s009
+05-case02|enemy close|play/c2_02a/s009
+05-case02|enemy attack|play/c2_02a/s018
+05-case02|attack menu|gallery/a_punch/s000
+05-case02|power menu|gallery/a_punch/s001
+05-case02|skill menu|gallery/a_skill/s001
+05-case02|punch hits|gallery/a_punch/s008
+05-case02|kick hits|gallery/a_kick/s006
+05-case02|baton hits|gallery/a_baton/s008
+05-case02|cannon fires|gallery/a_skill2/s002
+05-case02|explosion fail|gallery/bad/s001
+05-case02|radio talk|gallery/a_radio/s002
+05-case02|choice 1|play/c2_bad/s001
+05-case02|choice 2|play/c2_good/s002
+05-case02|choice 3|play/c2_good/s006
+05-case02|choice 4|play/c2_end/s000
+05-case02|choice 5|play/c2_end/s004
+05-case02|choice 6|play/c2_end/s010
+05-case02|mission complete|play/c2_end/s011
+05-case02|epilogue|play/c2_end/s016
+06-case03|case title|gallery/case02/t064
+06-case03|briefing|gallery/case02/t075
+06-case03|map to scene|gallery/case02/t109
+06-case03|mission talk|gallery/case02/t116
+06-case03|alley talk|gallery/p02/s017
+06-case03|target far|gallery/p02/s023
+06-case04|case title|gallery/case03/t064
+06-case04|briefing|gallery/case03/t075
+06-case04|map to scene|gallery/case03/t111
+06-case04|mission talk|gallery/case03/t118
+06-case04|field|gallery/case03/t137
+06-case04|chasing|gallery/p03/s007
+06-case04|wrong target|gallery/p03/s011
+06-case04|oops|gallery/p03/s013
+06-case04|pig combo|gallery/combo4/s003
+06-case05|case title|gallery/case04/t064
+06-case05|briefing|gallery/case04/t075
+06-case05|map to scene|gallery/case04/t108
+06-case05|mission talk|gallery/case04/t115
+06-case05|wife|gallery/p04/s004
+06-case05|threat|gallery/p04/s012
+06-case05|punch|gallery/p04/s026
+06-case05|enemy close|gallery/p04/s022
+06-case06|case title|gallery/case05/t064
+06-case06|briefing|gallery/case05/t075
+06-case06|map to scene|gallery/case05/t114
+06-case06|mission talk|gallery/case05/t121
+06-case06|enemy|gallery/q05/s001
+06-case06|defence|gallery/q05/s002
+06-case06|hit|gallery/q05/s003
+06-case06|enemy close|gallery/q05/s005
+06-case06|skill menu|gallery/q05/s007
+06-case06|cannon hits|gallery/q05/s011
+06-case06|lock on|gallery/q05/s026
+06-case07|case title|gallery/case06/t064
+06-case07|briefing|gallery/case06/t075
+06-case07|map to scene|gallery/case06/t114
+06-case07|mission talk|gallery/case06/t122
+06-case07|field|gallery/p06/s001
+06-case08|case title|gallery/case07/t064
+06-case08|briefing|gallery/case07/t075
+06-case08|map to scene|gallery/case07/t112
+06-case08|mission talk|gallery/case07/t120
+06-case08|field|gallery/p07/s009
+06-case09|case title|gallery/case08/t064
+06-case09|briefing|gallery/case08/t075
+06-case09|wrong unit|gallery/case08/t110
+06-case09|unit 2 select|gallery/u08/s001
+06-case09|unit 2 map|gallery/u08/s019
+06-case09|unit 2 field|gallery/u08m/s003
+06-case10|case title|gallery/case09/t064
+06-case10|briefing|gallery/case09/t075
+06-case10|map to scene|gallery/case09/t113
+06-case10|mission talk|gallery/case09/t123
+06-case10|labors found|gallery/q09b/s004
+06-case10|talk|gallery/q09b/s008
+06-case10|bulldog talk|gallery/q09b/s012
+06-case10|prey talk|gallery/q09b/s017
+06-case11|case title|gallery/case10/t064
+06-case11|briefing|gallery/case10/t075
+06-case11|unit 1 trouble|gallery/q10/s001
+06-case11|noa insists|gallery/q10/s009
+06-case11|shinshi talk|gallery/q10/s007
+06-case12|case title|gallery/case11/t064
+06-case12|briefing|gallery/case11/t073
+06-case12|map to scene|gallery/case11/t103
+06-case12|mission talk|gallery/case11/t110
+06-case12|field|gallery/q11/s008
+06-case13|case title|gallery/case12/t064
+06-case13|briefing|gallery/case12/t075
+06-case13|map to scene|gallery/case12/t112
+06-case13|mission talk|gallery/case12/t120
+06-case13|field|gallery/q12/s003
+06-case14|case title|gallery/case13/t064
+06-case14|briefing|gallery/case13/t075
+06-case14|map to scene|gallery/case13/t110
+06-case14|mission talk|gallery/case13/t121
+06-case14|field|gallery/q13/s003
+06-case15|case title|gallery/case14/t064
+06-case15|briefing|gallery/case14/t075
+06-case15|map to scene|gallery/case14/t112
+06-case15|mission talk|gallery/case14/t120
+06-case15|lock on|gallery/q14/s001
+06-case15|cannon hits|gallery/q14/s007
+06-case15|enemy close|gallery/q14/s029
+06-case15|field|gallery/q14/s016
+06-case16|case title|gallery/case15/t064
+06-case16|briefing|gallery/case15/t075
+06-case16|mission talk|gallery/case15/t108
+06-case16|enemy|gallery/q15/s014
+06-case16|enemy attack|gallery/q15/s002
+06-case16|field|gallery/q15/s004
+06-case16|cannon hits|gallery/q15/s011
+06-case17|case title|gallery/case16/t064
+06-case17|briefing|gallery/case16/t075
+06-case17|map to scene|gallery/case16/t107
+06-case17|mission talk|gallery/case16/t115
+06-case17|field|gallery/q16/s005
+06-case17|turf|gallery/q16/s021
+06-case17|enemy|gallery/q16/s040
+06-case17|enemy attack|gallery/q16/s035
+06-case18|case title|gallery/case17/t064
+06-case18|briefing|gallery/case17/t075
+06-case18|map to scene|gallery/case17/t113
+06-case18|mission talk|gallery/case17/t120
+06-case18|field|gallery/q17/s006
+06-case18|enemy|gallery/q17/s010
+06-case18|enemy attack|gallery/q17/s011
+06-case18|enemy close-up|gallery/q17/s022
+06-case18|kicked|gallery/q17/s023
+06-case19|case title|gallery/case18/t064
+06-case19|mission talk|gallery/case18/t073
+06-case19|enemy|gallery/q18/s002
+06-case19|enemy attack|gallery/q18/s003
+06-case19|ohta talk|gallery/q18/s012
+06-case19|reply|gallery/q18/s014
+06-case19|hit|gallery/q18/s018
+06-case19|field|gallery/q18/s006
+06-case20|case title|gallery/case19/t064
+06-case20|mission talk|gallery/case19/t114
+06-case20|scene mitaka|gallery/scene89/s001
+06-case20|scene sawami|gallery/scene89/s006
+06-case20|scene shiro|gallery/scene89/s009
+06-case20|enemy|gallery/q19/s001
+06-case20|enemy attack|gallery/q19/s002
+06-case20|field|gallery/q19/s005
+06-case20|three enemies|gallery/q19/s031
+06-case20|cannon hits|gallery/q19/s011
+06-case21|case title|gallery/case20/t064
+06-case21|mission talk|gallery/case20/t138
+06-case21|scene sawami|gallery/scene8a/s002
+06-case21|scene father|gallery/scene8a/s008
+06-case21|scene sumika|gallery/scene8a/s019
+06-case21|gustav|gallery/q20b/s001
+06-case21|gustav gun|gallery/q20b/s002
+06-case21|hit|gallery/q20b/s003
+06-case21|talk 1|gallery/q20b/s006
+06-case21|talk 2|gallery/q20b/s011
+06-case21|talk 3|gallery/q20b/s023
+06-case21|charging|gallery/q20b/s028
+06-case21|defence menu|gallery/q20b/s031
+06-case21|field|gallery/q20b/s029
+07-battle-late|power menu full|gallery/menu16/s008
+07-battle-late|skill menu full|gallery/menu16/s015
+07-battle-late|ammo left cannon|gallery/menu16/s012
+07-battle-late|ammo left r-gun|gallery/menu16/s016
+07-battle-late|combo ready|gallery/menu16/s020
+07-battle-late|combo list|gallery/menu16/s021
+07-battle-late|combo case 4|gallery/combo4/s001
+07-battle-late|combo hits|gallery/menu16/s024
+07-battle-late|counter ready|gallery/radio20b/s001
+07-battle-late|counter hits|gallery/radio20b/s004
+07-battle-late|tackle|gallery/mv_tackle/s006
+07-battle-late|elbow|gallery/mv_elbow/s006
+07-battle-late|lariat|gallery/mv_lariat/s006
+07-battle-late|2x punch|gallery/mv_2xpunch/s005
+07-battle-late|dropkick|gallery/mv_dropkick/s008
+07-battle-late|throw|gallery/mv_throw/s010
+07-battle-late|baton drawn|gallery/mv_batonjab/s003
+07-battle-late|baton jab|gallery/mv_batonjab/s009
+07-battle-late|baton low|gallery/mv_batonlow/s010
+07-battle-late|sweep|gallery/mv_sweep/s004
+07-battle-late|wire|gallery/mv_wire/s004
+07-battle-late|r-gun|gallery/mv_rgun/s006
+07-battle-late|armlock|gallery/mv_armlock/s006
+07-battle-late|radio warning case 15|gallery/rad15/s003
+07-battle-late|radio nobody aboard|gallery/rad15/s004
+07-battle-late|radio case 20|gallery/rad20/s003
+07-battle-late|radio case 20 reply|gallery/rad20/s005
+07-battle-late|too far hint|gallery/hint/s002
+08-ending|section 2 together|gallery/ending_ok/s005
+08-ending|noa hopes|gallery/ending_ok/s010
+08-ending|asuma asks|gallery/ending_ok/s017
+08-ending|noa answers|gallery/ending_ok/s024
+08-ending|asuma relieved|gallery/ending_ok/s028
+08-ending|noa thanks|gallery/ending_ok/s032
+08-ending|lets go back|gallery/ending_ok/s039
+08-ending|staff roll 1|gallery/ending_ok/s052
+08-ending|staff roll 2|gallery/ending_ok/s063
+08-ending|staff roll 3|gallery/ending_ok/s079
+08-ending|staff roll 4|gallery/ending_ok/s091
+08-ending|staff roll 5|gallery/ending_ok/s101
+08-ending|presented by|gallery/ending_tail/s111
+08-ending|the end|gallery/ending_tail/s120
+08-ending|closing hint|gallery/ending_tail/s130

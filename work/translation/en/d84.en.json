@@ -1,0 +1,3592 @@
+[
+{
+"id": "d84_0000",
+"sha1": "80b5346335b8",
+"en": "Something appeared last night inside a Babylon Project work zone, I'm told."
+},
+{
+"id": "d84_0001",
+"sha1": "769fb4873c66",
+"en": "Appeared? What appeared?"
+},
+{
+"id": "d84_0002",
+"sha1": "c2fc61fa2b2d",
+"en": "A ghost."
+},
+{
+"id": "d84_0003",
+"sha1": "986f57c3e9e4",
+"en": "Captain! Please don't make jokes in such poor taste!"
+},
+{
+"id": "d84_0004",
+"sha1": "d8deb22ddabb",
+"en": "It's no joke, as it happens.{FD}Several Labors were moving around a construction site after work had finished for the day. A guard thought it was odd, so he got in a Labor and went closer, and all of a sudden, poof... they vanished into thin air.{FD}He got scared and tried to run, only to find himself surrounded by the very Labors that had disappeared."
+},
+{
+"id": "d84_0005",
+"sha1": "090b7844403f",
+"en": "...*gulp*"
+},
+{
+"id": "d84_0006",
+"sha1": "6a9d20bf0c46",
+"en": "The guard attacked on reflex, but everything he threw at them went straight through. He couldn't feel a thing connect. On top of that, his battery started draining fast.{FD}He abandoned the Labor and ran for his life. That's about the gist of it."
+},
+{
+"id": "d84_0007",
+"sha1": "e56a72945423",
+"en": "Captain, this site wouldn't happen to be Zone 49, would it?"
+},
+{
+"id": "d84_0008",
+"sha1": "70a7643135e4",
+"en": "Oh, you know about it, Shinohara?"
+},
+{
+"id": "d84_0009",
+"sha1": "e5a72fb8edf7",
+"en": "That place is famous for being haunted. I think there was a Labor accident there a few years ago, and several people died. There should be a memorial stone."
+},
+{
+"id": "d84_0010",
+"sha1": "959e723b20cc",
+"en": "Wh-what nonsense are you talking? I'm sure it was somebody's mistake!"
+},
+{
+"id": "d84_0011",
+"sha1": "cb05d9a7975c",
+"en": "Still, now that we've got a dispatch order, we have to go.{FD}Izumi and Shinohara are on night duty tonight, right? You two go and take a look."
+},
+{
+"id": "d84_0012",
+"sha1": "ee20cb658e85",
+"en": "Roger."
+},
+{
+"id": "d84_0013",
+"sha1": "bbb18647fc42",
+"en": "Understood."
+},
+{
+"id": "d84_0014",
+"sha1": "79bcc33db1f3",
+"en": "*phew*"
+},
+{
+"id": "d84_0015",
+"sha1": "cb621fb7e42f",
+"en": "Isn't it the little lady's team on duty today?"
+},
+{
+"id": "d84_0016",
+"sha1": "2a386ad36e1d",
+"en": "Chieeef!"
+},
+{
+"id": "d84_0017",
+"sha1": "fd75476c9042",
+"en": "What is it, Shige?"
+},
+{
+"id": "d84_0018",
+"sha1": "34ec6208bcde",
+"en": "Unit 1's acting up a little..."
+},
+{
+"id": "d84_0019",
+"sha1": "f7f14382bf22",
+"en": "You telling me it can't go out?"
+},
+{
+"id": "d84_0020",
+"sha1": "3ed7e2a71316",
+"en": "Right. The repairs are gonna take a while."
+},
+{
+"id": "d84_0021",
+"sha1": "8c592f22f2fe",
+"en": "Can't be helped. I'll go have a word with Gotoh."
+},
+{
+"id": "d84_0022",
+"sha1": "72b13a51d290",
+"en": "Seems Unit 1's not in great shape. Kumagami, Ohta, sorry, but could you trade places with Izumi's team?"
+},
+{
+"id": "d84_0023",
+"sha1": "4352e97caf88",
+"en": "U-understood. We just have to go, right?!"
+},
+{
+"id": "d84_0024",
+"sha1": "abb98517abd2",
+"en": "You all right? You can switch with Shinohara if you like."
+},
+{
+"id": "d84_0025",
+"sha1": "1270cc4d7cc6",
+"en": "I'm going! I'm perfectly all right!"
+},
+{
+"id": "d84_0026",
+"sha1": "8591c622bbb5",
+"en": "Shall I raise it, Ohta?"
+},
+{
+"id": "d84_0027",
+"sha1": "67c5aec80966",
+"en": "Yeah! Ready when you are!"
+},
+{
+"id": "d84_0028",
+"sha1": "956cdf18b129",
+"en": "There's no such thing as ghosts. I'm sure it was just an optical illusion or something."
+},
+{
+"id": "d84_0029",
+"sha1": "716f5463432a",
+"en": "Sergea..."
+},
+{
+"id": "d84_0030",
+"sha1": "dafffa321f52",
+"en": "Eeeeek! No!{FD}I can't see it! It's a lie! It's all nonsense!"
+},
+{
+"id": "d84_0031",
+"sha1": "3486f11d9e27",
+"en": "A-are you all right?"
+},
+{
+"id": "d84_0032",
+"sha1": "6a092dfc1cc0",
+"en": "Oh! Wait, was I just...?"
+},
+{
+"id": "d84_0033",
+"sha1": "4cc5335a2317",
+"en": "A-anyway, I'm raising Unit 2 now."
+},
+{
+"id": "d84_0034",
+"sha1": "a1ee5fab180f",
+"en": "Sergeant, something's wrong. My monitor's acting up."
+},
+{
+"id": "d84_0035",
+"sha1": "a4357548a743",
+"en": "Mine's breaking up, too."
+},
+{
+"id": "d84_0036",
+"sha1": "986ba4d5d15d",
+"en": "Then it really is that ghost's..."
+},
+{
+"id": "d84_0037",
+"sha1": "2bef624a8ebe",
+"en": "Don't be ridiculous! It's only malfunctioning!{FD}We'll have to ask Chief Sakaki to do some maintenance, won't we?!"
+},
+{
+"id": "d84_0038",
+"sha1": "b1a1faf49fcb",
+"en": "But I've got this strange, nasty kind of feeling..."
+},
+{
+"id": "d84_0039",
+"sha1": "ca4f2b654fb2",
+"en": "O-Officer Ohta! We are on duty! Kindly refrain from idle chatter!"
+},
+{
+"id": "d84_0040",
+"sha1": "6b8fd90fc649",
+"en": "Whoa! What the hell's that?! Sergeant, do you see it?"
+},
+{
+"id": "d84_0041",
+"sha1": "686071ca8ae4",
+"en": "..."
+},
+{
+"id": "d84_0042",
+"sha1": "ca3244a27ccc",
+"en": "It's no use. She's fainted."
+},
+{
+"id": "d84_0043",
+"sha1": "014b20674c47",
+"en": "Dammit! Ghost or goblin, a Labor's still a Labor! Come and get me!"
+},
+{
+"id": "d84_0044",
+"sha1": "0dcd404e86db",
+"en": "My battery's draining fast. What's going on?"
+},
+{
+"id": "d84_0045",
+"sha1": "e66ab3260901",
+"en": "Damn! My gun went off?!"
+},
+{
+"id": "d84_0046",
+"sha1": "f16b80834728",
+"en": "It's a curse! We've been hexed!"
+},
+{
+"id": "d84_0047",
+"sha1": "380aca609a43",
+"en": "I can't help feeling we're being lured in. Shinshi, we're going after them!"
+},
+{
+"id": "d84_0048",
+"sha1": "c1d3cd70ad69",
+"en": "P-please don't do anything reckless, okay?"
+},
+{
+"id": "d84_0049",
+"sha1": "2cbdc7259010",
+"en": "What is this place?"
+},
+{
+"id": "d84_0050",
+"sha1": "0cfece5d194c",
+"en": "Isn't it a materials yard? According to the map, it should be."
+},
+{
+"id": "d84_0051",
+"sha1": "dd60ec3f9dbe",
+"en": "What are they doing, wandering around those steel beams?"
+},
+{
+"id": "d84_0052",
+"sha1": "7a729037d2f6",
+"en": "They look like they're trying to tell us something."
+},
+{
+"id": "d84_0053",
+"sha1": "19fb5729ab79",
+"en": "I don't get it. What do you want to say?!"
+},
+{
+"id": "d84_0054",
+"sha1": "edf03a3aff71",
+"en": "It almost looks like they're pointing down. I wonder what it is."
+},
+{
+"id": "d84_0055",
+"sha1": "7232919759bb",
+"en": "I have no idea! What am I supposed to do?!"
+},
+{
+"id": "d84_0056",
+"sha1": "cd1ce0f23603",
+"en": "For now, why don't you try moving the things around there?{FD}Oh, but you can't use your gun."
+},
+{
+"id": "d84_0057",
+"sha1": "341945f530e5",
+"en": "What's this? A memorial stone?"
+},
+{
+"id": "d84_0058",
+"sha1": "4d1dcfdb01b3",
+"en": "Maybe this is what they wanted to tell us, Ohta."
+},
+{
+"id": "d84_0059",
+"sha1": "256010415048",
+"en": "You sure? Is this what you wanted?"
+},
+{
+"id": "d84_0060",
+"sha1": "9e6052bca793",
+"en": "Oh! You're right. My monitor's working again!"
+},
+{
+"id": "d84_0061",
+"sha1": "dc5681526c64",
+"en": "Mine, too. The engine starts now as well."
+},
+{
+"id": "d84_0062",
+"sha1": "a7f46f6e5540",
+"en": "...Mmm. Oh? Where am I?"
+},
+{
+"id": "d84_0063",
+"sha1": "eca22a782958",
+"en": "Ah, you're awake? Look, the ghosts are fading away."
+},
+{
+"id": "d84_0064",
+"sha1": "686071ca8ae4",
+"en": "..."
+},
+{
+"id": "d84_0065",
+"sha1": "51fb753ce91c",
+"en": "Oh, no. I've scared her again."
+},
+{
+"id": "d84_0066",
+"sha1": "0eea7b138331",
+"en": "We've had word that a Labor broke into a church in Higashi-Nakano and carried off the bride.{FD}We don't have the details yet. Division 2, get to the scene, fast."
+},
+{
+"id": "d84_0067",
+"sha1": "f3b04cb7c7a0",
+"en": "Carrying off a bride... It's like something out of a movie."
+},
+{
+"id": "d84_0068",
+"sha1": "7ca196bdfadf",
+"en": "Don't be dumb. It could be a kidnapping. Take it lightly and we'll blow it."
+},
+{
+"id": "d84_0069",
+"sha1": "5ab006871ce9",
+"en": "Can everyone hear me? According to the people there, the bride was carried off in a Hishii Hercules.{FD}And I've just got word that two Chimairas from Kojima Security Services are chasing it."
+},
+{
+"id": "d84_0070",
+"sha1": "18984a979195",
+"en": "What are a security company's Labors doing out here? And Chimairas, at that? Those are practically military."
+},
+{
+"id": "d84_0071",
+"sha1": "4a0e1c0182d2",
+"en": "The wedding was between the daughter of the president of that Kyoei Real Estate and the son of Kojima's president."
+},
+{
+"id": "d84_0072",
+"sha1": "23ce40fde477",
+"en": "What do you mean, \"that\" Kyoei Real Estate?"
+},
+{
+"id": "d84_0073",
+"sha1": "7a043e63547c",
+"en": "The company that was about to go under until some other company bailed it out with a loan. It was in the paper the other day, remember?"
+},
+{
+"id": "d84_0074",
+"sha1": "7cdec99cd723",
+"en": "Oh! Wasn't it Kojima Security that bailed them out?"
+},
+{
+"id": "d84_0075",
+"sha1": "328329e6492a",
+"en": "Was it? Still, bringing Labors to a wedding... I'll never understand what rich people do."
+},
+{
+"id": "d84_0076",
+"sha1": "dfe6e7fdf40c",
+"en": "Anyway, get in touch with the security company's Labors and head for the scene.{FD}If it's a kidnapping for ransom, this could get messy."
+},
+{
+"id": "d84_0077",
+"sha1": "5a66cfdc717b",
+"en": "Got it. Noa, the runaway Labor's heading our way.{FD}They've got a hostage. Don't do anything careless."
+},
+{
+"id": "d84_0078",
+"sha1": "594e65296913",
+"en": "Got it."
+},
+{
+"id": "d84_0079",
+"sha1": "fb884a7b54b3",
+"en": "Izumi, I'm raising her up."
+},
+{
+"id": "d84_0080",
+"sha1": "9439206a7a08",
+"en": "Why is a private security company chasing them?"
+},
+{
+"id": "d84_0081",
+"sha1": "391878e2991d",
+"en": "Kyoei Real Estate... I believe they were on the verge of bankruptcy until a loan put them back on their feet."
+},
+{
+"id": "d84_0082",
+"sha1": "72eb8965a35e",
+"en": "That's right. And the lender was Kojima Security."
+},
+{
+"id": "d84_0083",
+"sha1": "de1c2e4a7e64",
+"en": "Kidnapping a company president's daughter is no small matter. What's the culprit after?"
+},
+{
+"id": "d84_0084",
+"sha1": "21cadb4a4368",
+"en": "That's what bothers me most. Get in touch with the security company's Labors and head for the scene."
+},
+{
+"id": "d84_0085",
+"sha1": "c7b0b0b4caeb",
+"en": "Roger. Officer Ohta, the runaway Labor is heading our way.{FD}They have a hostage. Don't do anything careless."
+},
+{
+"id": "d84_0086",
+"sha1": "ee20cb658e85",
+"en": "Roger."
+},
+{
+"id": "d84_0087",
+"sha1": "69584d0a4d09",
+"en": "Ohta, I'm raising it now."
+},
+{
+"id": "d84_0088",
+"sha1": "453e43ebc4da",
+"en": "Dammit! If that's how you want it, then I'll fight, too!"
+},
+{
+"id": "d84_0089",
+"sha1": "cd62fb0b6054",
+"en": "I-I'm not about to get caught in a place like this!"
+},
+{
+"id": "d84_0090",
+"sha1": "58602931c389",
+"en": "W-wait! Please, let us go!"
+},
+{
+"id": "d84_0091",
+"sha1": "2f93f552a472",
+"en": "Operator, release your hostage at once and get down from the Labor!"
+},
+{
+"id": "d84_0092",
+"sha1": "022c1a56687b",
+"en": "W-wait a second. I want you to hear us out."
+},
+{
+"id": "d84_0093",
+"sha1": "22abc09aa17d",
+"en": "Huh?"
+},
+{
+"id": "d84_0094",
+"sha1": "a74b940e65d3",
+"en": "Please, let us get away. This whole wedding was arranged by the parents to suit themselves. Junko doesn't want this marriage."
+},
+{
+"id": "d84_0095",
+"sha1": "954d6c209f5d",
+"en": "Asuma, who's Junko?"
+},
+{
+"id": "d84_0096",
+"sha1": "a0db2ffca2ef",
+"en": "That's the bride's name, I think."
+},
+{
+"id": "d84_0097",
+"sha1": "99aab6e119fb",
+"en": "I'm begging you. Please just let us go."
+},
+{
+"id": "d84_0098",
+"sha1": "d31b50485bc4",
+"en": "What's going on here? I'm completely lost."
+},
+{
+"id": "d84_0099",
+"sha1": "c5d2abe0c550",
+"en": "We've been seeing each other for five years. But my parents just wouldn't accept us, and at one point we gave up on getting married."
+},
+{
+"id": "d84_0100",
+"sha1": "115c4285d9e6",
+"en": "You gave up, so how did it come to this?"
+},
+{
+"id": "d84_0101",
+"sha1": "0f22353aaeb6",
+"en": "After what happened to my father's company, I was going to marry Kojima, because he'd rescued us.{FD}But then Kyosuke told me he still loved me after all..."
+},
+{
+"id": "d84_0102",
+"sha1": "5abc5fdd3e3e",
+"en": "They bought Junko with money! Kojima's a dirty bastard. He always has been."
+},
+{
+"id": "d84_0103",
+"sha1": "690251284db9",
+"en": "Wait, what? Do all three of you know each other?"
+},
+{
+"id": "d84_0104",
+"sha1": "70e6abc8edf5",
+"en": "He and I were at college together. He must have known that Junko and I were together all that time. Please! Let us get away!"
+},
+{
+"id": "d84_0105",
+"sha1": "33b560815c33",
+"en": "What naive nonsense is that, Kyosuke? You haven't changed a bit, either."
+},
+{
+"id": "d84_0106",
+"sha1": "f5d5f6466a5d",
+"en": "Kojima!"
+},
+{
+"id": "d84_0107",
+"sha1": "f4b2a0ed8e84",
+"en": "Junko, you can still come back. What are you going to do?"
+},
+{
+"id": "d84_0108",
+"sha1": "7a56c809719f",
+"en": "...N-no! I'm not going back!"
+},
+{
+"id": "d84_0109",
+"sha1": "d6a20cc5a918",
+"en": "What is it?"
+},
+{
+"id": "d84_0110",
+"sha1": "e9221b770a1a",
+"en": "Who's Junko?"
+},
+{
+"id": "d84_0111",
+"sha1": "f7c13a7be804",
+"en": "I believe that is the bride."
+},
+{
+"id": "d84_0112",
+"sha1": "a8205255e82d",
+"en": "What the hell is going on here?"
+},
+{
+"id": "d84_0113",
+"sha1": "8da6b4ea1eea",
+"en": "Then why are you doing this now, after all that?"
+},
+{
+"id": "d84_0114",
+"sha1": "2c60d13ed50d",
+"en": "Is there some connection between the three of you?"
+},
+{
+"id": "d84_0115",
+"sha1": "72e6d56253a8",
+"en": "Please, just spare Junko! I'm begging you!"
+},
+{
+"id": "d84_0116",
+"sha1": "340983cf486b",
+"en": "This is dangerous for civilians. Please stand back."
+},
+{
+"id": "d84_0117",
+"sha1": "d72cffd17507",
+"en": "Shut up! The police aren't supposed to meddle in civil matters!"
+},
+{
+"id": "d84_0118",
+"sha1": "0fb54bf4e60a",
+"en": "A-all right. I suppose I have no choice."
+},
+{
+"id": "d84_0119",
+"sha1": "f519a7e43e0b",
+"en": "Division 2 will take over from here. Please stand back."
+},
+{
+"id": "d84_0120",
+"sha1": "bfbc42a8eae0",
+"en": "Kyosuke. It's about time you grew up."
+},
+{
+"id": "d84_0121",
+"sha1": "77afeb3cf977",
+"en": "Damn it!"
+},
+{
+"id": "d84_0122",
+"sha1": "188138777200",
+"en": "Come along, Junko. We're going."
+},
+{
+"id": "d84_0123",
+"sha1": "f1305f7f24eb",
+"en": "Look at all this damage! This is outrageous! I'll sue you!"
+},
+{
+"id": "d84_0124",
+"sha1": "4f9c0d8f7d06",
+"en": "You're the ones who came at us, you know.{FD}This may be none of my business, but why don't you all sit down and talk it over?{FD}A marriage works when there's both money and love.{FD}It can work with only one of them, but it takes an awful lot of effort."
+},
+{
+"id": "d84_0125",
+"sha1": "cc5810bf2795",
+"en": "How dare you! Junko and I can get through anything!"
+},
+{
+"id": "d84_0126",
+"sha1": "5e63c82c2ba7",
+"en": "Is that so? Junko, when Kojima asked you just now, you hesitated a little, didn't you?"
+},
+{
+"id": "d84_0127",
+"sha1": "2d3af17be393",
+"en": "W-well, that's..."
+},
+{
+"id": "d84_0128",
+"sha1": "b97cb92926e9",
+"en": "And you, Kojima. You really don't understand women at all. You've got to woo her more romantically than that."
+},
+{
+"id": "d84_0129",
+"sha1": "978b8a1caf37",
+"en": "Hmph... H-how rude..."
+},
+{
+"id": "d84_0130",
+"sha1": "72d3add5363f",
+"en": "Well, give it some careful thought. All right, we're heading back."
+},
+{
+"id": "d84_0131",
+"sha1": "ea15fc0e0763",
+"en": "Sorry to do this half an hour before you're off duty, but I need you to go to Zone 13 of the Babylon Project."
+},
+{
+"id": "d84_0132",
+"sha1": "8f4f5532caeb",
+"en": "Has a Labor had an accident on the job, sir?"
+},
+{
+"id": "d84_0133",
+"sha1": "94af4938beb3",
+"en": "Not quite. Work's over for the day, but one Labor hasn't come back. If it's just an accident, we rescue it and that's that. If it isn't..."
+},
+{
+"id": "d84_0134",
+"sha1": "14d8cfb248a6",
+"en": "Zone 13 has an underground passage for transporting materials, doesn't it? I believe it's also used as a temporary materials yard."
+},
+{
+"id": "d84_0135",
+"sha1": "a95e638f997d",
+"en": "You don't think somebody wanted the steel beams, or tried to run off with the Labor?"
+},
+{
+"id": "d84_0136",
+"sha1": "42cfb76c965f",
+"en": "What would anybody do with those? They're big and heavy. You'd get caught in no time."
+},
+{
+"id": "d84_0137",
+"sha1": "81250c62baad",
+"en": "I suppose so. Then what could it be?"
+},
+{
+"id": "d84_0138",
+"sha1": "966baede81eb",
+"en": "Finding that out is our mission for now.{FD}What with that ghost business the other day, something's funny about that area. Whatever you do, don't let your guard down."
+},
+{
+"id": "d84_0139",
+"sha1": "53b227505c77",
+"en": "I'm sending you the map. This is one of the older zones in the Babylon Project. It's been expanded and patched together, so it's hard to follow."
+},
+{
+"id": "d84_0140",
+"sha1": "14ba0be070d4",
+"en": "Where's the underground passage?"
+},
+{
+"id": "d84_0141",
+"sha1": "685f4d2fa288",
+"en": "On the north side."
+},
+{
+"id": "d84_0142",
+"sha1": "70ec58c9e07a",
+"en": "So basically, we just keep on searching all the way along."
+},
+{
+"id": "d84_0143",
+"sha1": "23e4e77f7815",
+"en": "You make it sound really easy when you put it like that."
+},
+{
+"id": "d84_0144",
+"sha1": "e00ec8de1fcf",
+"en": "But the captain told us not to let our guard down, so please be careful.{FD}All right, I'm raising her up now."
+},
+{
+"id": "d84_0145",
+"sha1": "805045b44958",
+"en": "I'm sending you the map of Zone 13.{FD}The thing to watch for is its complicated layout, since it's an old zone."
+},
+{
+"id": "d84_0146",
+"sha1": "a2d4bd9446b5",
+"en": "Got it! So the underground passage runs from the north, right?"
+},
+{
+"id": "d84_0147",
+"sha1": "232a607f079d",
+"en": "Yes. I only hope we find the missing Labor before we get that far."
+},
+{
+"id": "d84_0148",
+"sha1": "ad7a0087a778",
+"en": "Leave it to me! Even if he tries to run, I won't let him get away!"
+},
+{
+"id": "d84_0149",
+"sha1": "ff4410fc0cd7",
+"en": "I'm hoping it's only broken down and can't move, or something like that.{FD}I'm raising it now, Ohta."
+},
+{
+"id": "d84_0150",
+"sha1": "91e1d125f79f",
+"en": "There it is! It's a Bulldog. Aah!"
+},
+{
+"id": "d84_0151",
+"sha1": "e1cb53447884",
+"en": "What? What's wrong?!"
+},
+{
+"id": "d84_0152",
+"sha1": "3cb895c61d3a",
+"en": "You there, in the Bulldog! Stop right now!"
+},
+{
+"id": "d84_0153",
+"sha1": "3fc078dbd55e",
+"en": "Bulldog:\n..."
+},
+{
+"id": "d84_0154",
+"sha1": "caeffba11b3c",
+"en": "Asuma! They're loading something onto a truck!"
+},
+{
+"id": "d84_0155",
+"sha1": "b01c04d4fc2b",
+"en": "Oh, hell! That's construction explosive! Noa, forget the Labor and stop that truck!"
+},
+{
+"id": "d84_0156",
+"sha1": "bb17d2c345e2",
+"en": "Got it!"
+},
+{
+"id": "d84_0157",
+"sha1": "c628ec56e98d",
+"en": "Out of the way! Grr... I'll get mad if you don't move!"
+},
+{
+"id": "d84_0158",
+"sha1": "52fbe11f6255",
+"en": "Leave it, Noa! Hurry!"
+},
+{
+"id": "d84_0159",
+"sha1": "c0cf35d1ccc1",
+"en": "I've found the Bulldog! Hm? There's a truck here, and they're working on something."
+},
+{
+"id": "d84_0160",
+"sha1": "ad01f066e04d",
+"en": "Oh! Ohta, stop them!"
+},
+{
+"id": "d84_0161",
+"sha1": "fe44d65e5a9a",
+"en": "Huh? Stop what, ma'am?"
+},
+{
+"id": "d84_0162",
+"sha1": "a74ca9c5a11a",
+"en": "The materials yard has construction explosives, too! That could be what they're loading. Get the truck! Hurry!"
+},
+{
+"id": "d84_0163",
+"sha1": "c5c949777fa8",
+"en": "Roger!"
+},
+{
+"id": "d84_0164",
+"sha1": "676f2a4129c0",
+"en": "Stop loading that! Grr! You're gonna get in my way?!"
+},
+{
+"id": "d84_0165",
+"sha1": "b8d4e6b9e131",
+"en": "Officer Ohta! You don't have time to bother with the Labor!"
+},
+{
+"id": "d84_0166",
+"sha1": "6376df9873a4",
+"en": "Stop, that's dangerous! Labor and truck, both of you stop right now!"
+},
+{
+"id": "d84_0167",
+"sha1": "d4ac3b5b2c96",
+"en": "What do you bastards think you're doing?! You're under arrest!"
+},
+{
+"id": "d84_0168",
+"sha1": "d46840ab84da",
+"en": "Noa! Dodge it! Those drums explode!"
+},
+{
+"id": "d84_0169",
+"sha1": "471ff99f305e",
+"en": "What?! Tell me sooner!"
+},
+{
+"id": "d84_0170",
+"sha1": "a3fff43e6d44",
+"en": "Officer Ohta, get back from the drums! They're going to explode!"
+},
+{
+"id": "d84_0171",
+"sha1": "9c6b02253bf1",
+"en": "Wh-what did you say?!"
+},
+{
+"id": "d84_0172",
+"sha1": "e030fffd9dce",
+"en": "Aah! It hit me!"
+},
+{
+"id": "d84_0173",
+"sha1": "160dc5cecc91",
+"en": "Calm down, Noa! Move carefully, and quickly!"
+},
+{
+"id": "d84_0174",
+"sha1": "360d9a761e84",
+"en": "Isn't that a contradiction?"
+},
+{
+"id": "d84_0175",
+"sha1": "fe4f7d29c4db",
+"en": "Whoa! This is bad, Asuma!"
+},
+{
+"id": "d84_0176",
+"sha1": "7498f019686b",
+"en": "It's too dangerous to take any more hits!"
+},
+{
+"id": "d84_0177",
+"sha1": "9e81188a04aa",
+"en": "S-so I can't afford another one, right...?"
+},
+{
+"id": "d84_0178",
+"sha1": "d6802cade432",
+"en": "Aaah! It's no good!"
+},
+{
+"id": "d84_0179",
+"sha1": "7835b4cf1b7c",
+"en": "Noa! Are you okay?!"
+},
+{
+"id": "d84_0180",
+"sha1": "a99f49a32c20",
+"en": "I'm okay, but my Ingram...!"
+},
+{
+"id": "d84_0181",
+"sha1": "25093a5d84ff",
+"en": "Whoa! Did it hit me?"
+},
+{
+"id": "d84_0182",
+"sha1": "14cc35877584",
+"en": "Calm down, Ohta! Move carefully!"
+},
+{
+"id": "d84_0183",
+"sha1": "2729a172ac9a",
+"en": "If I could do that, I wouldn't be having such a hard time."
+},
+{
+"id": "d84_0184",
+"sha1": "0e9b8791a56e",
+"en": "Gah! Damn it!"
+},
+{
+"id": "d84_0185",
+"sha1": "d56c9d0df95d",
+"en": "Officer Ohta! Any more hits will be dangerous!"
+},
+{
+"id": "d84_0186",
+"sha1": "f7f7b694ad9f",
+"en": "I-I know that!"
+},
+{
+"id": "d84_0187",
+"sha1": "e39297e70735",
+"en": "I'm ashamed of myself. They got me."
+},
+{
+"id": "d84_0188",
+"sha1": "06a3fc537488",
+"en": "There's nothing you could have done about that."
+},
+{
+"id": "d84_0189",
+"sha1": "145ea4000571",
+"en": "I did it! I've got you! Driver, give it up and stop the vehicle!"
+},
+{
+"id": "d84_0190",
+"sha1": "8da0a023c209",
+"en": "Driver:\n..."
+},
+{
+"id": "d84_0191",
+"sha1": "15479449534a",
+"en": "Grr... Would you just do as you're told already?!"
+},
+{
+"id": "d84_0192",
+"sha1": "65945951aa02",
+"en": "All right, give it up!"
+},
+{
+"id": "d84_0193",
+"sha1": "e06f812037a2",
+"en": "You still want to fight, you bastard?!"
+},
+{
+"id": "d84_0194",
+"sha1": "67260c74bda4",
+"en": "Good evening. You're every bit as good as I expected."
+},
+{
+"id": "d84_0195",
+"sha1": "a7950f1daad9",
+"en": "M-Ms... Sawada?"
+},
+{
+"id": "d84_0196",
+"sha1": "8698e9333196",
+"en": "...It's Sawami."
+},
+{
+"id": "d84_0197",
+"sha1": "7d64e21d2817",
+"en": "Oh, sorry."
+},
+{
+"id": "d84_0198",
+"sha1": "aef54b9d290f",
+"en": "Waah!"
+},
+{
+"id": "d84_0199",
+"sha1": "4e623b47eacf",
+"en": "I can't let myself be caught here. We'll meet again later."
+},
+{
+"id": "d84_0200",
+"sha1": "1db5c18094ab",
+"en": "Good evening. An Ingram really is impressive."
+},
+{
+"id": "d84_0201",
+"sha1": "0ad09140aedb",
+"en": "Wh-what are you...?!"
+},
+{
+"id": "d84_0202",
+"sha1": "c967eb44ad81",
+"en": "My name is Sawami. I'm pleased to make your acquaintance."
+},
+{
+"id": "d84_0203",
+"sha1": "add0a4fc5edb",
+"en": "What are you playing at?! Who are you?!"
+},
+{
+"id": "d84_0204",
+"sha1": "67b449c14918",
+"en": "Gwah!"
+},
+{
+"id": "d84_0205",
+"sha1": "b79258ba5a62",
+"en": "Let us meet again. For today, I'll take my leave here."
+},
+{
+"id": "d84_0206",
+"sha1": "ef97c184965b",
+"en": "Okaaay, listen up, everyone. It seems a Labor's gotten lost in a cave at the foot of Mt. Fuji."
+},
+{
+"id": "d84_0207",
+"sha1": "a20b2b811b97",
+"en": "Huh? What's that supposed to mean, sir?"
+},
+{
+"id": "d84_0208",
+"sha1": "93ce60bd2271",
+"en": "Does anyone know about the big cave they found recently near Fuji City?"
+},
+{
+"id": "d84_0209",
+"sha1": "a95a18e80b6a",
+"en": "Oh, I do. They say it's a major geological discovery.{FD}Apparently it's huge inside, more than ten meters high."
+},
+{
+"id": "d84_0210",
+"sha1": "40386cf6e2ea",
+"en": "Even an Ingram could fit in there."
+},
+{
+"id": "d84_0211",
+"sha1": "57c9cc483d16",
+"en": "And somebody actually did send a Labor in to survey it. That's the Labor that's gone missing. And that's where we come in."
+},
+{
+"id": "d84_0212",
+"sha1": "fe7f050e8aee",
+"en": "Understood. We just have to rescue that Labor, right?"
+},
+{
+"id": "d84_0213",
+"sha1": "072ed4284e1b",
+"en": "That's right. But it's like a maze in there, and it's big, too. If we aren't careful, we'll be the ones who go missing. Stay focused when you go in."
+},
+{
+"id": "d84_0214",
+"sha1": "df3601f1b302",
+"en": "Noa, there've been a lot of earthquakes around here lately.{FD}A quake could bring down the cave roof. Go carefully."
+},
+{
+"id": "d84_0215",
+"sha1": "686071ca8ae4",
+"en": "..."
+},
+{
+"id": "d84_0216",
+"sha1": "75bb267b362e",
+"en": "Noa! Did you get that?"
+},
+{
+"id": "d84_0217",
+"sha1": "d3921951d360",
+"en": "Huh? Y-yeah. I'm listening."
+},
+{
+"id": "d84_0218",
+"sha1": "f713a8b075f4",
+"en": "...Pull yourself together, will you? Matsui's looking into that Sawami woman. All we have to do is wait."
+},
+{
+"id": "d84_0219",
+"sha1": "dc17bc260735",
+"en": "I know. Unit 1, moving out."
+},
+{
+"id": "d84_0220",
+"sha1": "602025eb018c",
+"en": "Please be careful, Izumi."
+},
+{
+"id": "d84_0221",
+"sha1": "7d2f8aa61fc5",
+"en": "Aaah! The way's blocked!"
+},
+{
+"id": "d84_0222",
+"sha1": "c6856ac2ea8a",
+"en": "Calm down, Noa. There's got to be another way out.{FD}Take it slow, stay calm and look for the Tyrant.{FD}And don't turn off your radio, okay?"
+},
+{
+"id": "d84_0223",
+"sha1": "bfa0cfbf6619",
+"en": "O-okay."
+},
+{
+"id": "d84_0224",
+"sha1": "df7c27a92832",
+"en": "Don't rush. As long as you watch your battery, you'll be fine."
+},
+{
+"id": "d84_0225",
+"sha1": "401e6aeff246",
+"en": "Calm down. It's okay. I'll get you out of there, no matter what."
+},
+{
+"id": "d84_0226",
+"sha1": "ccc37f3acec7",
+"en": "Waah! Another earthquake!"
+},
+{
+"id": "d84_0227",
+"sha1": "9e0bfbacea70",
+"en": "There it is! The Tyrant!"
+},
+{
+"id": "d84_0228",
+"sha1": "ea8aa0ef3cac",
+"en": "You did it. Nice work."
+},
+{
+"id": "d84_0229",
+"sha1": "442afcce8456",
+"en": "Something's wrong with the Tyrant, Asuma! It looks like the operator can't control it!"
+},
+{
+"id": "d84_0230",
+"sha1": "7fce86c68aaf",
+"en": "Is the machine malfunctioning? You'll just have to force it to stop.{FD}Watch your surroundings. There might be another cave-in."
+},
+{
+"id": "d84_0231",
+"sha1": "6ab04697c45b",
+"en": "The Tyrant's been stopped. I've rescued the surveyor."
+},
+{
+"id": "d84_0232",
+"sha1": "3c7a47807233",
+"en": "Good. Now find another passage and get out of there."
+},
+{
+"id": "d84_0233",
+"sha1": "1c0d5edc06db",
+"en": "Eek, it's cold! What?! It's two below zero?!"
+},
+{
+"id": "d84_0234",
+"sha1": "4c01032c2f4c",
+"en": "Surveyor:\nWh-what is that?{FD}You! Shine your light on it, quickly!"
+},
+{
+"id": "d84_0235",
+"sha1": "57951c93ae00",
+"en": "H-hey! What's gotten into you all of a sudden?"
+},
+{
+"id": "d84_0236",
+"sha1": "2775bc71b60f",
+"en": "I-it's a monster..."
+},
+{
+"id": "d84_0237",
+"sha1": "313c80efd47f",
+"en": "Surveyor:\nA-amazing... This is amazing!{FD}It's an Allosaurus, from the Jurassic period! It's absolutely incredible! We did it!"
+},
+{
+"id": "d84_0238",
+"sha1": "5539ab7ca306",
+"en": "I-if you make that much noise, it'll happen aga...{FD}Aah!"
+},
+{
+"id": "d84_0239",
+"sha1": "ffd30a2db72c",
+"en": "We've got to get out of here! Hurry!"
+},
+{
+"id": "d84_0240",
+"sha1": "73f056e46671",
+"en": "Surveyor:\nHow could this happen?!{FD}The Allosaurus! The discovery of a lifetime... Dig it out with your Labor, quickly!"
+},
+{
+"id": "d84_0241",
+"sha1": "921420ebdbee",
+"en": "This is no time for that! There'll be aftershocks. Hurry!"
+},
+{
+"id": "d84_0242",
+"sha1": "4a7e85d22d7f",
+"en": "We made it! It's sunlight!"
+},
+{
+"id": "d84_0243",
+"sha1": "b23b73d0f8c4",
+"en": "You're not hurt? You had me worried sick."
+},
+{
+"id": "d84_0244",
+"sha1": "61bfb62fb33f",
+"en": "Asuma! We made an incredible discovery in there! A dinosaur! There was a dinosaur!"
+},
+{
+"id": "d84_0245",
+"sha1": "34caa55b7833",
+"en": "You've got to be kidding."
+},
+{
+"id": "d84_0246",
+"sha1": "45d25f4ff14d",
+"en": "Surveyor:\nNo, it's true. We have to put together a new survey team right away!"
+},
+{
+"id": "d84_0247",
+"sha1": "9e41d2b81b4c",
+"en": "If you get lost again, the police can't be held responsible. All right, let's pull out."
+},
+{
+"id": "d84_0248",
+"sha1": "48fa76ab4e65",
+"en": "It's no good, Asuma... My battery's... dea..."
+},
+{
+"id": "d84_0249",
+"sha1": "8184002d3cb6",
+"en": "Noa! What's wrong? Answer me! Noa!"
+},
+{
+"id": "d84_0250",
+"sha1": "ade44e50836c",
+"en": "..."
+},
+{
+"id": "d84_0251",
+"sha1": "0696fd845904",
+"en": "You there, in the Labor! What happened? Operator, please respond."
+},
+{
+"id": "d84_0252",
+"sha1": "686071ca8ae4",
+"en": "..."
+},
+{
+"id": "d84_0253",
+"sha1": "b51461a8944b",
+"en": "It looks like his comm system's down, too."
+},
+{
+"id": "d84_0254",
+"sha1": "f7563db5ab58",
+"en": "You idiot, Noa! What are you doing?!"
+},
+{
+"id": "d84_0255",
+"sha1": "26da85fba102",
+"en": "Waaah! The wall's coming down!"
+},
+{
+"id": "d84_0256",
+"sha1": "2bf102292b04",
+"en": "Ohta, there have been a lot of earthquakes in this area lately.{FD}One could bring down the cave roof, so proceed with caution."
+},
+{
+"id": "d84_0257",
+"sha1": "ef75e6b44c25",
+"en": "Roger, Sergeant Kumagami. Um..."
+},
+{
+"id": "d84_0258",
+"sha1": "58144cfc7dc2",
+"en": "What is it?"
+},
+{
+"id": "d84_0259",
+"sha1": "0380c1887a25",
+"en": "It's about the drum bomb culprit Izumi says she saw. There hasn't been any activity at all."
+},
+{
+"id": "d84_0260",
+"sha1": "7dfd865e561e",
+"en": "You're right. Does it bother you?"
+},
+{
+"id": "d84_0261",
+"sha1": "3d80526de2e4",
+"en": "Of course it does. Isn't there supposed to be more than ten drums still in their hands?"
+},
+{
+"id": "d84_0262",
+"sha1": "3753305c71a5",
+"en": "Ohta, may I raise it now?"
+},
+{
+"id": "d84_0263",
+"sha1": "e306fb31c1f4",
+"en": "Oh. R-right. First things first."
+},
+{
+"id": "d84_0264",
+"sha1": "c0eed16c661e",
+"en": "Whoa! Am I buried alive?!"
+},
+{
+"id": "d84_0265",
+"sha1": "6b7607f8a039",
+"en": "Officer Ohta, listen carefully. The carrier can't go any further from here.{FD}There should be another exit. Keep your radio on and look for the Tyrant."
+},
+{
+"id": "d84_0266",
+"sha1": "2244fb7c0302",
+"en": "U-understood."
+},
+{
+"id": "d84_0267",
+"sha1": "a14354839315",
+"en": "Move carefully, Ohta. You should keep an eye on your battery, too."
+},
+{
+"id": "d84_0268",
+"sha1": "0eeb4b947ffa",
+"en": "That's the way. You're still all right. Keep it up."
+},
+{
+"id": "d84_0269",
+"sha1": "117d03a2d180",
+"en": "Gah! Another quake?!"
+},
+{
+"id": "d84_0270",
+"sha1": "f7861977a54c",
+"en": "I've found the Tyrant!"
+},
+{
+"id": "d84_0271",
+"sha1": "37ac868d792b",
+"en": "Good work. Now you only have to find the exit."
+},
+{
+"id": "d84_0272",
+"sha1": "2a1f4590a1a1",
+"en": "It's moving strangely. Could something be wrong with the controls?"
+},
+{
+"id": "d84_0273",
+"sha1": "caa4dc5b9946",
+"en": "In any case, bring the Labor to a stop. Watch your surroundings. There could be another cave-in."
+},
+{
+"id": "d84_0274",
+"sha1": "8e0780da5088",
+"en": "The Tyrant's under control. The surveyor seems to be unharmed."
+},
+{
+"id": "d84_0275",
+"sha1": "282388459f1c",
+"en": "Understood. Find another passage and get out."
+},
+{
+"id": "d84_0276",
+"sha1": "f3057c013b32",
+"en": "What is this place? Looks like a dead end."
+},
+{
+"id": "d84_0277",
+"sha1": "bd3476be1199",
+"en": "What? Is something there?"
+},
+{
+"id": "d84_0278",
+"sha1": "939180cc861b",
+"en": "What the hell is this...? A monster?"
+},
+{
+"id": "d84_0279",
+"sha1": "c6e7c4143db6",
+"en": "H-hey! Don't get so excited.{FD}Whoa!"
+},
+{
+"id": "d84_0280",
+"sha1": "e39a5ea3afa4",
+"en": "Another quake! We're in danger if we don't get out of here fast!"
+},
+{
+"id": "d84_0281",
+"sha1": "f1d1b8bc5f0d",
+"en": "There's no time for that! Worry about yourself! Hurry!"
+},
+{
+"id": "d84_0282",
+"sha1": "82b3aee11433",
+"en": "We did it! We made it out!"
+},
+{
+"id": "d84_0283",
+"sha1": "bcf9f9183a10",
+"en": "I'm so glad. You did very well.{FD}...Is something the matter?"
+},
+{
+"id": "d84_0284",
+"sha1": "d8b36093a378",
+"en": "Well... We came across something strange on the way.{FD}The surveyor said it was a dinosaur, but..."
+},
+{
+"id": "d84_0285",
+"sha1": "25c662322dde",
+"en": "Really?"
+},
+{
+"id": "d84_0286",
+"sha1": "778a1c0b8d18",
+"en": "Surveyor:\nYes, that's right. We have to put together a new survey team right away!"
+},
+{
+"id": "d84_0287",
+"sha1": "88e185303264",
+"en": "Sergeant, I'm sor... My battery's... gone..."
+},
+{
+"id": "d84_0288",
+"sha1": "a6c59a5732df",
+"en": "What's the matter?! Please report in! Ohta!"
+},
+{
+"id": "d84_0289",
+"sha1": "cbdb37816561",
+"en": "What's going on in there? Answer me!"
+},
+{
+"id": "d84_0290",
+"sha1": "06af37117c1a",
+"en": "Can't even use the radio, huh? Dammit!"
+},
+{
+"id": "d84_0291",
+"sha1": "534bda8887a3",
+"en": "Stop that! If you do that...!"
+},
+{
+"id": "d84_0292",
+"sha1": "4f0df88cf071",
+"en": "Whoa! The wall! The dirt's coming down!"
+},
+{
+"id": "d84_0293",
+"sha1": "4606621bea72",
+"en": "Would you say you're all lucky people?"
+},
+{
+"id": "d84_0294",
+"sha1": "48dd7b6b1000",
+"en": "You mean raffles and lotteries and stuff? I've never won a thing."
+},
+{
+"id": "d84_0295",
+"sha1": "f97535d81c97",
+"en": "I'm not very lucky, either. I always get the tissues or some other booby prize."
+},
+{
+"id": "d84_0296",
+"sha1": "09e40086b9ca",
+"en": "My wife once won a VCR."
+},
+{
+"id": "d84_0297",
+"sha1": "6468949d3e08",
+"en": "My. That's impressive."
+},
+{
+"id": "d84_0298",
+"sha1": "b4049429cadd",
+"en": "Sadly, it's not that fun kind of luck. We've had a report that a suspicious Labor has been left abandoned in Den-en-chofu, Ota Ward.{FD}Get over there right away.{FD}There doesn't seem to be anyone in it, but there is a chance it's been rigged with explosives."
+},
+{
+"id": "d84_0299",
+"sha1": "b3c85237dcf3",
+"en": "Yikes! What kind of luck is that?!"
+},
+{
+"id": "d84_0300",
+"sha1": "f034f47aec43",
+"en": "So there's a chance we'll hit the anti-jackpot!"
+},
+{
+"id": "d84_0301",
+"sha1": "7688d2d4cfdb",
+"en": "Mm. All we can do is pray to the gods."
+},
+{
+"id": "d84_0302",
+"sha1": "b432ea3fb83f",
+"en": "Shinohara, Izumi. You hear me? The Labor's apparently started moving.{FD}If it keeps going straight, it'll crash into the house ahead. Stop it, right away."
+},
+{
+"id": "d84_0303",
+"sha1": "3909b308f022",
+"en": "Easy for you to say, but what happens to us if it blows up, Captain?"
+},
+{
+"id": "d84_0304",
+"sha1": "fd570a65851c",
+"en": "Yeah. But this is a residential area, and there's a school nearby. We can't just stand here and watch."
+},
+{
+"id": "d84_0305",
+"sha1": "9b932b69c2c6",
+"en": "I understand that, but... It's exactly the kind of time I'd hit the jackpot."
+},
+{
+"id": "d84_0306",
+"sha1": "0449e8759c70",
+"en": "I-Izumi. I'm praying for you, too."
+},
+{
+"id": "d84_0307",
+"sha1": "a3c7478dff76",
+"en": "Kumagami, Ohta. You hear me? The Labor's apparently started moving.{FD}If it keeps going straight, it'll crash into the house ahead. Stop it, right away."
+},
+{
+"id": "d84_0308",
+"sha1": "3e50ccb09d01",
+"en": "What about the explosives? Have they been removed?"
+},
+{
+"id": "d84_0309",
+"sha1": "f0a312e254e6",
+"en": "No, not yet. But this is a residential area, and there's a school nearby. We can't just stand here and watch."
+},
+{
+"id": "d84_0310",
+"sha1": "d2a2e3b5e55f",
+"en": "U-understood. So it's the gamble of a lifetime. Hahaha..."
+},
+{
+"id": "d84_0311",
+"sha1": "8cdbb00cedf7",
+"en": "You'll be fine, Ohta. I'm raising it now."
+},
+{
+"id": "d84_0312",
+"sha1": "d8aa58402c29",
+"en": "You, in the Labor ahead! Stop right there!"
+},
+{
+"id": "d84_0313",
+"sha1": "3b23f4e9e81b",
+"en": "There's nobody in it. You're wasting your breath."
+},
+{
+"id": "d84_0314",
+"sha1": "2206f950e21f",
+"en": "H-hey! I said stop!"
+},
+{
+"id": "d84_0315",
+"sha1": "ce42ad6285c1",
+"en": "It's unmanned, Ohta."
+},
+{
+"id": "d84_0316",
+"sha1": "833d58a34b46",
+"en": "Waaah!"
+},
+{
+"id": "d84_0317",
+"sha1": "0cb2b7f30d78",
+"en": "Noa! Are you okay?!"
+},
+{
+"id": "d84_0318",
+"sha1": "dc6b596c69c5",
+"en": "Whoa, whoa, whoa!"
+},
+{
+"id": "d84_0319",
+"sha1": "1f0c40f15e4d",
+"en": "Calm down! Check your damage!"
+},
+{
+"id": "d84_0320",
+"sha1": "9e603f2491fb",
+"en": "Gwoooh!"
+},
+{
+"id": "d84_0321",
+"sha1": "db3f646960c1",
+"en": "Are you all right, Ohta?!"
+},
+{
+"id": "d84_0322",
+"sha1": "751911f4d5d0",
+"en": "*pant* *wheeze* That's bad for my heart!"
+},
+{
+"id": "d84_0323",
+"sha1": "5e02fa4c5c98",
+"en": "You seem to be all right. Please check your machine."
+},
+{
+"id": "d84_0324",
+"sha1": "d7e8d107317d",
+"en": "Izumi, Shinohara. Bad news."
+},
+{
+"id": "d84_0325",
+"sha1": "c5a2903936c1",
+"en": "What is it?"
+},
+{
+"id": "d84_0326",
+"sha1": "f77ec441d3e4",
+"en": "Two more Labors have shown up, and they look unmanned.{FD}They're heading for the house ahead. Seems their course was set in advance."
+},
+{
+"id": "d84_0327",
+"sha1": "677d478c4f5e",
+"en": "So that house is the target? What are they after? Who lives there?"
+},
+{
+"id": "d84_0328",
+"sha1": "59c5d6ac4b8c",
+"en": "The president of Kaneda Construction."
+},
+{
+"id": "d84_0329",
+"sha1": "457166d94279",
+"en": "Kaneda Construction... Hey, that's the company from the time Ohta got sent out!"
+},
+{
+"id": "d84_0330",
+"sha1": "e2e45841c124",
+"en": "I thought that all got settled peacefully."
+},
+{
+"id": "d84_0331",
+"sha1": "aed3663e07d8",
+"en": "Seems he's the kind of president who makes a lot of enemies.{FD}Anyway, stopping the Labors comes first. I'll contact you again when I know more."
+},
+{
+"id": "d84_0332",
+"sha1": "452d4ae91436",
+"en": "Ohta, Kumagami. Bad news."
+},
+{
+"id": "d84_0333",
+"sha1": "b1d2cb4283bf",
+"en": "What's the motive? Who lives in that house?"
+},
+{
+"id": "d84_0334",
+"sha1": "3af206367301",
+"en": "The president of Kaneda Construction. Remember him, Ohta?"
+},
+{
+"id": "d84_0335",
+"sha1": "c7a3e28fc281",
+"en": "Kaneda... Has he been skimming foreign workers' pay again?!{FD}After all the trouble I went through to settle that! All that trouble!"
+},
+{
+"id": "d84_0336",
+"sha1": "0841d5ce4e04",
+"en": "No, there's probably some other reason this time. Seems he's the kind of president who makes a lot of enemies.{FD}Anyway, catching the Labors comes first. I'll contact you again when I know more."
+},
+{
+"id": "d84_0337",
+"sha1": "6be627dfb94c",
+"en": "It might explode again. Be careful."
+},
+{
+"id": "d84_0338",
+"sha1": "ad0e6dcd9f32",
+"en": "Whaaat?! You've got to be kidding!"
+},
+{
+"id": "d84_0339",
+"sha1": "a0626e62caac",
+"en": "P-please don't do anything reckless, Izumi."
+},
+{
+"id": "d84_0340",
+"sha1": "c8d6bcb4f05e",
+"en": "It might explode again. Be careful."
+},
+{
+"id": "d84_0341",
+"sha1": "207fb356da19",
+"en": "What did you say?! Grr..."
+},
+{
+"id": "d84_0342",
+"sha1": "3d06a97d7521",
+"en": "Carefully, slowly and calmly, okay, Ohta?"
+},
+{
+"id": "d84_0343",
+"sha1": "ca8ca4453799",
+"en": "Oh, dear. Now you've done it."
+},
+{
+"id": "d84_0344",
+"sha1": "14bb69b7f1af",
+"en": "Kaneda:\nWho's in charge here?! Is it you?!"
+},
+{
+"id": "d84_0345",
+"sha1": "e7264c7f1af4",
+"en": "Yes. That would be me."
+},
+{
+"id": "d84_0346",
+"sha1": "87cbcece3552",
+"en": "Kaneda:\nWhat kind of tone is that?! How do you intend to explain this mess?! What are the police for?! Aren't you here to protect the lives of citizens?!"
+},
+{
+"id": "d84_0347",
+"sha1": "7753aa11cf04",
+"en": "So that's the president."
+},
+{
+"id": "d84_0348",
+"sha1": "7a10dfe43039",
+"en": "Yikes. I think we'd better make ourselves scarce."
+},
+{
+"id": "d84_0349",
+"sha1": "af0188578d1c",
+"en": "Aaah! President Kaneda's house!!"
+},
+{
+"id": "d84_0350",
+"sha1": "15082a033fdc",
+"en": "President Kaneda's house! We were too late..."
+},
+{
+"id": "d84_0351",
+"sha1": "9160f7efd57a",
+"en": "Eeek! Not agaaain!"
+},
+{
+"id": "d84_0352",
+"sha1": "2fc4146f6eb1",
+"en": "Gwah! Not again, damn you!"
+},
+{
+"id": "d84_0353",
+"sha1": "17e16be18337",
+"en": "Aah! I hit the jackpot again!"
+},
+{
+"id": "d84_0354",
+"sha1": "9340d221c9e0",
+"en": "Noa! Fall back for now. You've taken too much damage!"
+},
+{
+"id": "d84_0355",
+"sha1": "979b1c5ebe16",
+"en": "Argh! I don't want this kind of luck!"
+},
+{
+"id": "d84_0356",
+"sha1": "478aacfbabe3",
+"en": "Dammit! The Ingram won't last at this rate!"
+},
+{
+"id": "d84_0357",
+"sha1": "9558e6acb23f",
+"en": "Officer Ohta, please come back for now. We're starting the operation over."
+},
+{
+"id": "d84_0358",
+"sha1": "a5f075bffd0c",
+"en": "Grr. That damn Kaneda. He's nothing but trouble."
+},
+{
+"id": "d84_0359",
+"sha1": "0f8e06bb4ffb",
+"en": "Good work."
+},
+{
+"id": "d84_0360",
+"sha1": "c0644d61c8b6",
+"en": "Do we have any idea who's behind it?"
+},
+{
+"id": "d84_0361",
+"sha1": "032f4de7fd5a",
+"en": "No, not yet. I hear he fired some people pretty unfairly the other day, so it might be connected. What kind of person would go this far, I wonder?"
+},
+{
+"id": "d84_0362",
+"sha1": "48326aae6256",
+"en": "There's something I want you all to hear."
+},
+{
+"id": "d84_0363",
+"sha1": "fb56df8f4aaf",
+"en": "Did something happen?"
+},
+{
+"id": "d84_0364",
+"sha1": "795308358f39",
+"en": "The drum bombs used in the Kaneda case. It's been confirmed that they were the ones stolen from Zone 13."
+},
+{
+"id": "d84_0365",
+"sha1": "1f68fc5e2a9e",
+"en": "What?!"
+},
+{
+"id": "d84_0366",
+"sha1": "94841b2de536",
+"en": "I'm pretty sure Ms. Sawami helped us out the first time we met her."
+},
+{
+"id": "d84_0367",
+"sha1": "a051d18f1483",
+"en": "When the pigs got loose, yes."
+},
+{
+"id": "d84_0368",
+"sha1": "465d123f8560",
+"en": "To think she had a grudge against Kaneda..."
+},
+{
+"id": "d84_0369",
+"sha1": "cb590b1cdb3c",
+"en": "Ohta. Do you think that's really true?"
+},
+{
+"id": "d84_0370",
+"sha1": "243634370dad",
+"en": "What do you mean? Spit it out, Yamazaki."
+},
+{
+"id": "d84_0371",
+"sha1": "df67ff35dc49",
+"en": "...She went out of her way to cause that huge commotion and steal the bombs. If the only reason was a grudge, then it seems really..."
+},
+{
+"id": "d84_0372",
+"sha1": "52bc24a07212",
+"en": "Really weird. Right."
+},
+{
+"id": "d84_0373",
+"sha1": "8a69478af5a5",
+"en": "Whoops, hold on a moment."
+},
+{
+"id": "d84_0374",
+"sha1": "41d7188c2d68",
+"en": "Hey, Gotoh. Sorry to bother you when you're busy. Figured I'd better tell you first."
+},
+{
+"id": "d84_0375",
+"sha1": "51ba3bf37362",
+"en": "Did one of mine mess something up again?"
+},
+{
+"id": "d84_0376",
+"sha1": "ed95fe6f2c3a",
+"en": "Nah, it's not that. Looks like we've got some dojo challengers here."
+},
+{
+"id": "d84_0377",
+"sha1": "66a9d889296e",
+"en": "Huh?"
+},
+{
+"id": "d84_0378",
+"sha1": "b8f3c8e3f950",
+"en": "We demand a match! We hereby request a duel with the Labors of Special Vehicles Section 2!"
+},
+{
+"id": "d84_0379",
+"sha1": "ab739c2e91fd",
+"en": "Whaaat?!"
+},
+{
+"id": "d84_0380",
+"sha1": "9e50c71af6de",
+"en": "What the hell do you think you're doing?! If this is a joke, you'll be sorry!"
+},
+{
+"id": "d84_0381",
+"sha1": "bfd4c354f31b",
+"en": "So you're the dojo challengers. How commendable of you."
+},
+{
+"id": "d84_0382",
+"sha1": "256e9a02c9e5",
+"en": "C-Captain..."
+},
+{
+"id": "d84_0383",
+"sha1": "2ae5b636ad68",
+"en": "Well, well. We are honored that the captain himself has come out to meet us. Now then, will you accept our challenge?"
+},
+{
+"id": "d84_0384",
+"sha1": "94526faf6c57",
+"en": "Hmm. Luckily, I mean, unluckily, Shinobu's team is away on assignment today. The section chief's out, too. What do you say, Sakaki?"
+},
+{
+"id": "d84_0385",
+"sha1": "bf7f3bafb828",
+"en": "Sakaki:\nHeh... I don't know a thing about it."
+},
+{
+"id": "d84_0386",
+"sha1": "fff7e3399f33",
+"en": "Just out of curiosity, why did you choose us as your opponents?"
+},
+{
+"id": "d84_0387",
+"sha1": "01571a9e76c3",
+"en": "We, the Firearms, owing to an absolutely incredible run of bad luck, have lost three straight matches to the BB Gang. And we heard that the other day, the BB Gang lost to Section 2."
+},
+{
+"id": "d84_0388",
+"sha1": "1ec13327db7c",
+"en": "What are they talking about? The Firearms? The BB Gang?"
+},
+{
+"id": "d84_0389",
+"sha1": "8e37280fdff7",
+"en": "They must mean the group that was playing war in Okutama a while ago."
+},
+{
+"id": "d84_0390",
+"sha1": "42c53d19f8f5",
+"en": "Oh. The people who were playing survival games in Labors."
+},
+{
+"id": "d84_0391",
+"sha1": "b9d3c2d543b7",
+"en": "In other words, if we beat Section 2, it'll prove the truth: that we're stronger than the BB Gang! After all, Section 2 is renowned for both its skill and its reputation!"
+},
+{
+"id": "d84_0392",
+"sha1": "ee5397ebddea",
+"en": "Ohh! Well said! Good man!"
+},
+{
+"id": "d84_0393",
+"sha1": "2c30697a0b2a",
+"en": "If you accept, then by all means, we'd like a match with Division 1."
+},
+{
+"id": "d84_0394",
+"sha1": "820627d42b08",
+"en": "Wh-what?!"
+},
+{
+"id": "d84_0395",
+"sha1": "d3c7c50fef2b",
+"en": "I see, so that's what this is about. Oh, I guess I shouldn't be agreeing with you.{FD}Division 1 is presently away on assignment.{FD}Therefore, we of Division 2 shall be your opponents."
+},
+{
+"id": "d84_0396",
+"sha1": "a7b045d77bc4",
+"en": "Huh? Division 2? Hey, what do we do?"
+},
+{
+"id": "d84_0397",
+"sha1": "f89b76a1cba0",
+"en": "Division 2's a bunch of washouts."
+},
+{
+"id": "d84_0398",
+"sha1": "f46e0fc8c37f",
+"en": "What's the point of beating them?"
+},
+{
+"id": "d84_0399",
+"sha1": "cb63a32ddaf8",
+"en": "What was that?! Don't think you're leaving here alive, you bastards!"
+},
+{
+"id": "d84_0400",
+"sha1": "31c352f3ceed",
+"en": "O-Ohta! Calm down, calm down!"
+},
+{
+"id": "d84_0401",
+"sha1": "48debac782b4",
+"en": "I've got a bad feeling about this..."
+},
+{
+"id": "d84_0402",
+"sha1": "ec9174e31b7a",
+"en": "Me too..."
+},
+{
+"id": "d84_0403",
+"sha1": "1e1c93095447",
+"en": "Izumi, Ohta. Either one of you is fine. Go take them on."
+},
+{
+"id": "d84_0404",
+"sha1": "0266901a16b8",
+"en": "Whaaat?! Are you serious?!"
+},
+{
+"id": "d84_0405",
+"sha1": "f43866ec4abf",
+"en": "It's not worth sending out both units. Besides, if they lose three against one, they won't be back. It'll be a piece of cake."
+},
+{
+"id": "d84_0406",
+"sha1": "c0ce9b4e55ad",
+"en": "Sakaki:\nHaha! Piece of cake, huh? This oughta be a good show."
+},
+{
+"id": "d84_0407",
+"sha1": "984cd1ec4b84",
+"en": "Hurry up and get rid of them. I'll cheer you on."
+},
+{
+"id": "d84_0408",
+"sha1": "26829a12dc1a",
+"en": "Ugh. At a time like this..."
+},
+{
+"id": "d84_0409",
+"sha1": "48a8b017b7da",
+"en": "The captain does get carried away with a joke sometimes."
+},
+{
+"id": "d84_0410",
+"sha1": "490b36069415",
+"en": "Waah! You're acting like it's not your problem!"
+},
+{
+"id": "d84_0411",
+"sha1": "2340d8b61679",
+"en": "Lost your nerve? If you won't come to us, we'll come to you!"
+},
+{
+"id": "d84_0412",
+"sha1": "a429a2e689c7",
+"en": "Finish this quickly, Ohta. Honestly, Captain Gotoh and his jokes..."
+},
+{
+"id": "d84_0413",
+"sha1": "51f479fae6e0",
+"en": "Leave it to me, Sergeant! I can do this before breakfast. No, before lunch!"
+},
+{
+"id": "d84_0414",
+"sha1": "202e1a3bb6f2",
+"en": "All that fighting spirit is exactly what worries me."
+},
+{
+"id": "d84_0415",
+"sha1": "a5a9e7a42a77",
+"en": "A worthy opponent! I'll go first! Here I come!"
+},
+{
+"id": "d84_0416",
+"sha1": "4ecc3a68283e",
+"en": "Damn. You're stronger than I thought."
+},
+{
+"id": "d84_0417",
+"sha1": "b0eae20f0dc7",
+"en": "Hey. I'm up next."
+},
+{
+"id": "d84_0418",
+"sha1": "a1b29fb81b3d",
+"en": "What? You're allowed to switch members?"
+},
+{
+"id": "d84_0419",
+"sha1": "6fc0715c4dfd",
+"en": "Damn. This one's stronger than I thought!"
+},
+{
+"id": "d84_0420",
+"sha1": "3b8146c120c9",
+"en": "All right, I'm going in!"
+},
+{
+"id": "d84_0421",
+"sha1": "705186fb9a35",
+"en": "Bring it on! I'll take on as many of you as you like!"
+},
+{
+"id": "d84_0422",
+"sha1": "6a9e9b64c898",
+"en": "Move. I'll take over."
+},
+{
+"id": "d84_0423",
+"sha1": "b408afa1a6f3",
+"en": "Aww. Again?"
+},
+{
+"id": "d84_0424",
+"sha1": "cbd9ead027d6",
+"en": "It doesn't matter how many of you there are! It's useless, useless! Wahahaha!"
+},
+{
+"id": "d84_0425",
+"sha1": "ba6a96a179ee",
+"en": "Uh-oh. Ohta's gotten full of himself. What do we do?"
+},
+{
+"id": "d84_0426",
+"sha1": "d7d9a36f19d9",
+"en": "This is what I was worried about."
+},
+{
+"id": "d84_0427",
+"sha1": "4d671328db47",
+"en": "Damn. I never thought Division 2 would be this good... We've got no choice! Let's use that!"
+},
+{
+"id": "d84_0428",
+"sha1": "64d6edf77bd6",
+"en": "We're going to do that?"
+},
+{
+"id": "d84_0429",
+"sha1": "144f75bdd8ed",
+"en": "All right!"
+},
+{
+"id": "d84_0430",
+"sha1": "11a54ac6613e",
+"en": "Here we go!{FD}Jet!"
+},
+{
+"id": "d84_0431",
+"sha1": "3845d52c3eef",
+"en": "Stream!"
+},
+{
+"id": "d84_0432",
+"sha1": "ca2255f2eedb",
+"en": "Attaaack!!"
+},
+{
+"id": "d84_0433",
+"sha1": "9b1077f4d744",
+"en": "Jet Stream Attack!"
+},
+{
+"id": "d84_0434",
+"sha1": "fae013ec078b",
+"en": "W-we give up."
+},
+{
+"id": "d84_0435",
+"sha1": "f75cdea099ee",
+"en": "It's our total defeat."
+},
+{
+"id": "d84_0436",
+"sha1": "9378ee821398",
+"en": "As long as you understand. This, my friends, is what we call a difference in skill. Wahahaha!"
+},
+{
+"id": "d84_0437",
+"sha1": "565f4fee000b",
+"en": "If Division 2 are supposed to be the washouts, and they're this good, then Division 1 must be..."
+},
+{
+"id": "d84_0438",
+"sha1": "eb18ef67c2ee",
+"en": "Grr! You... You're still going on about that?!"
+},
+{
+"id": "d84_0439",
+"sha1": "ad5727fda5f0",
+"en": "Haah. Good grief."
+},
+{
+"id": "d84_0440",
+"sha1": "83785eeea4c7",
+"en": "Our goal is, and always will be, Division 1! We'll challenge them as many times as it takes! Next time is tomorrow!"
+},
+{
+"id": "d84_0441",
+"sha1": "1fd1ebf76755",
+"en": "Division 1 won't be back until next week."
+},
+{
+"id": "d84_0442",
+"sha1": "e5339e7000c6",
+"en": "Next week, then!"
+},
+{
+"id": "d84_0443",
+"sha1": "48bb367a6ca1",
+"en": "I understand how you feel, but your licenses are going to be suspended for illegal operation. You won't be challenging anyone for a while."
+},
+{
+"id": "d84_0444",
+"sha1": "3071e209501a",
+"en": "Wh-what?! You knew, and you kept quiet about it?!"
+},
+{
+"id": "d84_0445",
+"sha1": "cff5bedd0fa0",
+"en": "Well, you were caught in the act. Nothing I can do about it. Here you go, one red ticket."
+},
+{
+"id": "d84_0446",
+"sha1": "df68f48fd309",
+"en": "Dammiiit! You dirty cowaaard!"
+},
+{
+"id": "d84_0447",
+"sha1": "77f04b036cce",
+"en": "A worker who lost his shirt at the races has taken it out on the racetrack by barging in with a Labor. We need to stop him before this turns into a bigger uproar."
+},
+{
+"id": "d84_0448",
+"sha1": "18a721ec65e0",
+"en": "Hey, Noa! Don't just stand there. Let's go!"
+},
+{
+"id": "d84_0449",
+"sha1": "686071ca8ae4",
+"en": "..."
+},
+{
+"id": "d84_0450",
+"sha1": "ed5f08f53901",
+"en": "Izumi, we're moving out. Hurry up."
+},
+{
+"id": "d84_0451",
+"sha1": "29a856292f2a",
+"en": "Oh... Y-yes, ma'am! Sorry!"
+},
+{
+"id": "d84_0452",
+"sha1": "9067c6f5fa93",
+"en": "Whoa! Horses are pretty big, huh?"
+},
+{
+"id": "d84_0453",
+"sha1": "25903d492950",
+"en": "They're panicking because of the Labor.{FD}Those horses are expensive, so don't hurt them. Take it carefully."
+},
+{
+"id": "d84_0454",
+"sha1": "906736446970",
+"en": "It's easier than those pigs the other day... Ah."
+},
+{
+"id": "d84_0455",
+"sha1": "4306a9c2299d",
+"en": "Hey, hey. What are you remembering now? Think about what's in front of you. Quit spacing out."
+},
+{
+"id": "d84_0456",
+"sha1": "66c6eacc30bd",
+"en": "Hmph. I know that! Unit 1, moving out!"
+},
+{
+"id": "d84_0457",
+"sha1": "98d35e166526",
+"en": "Good luck, Izumi.{FD}Asuma..."
+},
+{
+"id": "d84_0458",
+"sha1": "2e7d126dd791",
+"en": "Hm?"
+},
+{
+"id": "d84_0459",
+"sha1": "d90a7c4b3572",
+"en": "Weren't you a little harsh with her just now?{FD}That woman Sawami has been weighing on Izumi's mind since the other day."
+},
+{
+"id": "d84_0460",
+"sha1": "6fbd6df903c1",
+"en": "Yeah. But she'll be fine. Noa's better off angry than moping. Just watch, I bet she'll do great."
+},
+{
+"id": "d84_0461",
+"sha1": "7eef45694557",
+"en": "Horse:\nNeeeigh!"
+},
+{
+"id": "d84_0462",
+"sha1": "cf11c547c9b2",
+"en": "Oh, no! I bumped into a horse!"
+},
+{
+"id": "d84_0463",
+"sha1": "c8584be98a0d",
+"en": "Those things cost tens of millions of yen each. Come on, Noa."
+},
+{
+"id": "d84_0464",
+"sha1": "3039dc02f04b",
+"en": "You can't go driving a Labor around in here! Can you hear me?"
+},
+{
+"id": "d84_0465",
+"sha1": "dee65b5994a8",
+"en": "What the hell? There are horses running all over the place!"
+},
+{
+"id": "d84_0466",
+"sha1": "b42bd9dde285",
+"en": "They're panicking because of the Labor. Be careful not to hurt the horses."
+},
+{
+"id": "d84_0467",
+"sha1": "5e22dd508622",
+"en": "Understood. But is Izumi going to be all right?"
+},
+{
+"id": "d84_0468",
+"sha1": "9729ff30170e",
+"en": "She'll be fine. I'm sure Shinohara is handling it well.{FD}The suspect Sawami is on our minds, too, but we mustn't let ourselves be thrown off by her."
+},
+{
+"id": "d84_0469",
+"sha1": "b93927fc5bbb",
+"en": "You're right. Okay, raising Unit 2."
+},
+{
+"id": "d84_0470",
+"sha1": "fed86d34545f",
+"en": "Whoa! The horses are running into me!"
+},
+{
+"id": "d84_0471",
+"sha1": "5413781b938b",
+"en": "Watch how they move and steer clear. Don't horse around."
+},
+{
+"id": "d84_0472",
+"sha1": "b93c5316ca7f",
+"en": "W-was that by any chance a pun, ma'am?"
+},
+{
+"id": "d84_0473",
+"sha1": "d1d3db27d137",
+"en": "...Keep your comments to yourself! Hurry up and catch him!"
+},
+{
+"id": "d84_0474",
+"sha1": "5d45cf181bab",
+"en": "You there, in the Labor! Stop immediately! What do you think you're doing?!"
+},
+{
+"id": "d84_0475",
+"sha1": "2e248961aa0c",
+"en": "Shut up! You know how much I lost?! This month's whole paycheck, gone! Gone!"
+},
+{
+"id": "d84_0476",
+"sha1": "8a0f92ffafde",
+"en": "There's no way my picks could've been wrong! Dammit!"
+},
+{
+"id": "d84_0477",
+"sha1": "a4946aa73918",
+"en": "A-all right. Enough already. I give up."
+},
+{
+"id": "d84_0478",
+"sha1": "f012a129e741",
+"en": "Noa! Hold on. The horse owners and the racing association are here, and they're furious!"
+},
+{
+"id": "d84_0479",
+"sha1": "8a36ee6e0aae",
+"en": "Huh? What's wrong?"
+},
+{
+"id": "d84_0480",
+"sha1": "555f358e1ea7",
+"en": "You're hurting the horses and tearing up the turf, so they want us out."
+},
+{
+"id": "d84_0481",
+"sha1": "4b5f54eaa2dd",
+"en": "But I haven't caught him yet!"
+},
+{
+"id": "d84_0482",
+"sha1": "5be5320cf5bd",
+"en": "We're starting over. Come back."
+},
+{
+"id": "d84_0483",
+"sha1": "0c3c1ff908fe",
+"en": "Officer Ohta, please come back immediately."
+},
+{
+"id": "d84_0484",
+"sha1": "cd515679557e",
+"en": "I haven't caught him yet!"
+},
+{
+"id": "d84_0485",
+"sha1": "a37b27e423cf",
+"en": "The horse owners and the association are a bigger problem. Between the injured horses and the holes in the turf, they say it's 500 million yen in damage."
+},
+{
+"id": "d84_0486",
+"sha1": "4caf6341bbeb",
+"en": "F-five hundred million?!"
+},
+{
+"id": "d84_0487",
+"sha1": "642221112a4b",
+"en": "Just come back!"
+},
+{
+"id": "d84_0488",
+"sha1": "e9d69ba6b12d",
+"en": "I-I'm sorry. I really do feel terrible about it.{FD}The blood just rushed to my head, and I couldn't stop myself."
+},
+{
+"id": "d84_0489",
+"sha1": "64fa11daf1f7",
+"en": "You're losing overall, aren't you? Don't you think it's stupid?"
+},
+{
+"id": "d84_0490",
+"sha1": "f5ac12e2c4d1",
+"en": "Yes, sir. I'm ashamed of myself."
+},
+{
+"id": "d84_0491",
+"sha1": "6e90dd9af34f",
+"en": "Um, maybe it's none of my business, but shouldn't you give up betting on horses?"
+},
+{
+"id": "d84_0492",
+"sha1": "83745d697526",
+"en": "No! I won't quit! Horse racing isn't just about winning and losing. It's romance! Romance! I guess a cop wouldn't understand."
+},
+{
+"id": "d84_0493",
+"sha1": "87479a134149",
+"en": "Romance is all well and good, but I'd rather you didn't bet your paycheck on it. Well, I guess that's case closed for now."
+},
+{
+"id": "d84_0494",
+"sha1": "531696517b77",
+"en": "Is everybody awake?"
+},
+{
+"id": "d84_0495",
+"sha1": "4e4b30e276d8",
+"en": "*yaaawn* Yesh, shir. Wide awake."
+},
+{
+"id": "d84_0496",
+"sha1": "78b914a732da",
+"en": "I'm still a little sleepy, though. *yawn*"
+},
+{
+"id": "d84_0497",
+"sha1": "1dbc67c9bcc2",
+"en": "Hey!! What are you slacking off for?! Stand up straight! So, Captain! What's happened, sir?!"
+},
+{
+"id": "d84_0498",
+"sha1": "e6c4392cdd4f",
+"en": "Something that looks like a Labor has appeared on the Bayshore Route of the Metropolitan Expressway and is disrupting traffic. Does that wake you up?"
+},
+{
+"id": "d84_0499",
+"sha1": "5353ed58230a",
+"en": "\"Looks like\" means it hasn't been identified yet?"
+},
+{
+"id": "d84_0500",
+"sha1": "c136f2888955",
+"en": "Actually, it seems to be a Type 7, made by Schaft.{FD}The traffic mobile unit is out there, but against that, they probably won't stand a chance."
+},
+{
+"id": "d84_0501",
+"sha1": "32568d3e6bd7",
+"en": "That's a real, honest-to-goodness military Labor! What's something like that doing on the expressway?"
+},
+{
+"id": "d84_0502",
+"sha1": "d538a1caef37",
+"en": "That's what we don't know. But I do know it's not just somebody fooling around."
+},
+{
+"id": "d84_0503",
+"sha1": "a19d6adaffc8",
+"en": "Then we can't stay here! There's not a moment to lose!"
+},
+{
+"id": "d84_0504",
+"sha1": "c0d87056dd36",
+"en": "That's the idea. You'll get a late-night bonus, too. Do your best, everyone."
+},
+{
+"id": "d84_0505",
+"sha1": "ed7944d60a2b",
+"en": "Asuma. This is the Rainbow Bridge."
+},
+{
+"id": "d84_0506",
+"sha1": "6fa61691e255",
+"en": "Huh? You can't even see the ocean from here anymore. They've started filling it in."
+},
+{
+"id": "d84_0507",
+"sha1": "ab8c284ff93a",
+"en": "I don't think that matters. Couples are like that, aren't they?"
+},
+{
+"id": "d84_0508",
+"sha1": "0a601d4a3eb5",
+"en": "Ohh, I see. Now that really is none of our business.{FD}Noa, I'll fill you in on what we know so far.{FD}The Type 7's heading from here toward the Hamazaki Interchange.{FD}The mobile unit's cordon got broken through in no time.{FD}Well, just like the captain predicted."
+},
+{
+"id": "d84_0509",
+"sha1": "313634313dd5",
+"en": "It is a Type 7, after all."
+},
+{
+"id": "d84_0510",
+"sha1": "2ed44411376f",
+"en": "So here's the plan. Ohta's team gets on the expressway at Hamazaki, and we catch it in a pincer. I hate to say it, but we're a little outmatched by a Type 7's brute strength."
+},
+{
+"id": "d84_0511",
+"sha1": "eefeb81dffaa",
+"en": "Yeah. Just a little."
+},
+{
+"id": "d84_0512",
+"sha1": "cdc532b28de4",
+"en": "All right, let's get this over with. It'd be a shame to spoil the lovers' sweet time together."
+},
+{
+"id": "d84_0513",
+"sha1": "7e90b8f7ead4",
+"en": "Ahahaha! It's weird hearing you say something like that, Asuma."
+},
+{
+"id": "d84_0514",
+"sha1": "dc1dbddafedb",
+"en": "Shut up! Noa, we can't wait for the traffic to clear, so we're heading out. Raise her up, Hiromi."
+},
+{
+"id": "d84_0515",
+"sha1": "76d329567c67",
+"en": "*giggle* ...Oh, sorry. Raising her up."
+},
+{
+"id": "d84_0516",
+"sha1": "37061d7e4856",
+"en": "They say the Rainbow Bridge is a popular spot, because you can see the whole Babylon Project from it."
+},
+{
+"id": "d84_0517",
+"sha1": "8331aada9b48",
+"en": "Good grief. I only hope there isn't an accident.{FD}Officer Ohta, I'll brief you while we have the chance.{FD}The Type 7 is heading this way from the direction of Odaiba.{FD}Apparently it broke through the mobile unit's cordon about 15 minutes ago."
+},
+{
+"id": "d84_0518",
+"sha1": "fe2723e3cf3b",
+"en": "Just as the captain predicted, then."
+},
+{
+"id": "d84_0519",
+"sha1": "139027cc76b9",
+"en": "The plan is to catch the Type 7 in a pincer between us and Unit 1, which is getting on the expressway at Odaiba. Even for an Ingram, it's a dangerous opponent to face alone."
+},
+{
+"id": "d84_0520",
+"sha1": "04233cfc870f",
+"en": "They say a lion fights with all its strength, no matter who the opponent is."
+},
+{
+"id": "d84_0521",
+"sha1": "af1939398461",
+"en": "At this rate, Unit 1 may run into the Type 7 before we do. All right, let's send out the Ingram."
+},
+{
+"id": "d84_0522",
+"sha1": "331669479f53",
+"en": "Roger! Shinshi, raise it!"
+},
+{
+"id": "d84_0523",
+"sha1": "a6abb3067c16",
+"en": "Please be careful, Ohta. I'm raising it now."
+},
+{
+"id": "d84_0524",
+"sha1": "47daa3f8b02a",
+"en": "There it is! The Type 7!"
+},
+{
+"id": "d84_0525",
+"sha1": "e8c93640dccd",
+"en": "Good, I'll get in touch with Ohta..."
+},
+{
+"id": "d84_0526",
+"sha1": "f2e642863ba9",
+"en": "Whoa! What the hell?!"
+},
+{
+"id": "d84_0527",
+"sha1": "f610855b4329",
+"en": "Asuma, it's an explosion! Someone's planted explosives or something!"
+},
+{
+"id": "d84_0528",
+"sha1": "ac8f5c9a9857",
+"en": "What?!{FD}Noa! We're going to deal with the explosives!"
+},
+{
+"id": "d84_0529",
+"sha1": "df79be69e992",
+"en": "Okay. Be careful, both of you."
+},
+{
+"id": "d84_0530",
+"sha1": "3b70b5238b15",
+"en": "I've found it! The Type 7! It's still some distance off, but..."
+},
+{
+"id": "d84_0531",
+"sha1": "b3d9e47caff5",
+"en": "Whoa! What the hell was that?!"
+},
+{
+"id": "d84_0532",
+"sha1": "b78f682ca25c",
+"en": "Ohta! It's no good! It's an explosion!"
+},
+{
+"id": "d84_0533",
+"sha1": "df30ad614718",
+"en": "Ohta, get back! Officer Shinshi and I are going to remove the explosives! Officer Ohta, you handle the Type 7!"
+},
+{
+"id": "d84_0534",
+"sha1": "c5c949777fa8",
+"en": "Roger!"
+},
+{
+"id": "d84_0535",
+"sha1": "143debd4ed86",
+"en": "You there, in the Type 7! Stop right now!"
+},
+{
+"id": "d84_0536",
+"sha1": "b4511a83be4c",
+"en": "Type 7:\n..."
+},
+{
+"id": "d84_0537",
+"sha1": "124e6d362860",
+"en": "Give it up! You can't win!"
+},
+{
+"id": "d84_0538",
+"sha1": "5254ed8fb899",
+"en": "Dammit! You're making fools of the police!"
+},
+{
+"id": "d84_0539",
+"sha1": "8dc11c7d762c",
+"en": "Noa! The Type 7's coming this way!"
+},
+{
+"id": "d84_0540",
+"sha1": "63df6fea8bbf",
+"en": "Where's Ohta?"
+},
+{
+"id": "d84_0541",
+"sha1": "c4ea37294dc4",
+"en": "No good. He's not here yet!"
+},
+{
+"id": "d84_0542",
+"sha1": "e7723c10c675",
+"en": "Ohta! Hold off the Type 7, quickly!"
+},
+{
+"id": "d84_0543",
+"sha1": "f8b44066fcb1",
+"en": "What the hell are Izumi and Unit 1 doing?!"
+},
+{
+"id": "d84_0544",
+"sha1": "c9d996b7cd6a",
+"en": "Unit 1 hasn't arrived yet! You have to handle it on your own, Ohta!!"
+},
+{
+"id": "d84_0545",
+"sha1": "5a83b3db6fb2",
+"en": "Noa! What are you doing? We're over here!"
+},
+{
+"id": "d84_0546",
+"sha1": "7c2393c6eaa2",
+"en": "Izumi! H-help...!"
+},
+{
+"id": "d84_0547",
+"sha1": "040a8fcd7e34",
+"en": "Ohta! The Type 7! Hurry!"
+},
+{
+"id": "d84_0548",
+"sha1": "13ea80463576",
+"en": "Yiiikes! Tamikooo!"
+},
+{
+"id": "d84_0549",
+"sha1": "06afd32aa07b",
+"en": "Take that! Had enough? *pant* *wheeze*"
+},
+{
+"id": "d84_0550",
+"sha1": "3364abc49d17",
+"en": "Okaaay, we're about done here, too."
+},
+{
+"id": "d84_0551",
+"sha1": "9aace171e797",
+"en": "We're late, but it looks like you're all right."
+},
+{
+"id": "d84_0552",
+"sha1": "867fe2081cdd",
+"en": "Oh! Looks like Unit 2 has arrived, too."
+},
+{
+"id": "d84_0553",
+"sha1": "09c59a75dc02",
+"en": "We'll have to move the Type 7."
+},
+{
+"id": "d84_0554",
+"sha1": "3703bd96ed5f",
+"en": "I'll go get the carrier. What a pain in the neck."
+},
+{
+"id": "d84_0555",
+"sha1": "bd646b1a0c6a",
+"en": "We have to take the operator into custody, too. We'll need a car."
+},
+{
+"id": "d84_0556",
+"sha1": "5513229fd8ac",
+"en": "Aww! It's over already?"
+},
+{
+"id": "d84_0557",
+"sha1": "ae9b94f3a714",
+"en": "Finally got here, huh? I'm all it takes to handle something like this!"
+},
+{
+"id": "d84_0558",
+"sha1": "9e287be11b86",
+"en": "We're finished over here, too."
+},
+{
+"id": "d84_0559",
+"sha1": "888f2986f663",
+"en": "Is everyone all right?"
+},
+{
+"id": "d84_0560",
+"sha1": "e8dd44bef977",
+"en": "I have a bad feeling about this. We should call Division 1 for backup while we still can... Ah!"
+},
+{
+"id": "d84_0561",
+"sha1": "fbea6c1b8da5",
+"en": "Unfortunately, that's not possible. Shinobu's team doesn't get back until tomorrow."
+},
+{
+"id": "d84_0562",
+"sha1": "bab96dc451cc",
+"en": "Today, of all days."
+},
+{
+"id": "d84_0563",
+"sha1": "af9f57093118",
+"en": "Kumagami, Shinohara. You two saw the explosives, right?"
+},
+{
+"id": "d84_0564",
+"sha1": "e420300b556e",
+"en": "Yes, we did. Why?"
+},
+{
+"id": "d84_0565",
+"sha1": "91507b8bbb21",
+"en": "Weren't they the same as the ones stolen from Zone 13, the ones used outside President Kaneda's house?"
+},
+{
+"id": "d84_0566",
+"sha1": "9d6f92d13078",
+"en": "Oh!!"
+},
+{
+"id": "d84_0567",
+"sha1": "581cfc685e91",
+"en": "They certainly were the same product. But you can't mean..."
+},
+{
+"id": "d84_0568",
+"sha1": "ca5955b53c59",
+"en": "If we're the ones they're after, everything falls into place."
+},
+{
+"id": "d84_0569",
+"sha1": "92c831fb56ea",
+"en": "What did you say?! Who the hell are they?! They'll have Isao Ohta to answer to!"
+},
+{
+"id": "d84_0570",
+"sha1": "9f9b743d453d",
+"en": "But, but, I can't think of anything we did to earn a grudge!"
+},
+{
+"id": "d84_0571",
+"sha1": "83e849616b2f",
+"en": "Listen, Izumi. To the person on the receiving end, a grudge almost never makes sense. The one holding it holds it because they want to."
+},
+{
+"id": "d84_0572",
+"sha1": "9ceb2aebabfe",
+"en": "That's not..."
+},
+{
+"id": "d84_0573",
+"sha1": "724aee5356a6",
+"en": "K-Kumagami! Captain! It's a Chimaira! Where was that thing hiding?!"
+},
+{
+"id": "d84_0574",
+"sha1": "926c18477982",
+"en": "It's not a ghost. Calm down."
+},
+{
+"id": "d84_0575",
+"sha1": "fcbb6a2b2eac",
+"en": "Uwaah! There's another Type 7 by Unit 1!"
+},
+{
+"id": "d84_0576",
+"sha1": "e1283b4f013b",
+"en": "What?! Another one?!"
+},
+{
+"id": "d84_0577",
+"sha1": "8c6b3b57c966",
+"en": "Looks like our backs are to the wall."
+},
+{
+"id": "d84_0578",
+"sha1": "b3286a7826d4",
+"en": "C-Captain!"
+},
+{
+"id": "d84_0579",
+"sha1": "b220dd8f313e",
+"en": "Ohta. You're not planning to lose, are you?"
+},
+{
+"id": "d84_0580",
+"sha1": "c928172bd99f",
+"en": "O-of course not, sir!"
+},
+{
+"id": "d84_0581",
+"sha1": "1fdbb6ccdd88",
+"en": "Good. Do your best."
+},
+{
+"id": "d84_0582",
+"sha1": "8b274f34b49f",
+"en": "Hey! Give yourself up!"
+},
+{
+"id": "d84_0583",
+"sha1": "f54eb7728649",
+"en": "Chimaira:\n..."
+},
+{
+"id": "d84_0584",
+"sha1": "33f31396e5a8",
+"en": "Heh heh heh. If that's how you want it, then I won't show any mercy, either!"
+},
+{
+"id": "d84_0585",
+"sha1": "f70f430b1468",
+"en": "N-not bad. Where'd you pick up moves like that?"
+},
+{
+"id": "d84_0586",
+"sha1": "a49ffb23bf90",
+"en": "But I'll show you which one of us is better soon enough!"
+},
+{
+"id": "d84_0587",
+"sha1": "206b2c79d9ce",
+"en": "Ohta, fall back! The Ingram won't hold out at this rate!"
+},
+{
+"id": "d84_0588",
+"sha1": "0de2f6828062",
+"en": "I'd sooner die!"
+},
+{
+"id": "d84_0589",
+"sha1": "408c70d9c106",
+"en": "You idiot!"
+},
+{
+"id": "d84_0590",
+"sha1": "ca177dbc38fc",
+"en": "Eeek..."
+},
+{
+"id": "d84_0591",
+"sha1": "a2f6fec3ae6c",
+"en": "That's an order! Get away from the Chimaira!"
+},
+{
+"id": "d84_0592",
+"sha1": "076cef9d4954",
+"en": "Grr. Damn it all! What about Izumi? Is Unit 1 all right?"
+},
+{
+"id": "d84_0593",
+"sha1": "747e94d57ded",
+"en": "H-had enough, you bastard?"
+},
+{
+"id": "d84_0594",
+"sha1": "9af899be2d3c",
+"en": "Ohta, your machine's falling to pieces."
+},
+{
+"id": "d84_0595",
+"sha1": "7e0369507e4d",
+"en": "I wonder if Unit 1 is all right."
+},
+{
+"id": "d84_0596",
+"sha1": "b104fa0723e1",
+"en": "I'd like to send you straight over to back them up, but it doesn't look like you can manage it. I'll try contacting Shinohara."
+},
+{
+"id": "d84_0597",
+"sha1": "8a08bf3153ef",
+"en": "Shinohara. How's it going over there?"
+},
+{
+"id": "d84_0598",
+"sha1": "050d190043eb",
+"en": "What's your situation?"
+},
+{
+"id": "d84_0599",
+"sha1": "8c5b7314dd6d",
+"en": "Just what it looks like. It's dead even. Noa's putting up a good fight."
+},
+{
+"id": "d84_0600",
+"sha1": "3bd054e31a42",
+"en": "I'm not telling you to win. Just hold them to a draw."
+},
+{
+"id": "d84_0601",
+"sha1": "c5c949777fa8",
+"en": "Roger!"
+},
+{
+"id": "d84_0602",
+"sha1": "6132779f6daf",
+"en": "Attention, Type 7 operator! You'd better surrender while you still can! ...Not that you're the type to listen."
+},
+{
+"id": "d84_0603",
+"sha1": "a596e103e318",
+"en": "A-Asuma, you're sapping my strength at a time like this!"
+},
+{
+"id": "d84_0604",
+"sha1": "b14d96730c8e",
+"en": "Sorry. Noa, today's going to be a bit tough. Hang in there."
+},
+{
+"id": "d84_0605",
+"sha1": "a56333194bdd",
+"en": "A draw's good enough, right? That's easy."
+},
+{
+"id": "d84_0606",
+"sha1": "bb2c01cd9217",
+"en": "All right. That's the spirit."
+},
+{
+"id": "d84_0607",
+"sha1": "443fabdab648",
+"en": "I'm only going to say this once. Give yourself up!"
+},
+{
+"id": "d84_0608",
+"sha1": "b4511a83be4c",
+"en": "Type 7:\n..."
+},
+{
+"id": "d84_0609",
+"sha1": "471643c4d39a",
+"en": "Okay, have it your way. I'm not going easy on you!"
+},
+{
+"id": "d84_0610",
+"sha1": "efc420f41e13",
+"en": "Noa! This is bad! Fall back for now!"
+},
+{
+"id": "d84_0611",
+"sha1": "c54cfc490198",
+"en": "I can still fight!"
+},
+{
+"id": "d84_0612",
+"sha1": "3be76df047dd",
+"en": "Please don't push yourself, Izumi. You'll lose if this goes on."
+},
+{
+"id": "d84_0613",
+"sha1": "24adca7d9382",
+"en": "Hiromi's right. Let's regroup!"
+},
+{
+"id": "d84_0614",
+"sha1": "ca19fb9db69b",
+"en": "Ugh... Okay."
+},
+{
+"id": "d84_0615",
+"sha1": "fa256165826e",
+"en": "I did it. This time I really did it."
+},
+{
+"id": "d84_0616",
+"sha1": "a8524eeba406",
+"en": "That fight could've gone either way."
+},
+{
+"id": "d84_0617",
+"sha1": "2bd5d312deb4",
+"en": "...???{FD}Huh?{FD}A-Asumaaa!"
+},
+{
+"id": "d84_0618",
+"sha1": "726dfabcf2b9",
+"en": "What's wrong? Noa!"
+},
+{
+"id": "d84_0619",
+"sha1": "d50f2c3bb70f",
+"en": "The cockpit's empty! There's nobody in here!"
+},
+{
+"id": "d84_0620",
+"sha1": "b9262bb88017",
+"en": "That's impossible! Not so much as a kitten's come out of there!"
+},
+{
+"id": "d84_0621",
+"sha1": "3ed64a69a1b5",
+"en": "What's the meaning of this?! Shinshi, do something!"
+},
+{
+"id": "d84_0622",
+"sha1": "263cbf9b8a16",
+"en": "H-hold on a second. I'm looking at it right now!"
+},
+{
+"id": "d84_0623",
+"sha1": "9fcd18c177e5",
+"en": "Please be careful."
+},
+{
+"id": "d84_0624",
+"sha1": "57f5a6aae0d5",
+"en": "There's some kind of remote control device attached. It looks like a really high-performance one."
+},
+{
+"id": "d84_0625",
+"sha1": "90e781e00fad",
+"en": "Who cares about that?! Where's the culprit?!"
+},
+{
+"id": "d84_0626",
+"sha1": "2ed6055d445d",
+"en": "How should I know?!"
+},
+{
+"id": "d84_0627",
+"sha1": "32217f5e6cd8",
+"en": "Calm down, Officer Ohta.{FD}Officer Shinohara, how is it on your end?"
+},
+{
+"id": "d84_0628",
+"sha1": "a34fb4002076",
+"en": "Same here.{FD}It's remote-controlled, but the unit isn't Hishii's or Schaft's. It's an original."
+},
+{
+"id": "d84_0629",
+"sha1": "e4129f2cb256",
+"en": "They have far more money and organization than Salamander ever did.{FD}And if they're after Section 2, as the captain says, then they must think a great deal of us."
+},
+{
+"id": "d84_0630",
+"sha1": "ce88ae0dfd93",
+"en": "So, Asuma, what should we do? It looks like we'll have to take the long way back."
+},
+{
+"id": "d84_0631",
+"sha1": "85e7a7605f8e",
+"en": "You're right. I'll ask the captain."
+},
+{
+"id": "d84_0632",
+"sha1": "c0cf7c61f36f",
+"en": "Huh? What's that truck? It's coming this way."
+},
+{
+"id": "d84_0633",
+"sha1": "c28e5d0d7cde",
+"en": "Whoa!"
+},
+{
+"id": "d84_0634",
+"sha1": "2ba4a976fa3a",
+"en": "Waaaah!"
+},
+{
+"id": "d84_0635",
+"sha1": "f4ab2a5ee2e3",
+"en": "Wh-what the hell is that thing?!"
+},
+{
+"id": "d84_0636",
+"sha1": "5db89697e603",
+"en": "Looks like the Type 7 and the Chimaira were only the opening act."
+},
+{
+"id": "d84_0637",
+"sha1": "3402e6923c5f",
+"en": "What is that thing?! I've never seen a Labor like that!{FD}Shinshi, what is it?! Hey!"
+},
+{
+"id": "d84_0638",
+"sha1": "bb3e78409f1b",
+"en": "W-wait a second. It's not like I've memorized every single one. That's... I think it looks a bit like the Phantom that appeared three years ago."
+},
+{
+"id": "d84_0639",
+"sha1": "1e4ae56cc5a2",
+"en": "There are similarities, but it's completely different. I've never seen a Labor like it."
+},
+{
+"id": "d84_0640",
+"sha1": "8197cd63f2e9",
+"en": "Izumi, can you go?"
+},
+{
+"id": "d84_0641",
+"sha1": "98dbe09cdffb",
+"en": "Even if I can't, I'm going."
+},
+{
+"id": "d84_0642",
+"sha1": "af83bb71cf4c",
+"en": "Good. It'll take us 20 minutes to get over to you by way of Ariake. No, 15. Hold out until then."
+},
+{
+"id": "d84_0643",
+"sha1": "6911c2eb83cb",
+"en": "Shinohara, Yamazaki. You hear me?"
+},
+{
+"id": "d84_0644",
+"sha1": "304691a3217a",
+"en": "Yes, sir!"
+},
+{
+"id": "d84_0645",
+"sha1": "f03a3fc46d71",
+"en": "I hear you!"
+},
+{
+"id": "d84_0646",
+"sha1": "ee2dfb663c1d",
+"en": "Give Izumi your support."
+},
+{
+"id": "d84_0647",
+"sha1": "c5c949777fa8",
+"en": "Roger!"
+},
+{
+"id": "d84_0648",
+"sha1": "2b310bb7a7c6",
+"en": "Ohta, can you go?"
+},
+{
+"id": "d84_0649",
+"sha1": "e35933164f4a",
+"en": "Kumagami, Shinshi. You hear me?"
+},
+{
+"id": "d84_0650",
+"sha1": "384c48984af9",
+"en": "Give Ohta your support."
+},
+{
+"id": "d84_0651",
+"sha1": "0fcd0a6c1196",
+"en": "Good morning, Izumi."
+},
+{
+"id": "d84_0652",
+"sha1": "435767ca1d57",
+"en": "Oh!"
+},
+{
+"id": "d84_0653",
+"sha1": "8b129f5ba384",
+"en": "I'm so glad I get to fight you. When it comes to what makes an Ingram an Ingram, Unit 1 has more of it than Unit 2."
+},
+{
+"id": "d84_0654",
+"sha1": "0f17d3316b00",
+"en": "Why are you doing this?{FD}If we ever ruined your life or got in your way, I'm sorry.{FD}But you don't have to go this far, do you?"
+},
+{
+"id": "d84_0655",
+"sha1": "71264ee38512",
+"en": "There's no need to be sorry. I only wanted to fight you in earnest. With this Gustav."
+},
+{
+"id": "d84_0656",
+"sha1": "75e406e813cf",
+"en": "Gustav... Did you say Gustav?!"
+},
+{
+"id": "d84_0657",
+"sha1": "5cc959e712cf",
+"en": "You know it, Asuma?"
+},
+{
+"id": "d84_0658",
+"sha1": "fb1af4d9677e",
+"en": "It's been a long time. Have you finally remembered me, Asuma?{FD}And here I thought you'd known from the start."
+},
+{
+"id": "d84_0659",
+"sha1": "3110e312ed42",
+"en": "This isn't about some old grudge. I want you to understand that much."
+},
+{
+"id": "d84_0660",
+"sha1": "10072c8723e4",
+"en": "Ah! Here she comes!"
+},
+{
+"id": "d84_0661",
+"sha1": "0bc605fdd819",
+"en": "Then why? If it's not a grudge, why?"
+},
+{
+"id": "d84_0662",
+"sha1": "66397969fccb",
+"en": "You'll understand, won't you, Izumi? You love your Ingram, after all.{FD}This child is dear to me, too.{FD}This child, who was made to leave the stage without ever standing in the spotlight."
+},
+{
+"id": "d84_0663",
+"sha1": "068ac901c961",
+"en": "It was the format Sawami Industries developed, wasn't it?"
+},
+{
+"id": "d84_0664",
+"sha1": "c91db205b081",
+"en": "Yes. But right afterward, Sawami Industries was absorbed by Shinohara Heavy Industries.{FD}Nearly all of its worthwhile technology was poured into the Ingram..."
+},
+{
+"id": "d84_0665",
+"sha1": "2aff2fcdc9bb",
+"en": "...!!"
+},
+{
+"id": "d84_0666",
+"sha1": "68a7ac25cde6",
+"en": "Noa!!"
+},
+{
+"id": "d84_0667",
+"sha1": "83bbf1faed46",
+"en": "I'm... I'm okay."
+},
+{
+"id": "d84_0668",
+"sha1": "0d3568bac33d",
+"en": "Do you see? The Ingram and the Gustav are stepbrothers."
+},
+{
+"id": "d84_0669",
+"sha1": "3f2ad6666fb0",
+"en": "Sumika! That's no reason to fight!{FD}If you want to resent someone, resent Shinohara!"
+},
+{
+"id": "d84_0670",
+"sha1": "072a3c8002b4",
+"en": "Silly boy. I'm fighting because I want to. That's all."
+},
+{
+"id": "d84_0671",
+"sha1": "5e3cf44d065f",
+"en": "Noaaa!"
+},
+{
+"id": "d84_0672",
+"sha1": "3d9c474ef8de",
+"en": "Ugh..."
+},
+{
+"id": "d84_0673",
+"sha1": "f168ed4cbf86",
+"en": "What's wrong? Is that all you have?"
+},
+{
+"id": "d84_0674",
+"sha1": "87f09e6f8ca7",
+"en": "Isn't that enough? Surely that's enough! Please stop this!"
+},
+{
+"id": "d84_0675",
+"sha1": "14a8585986bd",
+"en": "My, my. I'm not going to finish her off. Don't worry. The Ingram was under too much of a handicap today.{FD}Next time, let's do it fifty-fifty."
+},
+{
+"id": "d84_0676",
+"sha1": "26817cdff663",
+"en": "W-wait..."
+},
+{
+"id": "d84_0677",
+"sha1": "87243e19a797",
+"en": "Well then, until next time. Let's meet again."
+},
+{
+"id": "d84_0678",
+"sha1": "9dde0ae500b3",
+"en": "*pant*... Ms. Sawami? Ms. Sawami...!"
+},
+{
+"id": "d84_0679",
+"sha1": "e4683ec5f5df",
+"en": "You really are good. And I was so sure of my piloting, too."
+},
+{
+"id": "d84_0680",
+"sha1": "982ade59fe14",
+"en": "I'm calling an ambulance. Please stay still."
+},
+{
+"id": "d84_0681",
+"sha1": "200e2bd1e2aa",
+"en": "But on specs, it should be a match for the Ingram.{FD}Gustav is the finest..."
+},
+{
+"id": "d84_0682",
+"sha1": "0c76c2df6cf2",
+"en": "You! Sawami, or whatever your name is! What reason do you have for defying the police?! Depending on your answer, you'll be sorry!"
+},
+{
+"id": "d84_0683",
+"sha1": "2f23674f2c36",
+"en": "Oh, how frightening. I only wanted to fight an Ingram in earnest. With this Gustav."
+},
+{
+"id": "d84_0684",
+"sha1": "c396bf2f5914",
+"en": "Gustav... Sawami... Ah!"
+},
+{
+"id": "d84_0685",
+"sha1": "44ba5de9bdfc",
+"en": "What is it, Shinshi? You remember something?"
+},
+{
+"id": "d84_0686",
+"sha1": "b10eb04d3e12",
+"en": "It's the format Sawami Industries bet everything on when the company was failing."
+},
+{
+"id": "d84_0687",
+"sha1": "d8314d5aa174",
+"en": "You're well informed. But right afterward, Sawami Industries was absorbed by Shinohara Heavy Industries. Nearly all of its worthwhile technology was poured into the Ingram..."
+},
+{
+"id": "d84_0688",
+"sha1": "aefd2d8a3a5c",
+"en": "Wh-what?!"
+},
+{
+"id": "d84_0689",
+"sha1": "d5a3a2afd896",
+"en": "This is the Gustav, brought back to life. It's my dream."
+},
+{
+"id": "d84_0690",
+"sha1": "9afc731a62bc",
+"en": "That's got nothing to do with us!"
+},
+{
+"id": "d84_0691",
+"sha1": "a3db9dc8e86e",
+"en": "That's right. I'm fighting because I want to, nothing more."
+},
+{
+"id": "d84_0692",
+"sha1": "61ff7c2933a9",
+"en": "Ohta!"
+},
+{
+"id": "d84_0693",
+"sha1": "3b99a6046492",
+"en": "Waaah! Ohtaaa!"
+},
+{
+"id": "d84_0694",
+"sha1": "a98d72c3eccc",
+"en": "Ugh... Not yet! This fight's not over yet!"
+},
+{
+"id": "d84_0695",
+"sha1": "09eb35666289",
+"en": "How brave. The Ingram was under too much of a handicap today. Next time, let's do it fifty-fifty."
+},
+{
+"id": "d84_0696",
+"sha1": "a2bb0b05ec98",
+"en": "W-wait...!"
+},
+{
+"id": "d84_0697",
+"sha1": "8395119c7359",
+"en": "Well then, until next time. Let's meet again, everyone in Division 2."
+},
+{
+"id": "d84_0698",
+"sha1": "9e6949ce7994",
+"en": "Officer Ohta, are you hurt? If you're all right, please check your machine."
+},
+{
+"id": "d84_0699",
+"sha1": "a88dcfb794ed",
+"en": "I took a lot of damage, but I can still move somehow. I'm fine myself."
+},
+{
+"id": "d84_0700",
+"sha1": "e075f76fbbb1",
+"en": "What about Ms. Sawami? How is she?"
+},
+{
+"id": "d84_0701",
+"sha1": "bc644065d141",
+"en": "Let's call an ambulance."
+},
+{
+"id": "d84_0702",
+"sha1": "2314284b9d31",
+"en": "You mustn't move!"
+},
+{
+"id": "d84_0703",
+"sha1": "aad5524d54ee",
+"en": "I suppose my script is nearly at its end."
+},
+{
+"id": "d84_0704",
+"sha1": "a18c472f89e9",
+"en": "Wh-what?!"
+},
+{
+"id": "d84_0705",
+"sha1": "0d5912286c52",
+"en": "Hoho. You don't know how to finish things. Never let your guard down until the very end.{FD}Let's meet again, everyone in Division 2.{FD}Oh, and Izumi?"
+},
+{
+"id": "d84_0706",
+"sha1": "8beb01fda4c4",
+"en": "Y-yes?"
+},
+{
+"id": "d84_0707",
+"sha1": "1c859693b530",
+"en": "To tell the truth, you're the one I wanted to fight. If we get another chance, I'll look forward to it."
+},
+{
+"id": "d84_0708",
+"sha1": "7844b4e67173",
+"en": "If you're all that bored, how about a mock battle?"
+},
+{
+"id": "d84_0709",
+"sha1": "e94518bb2663",
+"en": "Begin!!"
+},
+{
+"id": "d84_0710",
+"sha1": "c4bdd588deda",
+"en": "Well? Can you keep going?"
+},
+{
+"id": "d84_0711",
+"sha1": "a25189d4c9dd",
+"en": "Keep going\nI'm done"
+},
+{
+"id": "d84_0712",
+"sha1": "d72877ea8d24",
+"en": "What, you're quitting already?"
+},
+{
+"id": "d84_0713",
+"sha1": "5b3fc60f8a0f",
+"en": "Mission complete!"
+},
+{
+"id": "d84_0714",
+"sha1": "fd4f11fb7a95",
+"en": "I can't move anymore..."
+},
+{
+"id": "d84_0715",
+"sha1": "f01266e77557",
+"en": "I can't fight any longer!"
+},
+{
+"id": "d84_0716",
+"sha1": "aeab78e6395e",
+"en": "The battery's dead! Ohh..."
+},
+{
+"id": "d84_0717",
+"sha1": "7dbb9c459152",
+"en": "The battery's run dry?! Damn it all..."
+}
+]

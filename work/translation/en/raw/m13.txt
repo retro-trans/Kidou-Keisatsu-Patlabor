@@ -1,0 +1,75 @@
+84_0131|Sorry to do this half an hour before you're off duty, but I need you to go to Zone 13 of the Babylon Project.
+84_0132|Has a Labor had an accident on the job, sir?
+84_0133|Not quite. Work's over for the day, but one Labor hasn't come back. If it's just an accident, we rescue it and that's that. If it isn't...
+84_0134|Zone 13 has an underground passage for transporting materials, doesn't it? I believe it's also used as a temporary materials yard.
+84_0135|You don't think somebody wanted the steel beams, or tried to run off with the Labor?
+84_0136|What would anybody do with those? They're big and heavy. You'd get caught in no time.
+84_0137|I suppose so. Then what could it be?
+84_0138|Finding that out is our mission for now.{FD}What with that ghost business the other day, something's funny about that area. Whatever you do, don't let your guard down.
+84_0139|I'm sending you the map. This is one of the older zones in the Babylon Project. It's been expanded and patched together, so it's hard to follow.
+84_0140|Where's the underground passage?
+84_0141|On the north side.
+84_0142|So basically, we just keep on searching all the way along.
+84_0143|You make it sound really easy when you put it like that.
+84_0144|But the captain told us not to let our guard down, so please be careful.{FD}All right, I'm raising her up now.
+84_0145|I'm sending you the map of Zone 13.{FD}The thing to watch for is its complicated layout, since it's an old zone.
+84_0146|Got it! So the underground passage runs from the north, right?
+84_0147|Yes. I only hope we find the missing Labor before we get that far.
+84_0148|Leave it to me! Even if he tries to run, I won't let him get away!
+84_0149|I'm hoping it's only broken down and can't move, or something like that.{FD}I'm raising it now, Ohta.
+84_0150|There it is! It's a Bulldog. Aah!
+84_0151|What? What's wrong?!
+84_0152|You there, in the Bulldog! Stop right now!
+84_0153|Bulldog:\n...
+84_0154|Asuma! They're loading something onto a truck!
+84_0155|Oh, hell! That's construction explosive! Noa, forget the Labor and stop that truck!
+84_0156|Got it!
+84_0157|Out of the way! Grr... I'll get mad if you don't move!
+84_0158|Leave it, Noa! Hurry!
+84_0159|I've found the Bulldog! Hm? There's a truck here, and they're working on something.
+84_0160|Oh! Ohta, stop them!
+84_0161|Huh? Stop what, ma'am?
+84_0162|The materials yard has construction explosives, too! That could be what they're loading. Get the truck! Hurry!
+84_0163|Roger!
+84_0164|Stop loading that! Grr! You're gonna get in my way?!
+84_0165|Officer Ohta! You don't have time to bother with the Labor!
+84_0166|Stop, that's dangerous! Labor and truck, both of you stop right now!
+84_0167|What do you bastards think you're doing?! You're under arrest!
+84_0168|Noa! Dodge it! Those drums explode!
+84_0169|What?! Tell me sooner!
+84_0170|Officer Ohta, get back from the drums! They're going to explode!
+84_0171|Wh-what did you say?!
+84_0172|Aah! It hit me!
+84_0173|Calm down, Noa! Move carefully, and quickly!
+84_0174|Isn't that a contradiction?
+84_0175|Whoa! This is bad, Asuma!
+84_0176|It's too dangerous to take any more hits!
+84_0177|S-so I can't afford another one, right...?
+84_0178|Aaah! It's no good!
+84_0179|Noa! Are you okay?!
+84_0180|I'm okay, but my Ingram...!
+84_0181|Whoa! Did it hit me?
+84_0182|Calm down, Ohta! Move carefully!
+84_0183|If I could do that, I wouldn't be having such a hard time.
+84_0184|Gah! Damn it!
+84_0185|Officer Ohta! Any more hits will be dangerous!
+84_0186|I-I know that!
+84_0187|I'm ashamed of myself. They got me.
+84_0188|There's nothing you could have done about that.
+84_0189|I did it! I've got you! Driver, give it up and stop the vehicle!
+84_0190|Driver:\n...
+84_0191|Grr... Would you just do as you're told already?!
+84_0192|All right, give it up!
+84_0193|You still want to fight, you bastard?!
+84_0194|Good evening. You're every bit as good as I expected.
+84_0195|M-Ms... Sawada?
+84_0196|...It's Sawami.
+84_0197|Oh, sorry.
+84_0198|Waah!
+84_0199|I can't let myself be caught here. We'll meet again later.
+84_0200|Good evening. An Ingram really is impressive.
+84_0201|Wh-what are you...?!
+84_0202|My name is Sawami. I'm pleased to make your acquaintance.
+84_0203|What are you playing at?! Who are you?!
+84_0204|Gwah!
+84_0205|Let us meet again. For today, I'll take my leave here.

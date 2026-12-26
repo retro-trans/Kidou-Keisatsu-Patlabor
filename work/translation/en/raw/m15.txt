@@ -1,0 +1,69 @@
+84_0293|Would you say you're all lucky people?
+84_0294|You mean raffles and lotteries and stuff? I've never won a thing.
+84_0295|I'm not very lucky, either. I always get the tissues or some other booby prize.
+84_0296|My wife once won a VCR.
+84_0297|My. That's impressive.
+84_0298|Sadly, it's not that fun kind of luck. We've had a report that a suspicious Labor has been left abandoned in Den-en-chofu, Ota Ward.{FD}Get over there right away.{FD}There doesn't seem to be anyone in it, but there is a chance it's been rigged with explosives.
+84_0299|Yikes! What kind of luck is that?!
+84_0300|So there's a chance we'll hit the anti-jackpot!
+84_0301|Mm. All we can do is pray to the gods.
+84_0302|Shinohara, Izumi. You hear me? The Labor's apparently started moving.{FD}If it keeps going straight, it'll crash into the house ahead. Stop it, right away.
+84_0303|Easy for you to say, but what happens to us if it blows up, Captain?
+84_0304|Yeah. But this is a residential area, and there's a school nearby. We can't just stand here and watch.
+84_0305|I understand that, but... It's exactly the kind of time I'd hit the jackpot.
+84_0306|I-Izumi. I'm praying for you, too.
+84_0307|Kumagami, Ohta. You hear me? The Labor's apparently started moving.{FD}If it keeps going straight, it'll crash into the house ahead. Stop it, right away.
+84_0308|What about the explosives? Have they been removed?
+84_0309|No, not yet. But this is a residential area, and there's a school nearby. We can't just stand here and watch.
+84_0310|U-understood. So it's the gamble of a lifetime. Hahaha...
+84_0311|You'll be fine, Ohta. I'm raising it now.
+84_0312|You, in the Labor ahead! Stop right there!
+84_0313|There's nobody in it. You're wasting your breath.
+84_0314|H-hey! I said stop!
+84_0315|It's unmanned, Ohta.
+84_0316|Waaah!
+84_0317|Noa! Are you okay?!
+84_0318|Whoa, whoa, whoa!
+84_0319|Calm down! Check your damage!
+84_0320|Gwoooh!
+84_0321|Are you all right, Ohta?!
+84_0322|*pant* *wheeze* That's bad for my heart!
+84_0323|You seem to be all right. Please check your machine.
+84_0324|Izumi, Shinohara. Bad news.
+84_0325|What is it?
+84_0326|Two more Labors have shown up, and they look unmanned.{FD}They're heading for the house ahead. Seems their course was set in advance.
+84_0327|So that house is the target? What are they after? Who lives there?
+84_0328|The president of Kaneda Construction.
+84_0329|Kaneda Construction... Hey, that's the company from the time Ohta got sent out!
+84_0330|I thought that all got settled peacefully.
+84_0331|Seems he's the kind of president who makes a lot of enemies.{FD}Anyway, stopping the Labors comes first. I'll contact you again when I know more.
+84_0332|Ohta, Kumagami. Bad news.
+84_0333|What's the motive? Who lives in that house?
+84_0334|The president of Kaneda Construction. Remember him, Ohta?
+84_0335|Kaneda... Has he been skimming foreign workers' pay again?!{FD}After all the trouble I went through to settle that! All that trouble!
+84_0336|No, there's probably some other reason this time. Seems he's the kind of president who makes a lot of enemies.{FD}Anyway, catching the Labors comes first. I'll contact you again when I know more.
+84_0337|It might explode again. Be careful.
+84_0338|Whaaat?! You've got to be kidding!
+84_0339|P-please don't do anything reckless, Izumi.
+84_0340|It might explode again. Be careful.
+84_0341|What did you say?! Grr...
+84_0342|Carefully, slowly and calmly, okay, Ohta?
+84_0343|Oh, dear. Now you've done it.
+84_0344|Kaneda:\nWho's in charge here?! Is it you?!
+84_0345|Yes. That would be me.
+84_0346|Kaneda:\nWhat kind of tone is that?! How do you intend to explain this mess?! What are the police for?! Aren't you here to protect the lives of citizens?!
+84_0347|So that's the president.
+84_0348|Yikes. I think we'd better make ourselves scarce.
+84_0349|Aaah! President Kaneda's house!!
+84_0350|President Kaneda's house! We were too late...
+84_0351|Eeek! Not agaaain!
+84_0352|Gwah! Not again, damn you!
+84_0353|Aah! I hit the jackpot again!
+84_0354|Noa! Fall back for now. You've taken too much damage!
+84_0355|Argh! I don't want this kind of luck!
+84_0356|Dammit! The Ingram won't last at this rate!
+84_0357|Officer Ohta, please come back for now. We're starting the operation over.
+84_0358|Grr. That damn Kaneda. He's nothing but trouble.
+84_0359|Good work.
+84_0360|Do we have any idea who's behind it?
+84_0361|No, not yet. I hear he fired some people pretty unfairly the other day, so it might be connected. What kind of person would go this far, I wonder?

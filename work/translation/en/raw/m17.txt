@@ -1,0 +1,47 @@
+84_0447|A worker who lost his shirt at the races has taken it out on the racetrack by barging in with a Labor. We need to stop him before this turns into a bigger uproar.
+84_0448|Hey, Noa! Don't just stand there. Let's go!
+84_0449|...
+84_0450|Izumi, we're moving out. Hurry up.
+84_0451|Oh... Y-yes, ma'am! Sorry!
+84_0452|Whoa! Horses are pretty big, huh?
+84_0453|They're panicking because of the Labor.{FD}Those horses are expensive, so don't hurt them. Take it carefully.
+84_0454|It's easier than those pigs the other day... Ah.
+84_0455|Hey, hey. What are you remembering now? Think about what's in front of you. Quit spacing out.
+84_0456|Hmph. I know that! Unit 1, moving out!
+84_0457|Good luck, Izumi.{FD}Asuma...
+84_0458|Hm?
+84_0459|Weren't you a little harsh with her just now?{FD}That woman Sawami has been weighing on Izumi's mind since the other day.
+84_0460|Yeah. But she'll be fine. Noa's better off angry than moping. Just watch, I bet she'll do great.
+84_0461|Horse:\nNeeeigh!
+84_0462|Oh, no! I bumped into a horse!
+84_0463|Those things cost tens of millions of yen each. Come on, Noa.
+84_0464|You can't go driving a Labor around in here! Can you hear me?
+84_0465|What the hell? There are horses running all over the place!
+84_0466|They're panicking because of the Labor. Be careful not to hurt the horses.
+84_0467|Understood. But is Izumi going to be all right?
+84_0468|She'll be fine. I'm sure Shinohara is handling it well.{FD}The suspect Sawami is on our minds, too, but we mustn't let ourselves be thrown off by her.
+84_0469|You're right. Okay, raising Unit 2.
+84_0470|Whoa! The horses are running into me!
+84_0471|Watch how they move and steer clear. Don't horse around.
+84_0472|W-was that by any chance a pun, ma'am?
+84_0473|...Keep your comments to yourself! Hurry up and catch him!
+84_0474|You there, in the Labor! Stop immediately! What do you think you're doing?!
+84_0475|Shut up! You know how much I lost?! This month's whole paycheck, gone! Gone!
+84_0476|There's no way my picks could've been wrong! Dammit!
+84_0477|A-all right. Enough already. I give up.
+84_0478|Noa! Hold on. The horse owners and the racing association are here, and they're furious!
+84_0479|Huh? What's wrong?
+84_0480|You're hurting the horses and tearing up the turf, so they want us out.
+84_0481|But I haven't caught him yet!
+84_0482|We're starting over. Come back.
+84_0483|Officer Ohta, please come back immediately.
+84_0484|I haven't caught him yet!
+84_0485|The horse owners and the association are a bigger problem. Between the injured horses and the holes in the turf, they say it's 500 million yen in damage.
+84_0486|F-five hundred million?!
+84_0487|Just come back!
+84_0488|I-I'm sorry. I really do feel terrible about it.{FD}The blood just rushed to my head, and I couldn't stop myself.
+84_0489|You're losing overall, aren't you? Don't you think it's stupid?
+84_0490|Yes, sir. I'm ashamed of myself.
+84_0491|Um, maybe it's none of my business, but shouldn't you give up betting on horses?
+84_0492|No! I won't quit! Horse racing isn't just about winning and losing. It's romance! Romance! I guess a cop wouldn't understand.
+84_0493|Romance is all well and good, but I'd rather you didn't bet your paycheck on it. Well, I guess that's case closed for now.

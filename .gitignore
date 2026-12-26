@@ -1,0 +1,22 @@
+# ROMs and builds
+*.sfc
+*.smc
+work/output/
+work/emulator/
+# Japanese source text and analysis dumps stay local
+work/source/
+work/analysis/
+work/translation/**/*.json
+!work/translation/**/*.en.json
+__pycache__/
+# side-by-side review sheets contain the Japanese script
+work/translation/*/review/
+!work/translation/**/ui_buttons.json
+# saves and emulator states
+*.srm
+*.mss
+# notes that quote the Japanese script
+work/translation/**/*.report.md
+# full screenshot gallery stays local
+work/ui/screens_*/
+incoming/

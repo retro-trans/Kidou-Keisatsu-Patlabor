@@ -1,0 +1,41 @@
+83_0434|There's a building site in Tanashi where...
+83_0435|All riiight! I can move out right now!
+83_0436|Whoa, I've only told you where it is. Settle down.{FD}You know what they say. Hasty what's-his-name goes home empty-handed.
+83_0437|He's antsy because he thinks the red one might show up again.
+83_0438|Oh, it'll show up, no doubt about that.{FD}In the last week it's beaten us to the scene, what, three or four times?{FD}Quite impressive.
+83_0439|Isn't that a somewhat inappropriate way to put it?
+83_0440|Yes, yes. Quite a nuisance, I mean. So, I hear some Labors are brawling at that building site. We're going to go stop them. Hurry up, everyone.
+83_0441|Whew. This is the first time we've beaten him here.
+83_0442|Stay sharp, Noa. That thing shows up out of nowhere.
+83_0443|Roger. Unit 1, moving out.
+83_0444|Right. Raising her up.
+83_0445|Salamander has arrived!{FD}Insolent Labors who disturb the peace of this world! In place of Special Vehicles Section 2, I, Salamander, shall... hm? Is it over already? So it would seem.
+83_0446|Aah! It's him! Asuma, he's here!
+83_0447|...Hahaha!{FD}Evil has never once prospered in this world! You have my thanks for your efforts, Section 2. And now, farewell! Hahahaha...
+83_0448|That jerk! He didn't do a thing, and he's gonna strike a pose and run!
+83_0449|Whoa. He's really something.
+83_0450|Quit being impressed by the wrong things and get after him!
+83_0451|Nothing on our radar. How's it look on your end?
+83_0452|Nothing here, either. How can he just disappear like that? He's like a ninja.
+83_0453|You brawling Labors! Shut down at once!
+83_0454|Taisho:\nShut yer yap! This ain't got nothin' to do with you, so butt out!
+83_0455|Sorry, but we don't have a lot of time to spare. My apologies!
+83_0456|Taisho:\nIf ya want some, come an' get it! I'll take ya all on at once!
+83_0457|Taisho:\nA-all right, all right. We was only horsin' around.
+83_0458|It seems Salamander hasn't shown himself yet.
+83_0459|Stay alert, Ohta. There's no telling when he'll appear.
+83_0460|Good point. Shinshi, raise it! Make it quick!
+83_0461|Right. Here we go.
+83_0462|You're too late showing up now! Today's the day I catch you and rip that disguise off!
+83_0463|Stop right there, you bastard! You're not getting away from me again!
+83_0464|Please come back for now. Too much time has passed since we lost the signal.
+83_0465|Grrrrrr! What, has he got stealth equipment or something?!
+83_0466|You there, brawling Labors! Shut down your machines at once!
+83_0467|You're the ones who'll shut up! Don't make this hard for me!
+83_0468|Now, don't be so down. We outfoxed him today. That's progress.
+83_0469|Captain, that's not much of a consolation.
+83_0470|Oh? Isn't it?
+83_0471|I'm sure there's some trick to it. If we can work out what it is, we should be able to catch him.
+83_0472|Exactly. Once you know a ghost is going to appear, it's not a ghost anymore. He'll show his tail sooner or later.
+83_0473|I hope so.
+83_0474|Where's everyone else? We're heading back.

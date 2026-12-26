@@ -1,0 +1,143 @@
+{
+ "_note": "64x16 menu buttons. Sets: battle/briefing (slots 0-25 at VRAM $9A00), briefing only (32-34 at $BA00), headquarters map menu (h0-h5 at $9A00). h5 ends in a digit cell; h6 holds the replacement cells for 2 and 3.",
+ "0": {
+  "jp": "力技",
+  "en": "Power"
+ },
+ "1": {
+  "jp": "器用技",
+  "en": "Skill"
+ },
+ "2": {
+  "jp": "連続技",
+  "en": "Combo"
+ },
+ "3": {
+  "jp": "通信",
+  "en": "Radio"
+ },
+ "4": {
+  "jp": "バックアップ",
+  "en": "Backup"
+ },
+ "5": {
+  "jp": "パンチ",
+  "en": "Punch"
+ },
+ "6": {
+  "jp": "キック",
+  "en": "Kick"
+ },
+ "7": {
+  "jp": "ラリアット",
+  "en": "Lariat"
+ },
+ "8": {
+  "jp": "タックル",
+  "en": "Tackle"
+ },
+ "9": {
+  "jp": "Wパンチ",
+  "en": "2xPunch"
+ },
+ "10": {
+  "jp": "エルボー",
+  "en": "Elbow"
+ },
+ "11": {
+  "jp": "Dキック",
+  "en": "D-Kick"
+ },
+ "12": {
+  "jp": "背負い投げ",
+  "en": "Throw"
+ },
+ "13": {
+  "jp": "脇固め",
+  "en": "Armlock"
+ },
+ "14": {
+  "jp": "ワイヤー",
+  "en": "Wire"
+ },
+ "15": {
+  "jp": "Rガン",
+  "en": "R-Gun"
+ },
+ "16": {
+  "jp": "Rカノン",
+  "en": "Cannon"
+ },
+ "17": {
+  "jp": "脚払い",
+  "en": "Sweep"
+ },
+ "18": {
+  "jp": "警棒・殴る",
+  "en": "Baton"
+ },
+ "19": {
+  "jp": "警棒・正突き",
+  "en": "Jab"
+ },
+ "20": {
+  "jp": "警棒・下突き",
+  "en": "Low Jab"
+ },
+ "21": {
+  "jp": "投降",
+  "en": "Yield"
+ },
+ "22": {
+  "jp": "援助",
+  "en": "Assist"
+ },
+ "23": {
+  "jp": "よける",
+  "en": "Dodge"
+ },
+ "24": {
+  "jp": "ガード",
+  "en": "Guard"
+ },
+ "25": {
+  "jp": "返し技",
+  "en": "Counter"
+ },
+ "32": {
+  "jp": "技確認",
+  "en": "Moves"
+ },
+ "33": {
+  "jp": "出動",
+  "en": "Sortie"
+ },
+ "34": {
+  "jp": "模擬戦",
+  "en": "Spar"
+ },
+ "h0": {
+  "jp": "電算室",
+  "en": "Records"
+ },
+ "h1": {
+  "jp": "格納庫",
+  "en": "Hangar"
+ },
+ "h2": {
+  "jp": "待機室",
+  "en": "Office"
+ },
+ "h3": {
+  "jp": "サウンド",
+  "en": "Sound"
+ },
+ "h4": {
+  "jp": "時間送り",
+  "en": "Wait"
+ },
+ "h5": {
+  "jp": "事件簿1",
+  "en": "Case 1"
+ }
+}

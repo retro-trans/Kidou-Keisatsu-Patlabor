@@ -1,0 +1,575 @@
+{
+ "policy": {
+  "honorifics": "Drop -san/-kun/-chan; convey with register (\"Ohta\" for 太田君 from Kumagami, \"Captain\" for 隊長). Keep ranks.",
+  "name_order": "Western order in full names; characters are addressed as in the source (Noa, Asuma by given name; Ohta, Shinshi, Kumagami by surname).",
+  "portrait_ids": "faces = portrait byte of script command FE (hex) as seen in work/source/scenes"
+ },
+ "entries": [
+  {
+   "type": "character",
+   "jp": "泉 野明",
+   "en": "Noa Izumi",
+   "short": "Noa",
+   "gender": "F",
+   "role": "Officer, pilot of Ingram Unit 1 (\"Alphonse\")",
+   "voice": "cheerful, earnest, loves her Labor; casual speech",
+   "source": "https://patlabor.fandom.com/wiki/Noa_Izumi",
+   "faces": [
+    "14"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "篠原 遊馬",
+   "en": "Asuma Shinohara",
+   "short": "Asuma",
+   "gender": "M",
+   "role": "Officer, Unit 1 command car; son of the Shinohara Heavy Industries president",
+   "voice": "sharp-tongued, sarcastic, bossy toward Noa",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "18"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "太田 功",
+   "en": "Isao Ohta",
+   "short": "Ohta",
+   "gender": "M",
+   "role": "Officer, pilot of Ingram Unit 2",
+   "voice": "hothead, gun-happy, loud; rough masculine speech (\"-de wa nai ka!\")",
+   "source": "https://patlabor.fandom.com/wiki/Isao_Ohta",
+   "faces": [
+    "16"
+   ],
+   "status": "approved",
+   "note": "Spelling Ohta approved by the project owner 2026-12-23 (not Ota). The Tokyo ward is still Ota Ward."
+  },
+  {
+   "type": "character",
+   "jp": "熊耳 武緒",
+   "en": "Takeo Kumagami",
+   "short": "Kumagami",
+   "gender": "F",
+   "role": "Sergeant, Unit 2 command car",
+   "voice": "calm, competent, polite feminine speech; keeps Ohta in line",
+   "source": "https://patlabor.fandom.com/wiki/Takeo_Kumagami",
+   "faces": [
+    "1A"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "進士 幹泰",
+   "en": "Mikiyasu Shinshi",
+   "short": "Shinshi",
+   "gender": "M",
+   "role": "Officer, Unit 2 carrier driver",
+   "voice": "mild, nervous, polite",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "1E"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "山崎 ひろみ",
+   "en": "Hiromi Yamazaki",
+   "short": "Hiromi",
+   "gender": "M",
+   "role": "Officer, Unit 1 carrier driver",
+   "voice": "gentle giant, soft-spoken, polite",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "1C"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "後藤 喜一",
+   "en": "Kiichi Gotoh",
+   "short": "Gotoh",
+   "gender": "M",
+   "role": "Captain of Division 2",
+   "voice": "laid-back, sly, drawling; never raises his voice",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "00",
+    "12"
+   ],
+   "status": "approved",
+   "note": "Spelling Gotoh approved by the project owner 2026-12-23 (not Goto)."
+  },
+  {
+   "type": "character",
+   "jp": "榊 清太郎",
+   "en": "Seitaro Sakaki",
+   "short": "Sakaki",
+   "gender": "M",
+   "role": "Chief mechanic",
+   "voice": "gruff old-school craftsman",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "0E"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "松井",
+   "en": "Matsui",
+   "short": "Matsui",
+   "gender": "M",
+   "role": "Detective",
+   "voice": "weary veteran detective",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "帆場 瑛一",
+   "en": "Eiichi Hoba",
+   "short": "Hoba",
+   "gender": "M",
+   "role": "Programmer mentioned from the first film",
+   "voice": "(mentioned only)",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "沢弥 すみか",
+   "en": "Sumika Sawami",
+   "short": "Sawami",
+   "gender": "F",
+   "role": "Game-original; researcher behind the Gustav Project, daughter of the founder of Sawami Industries",
+   "voice": "cool, composed, teasing; feminine speech",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "faces": [],
+   "status": "needs check",
+   "note": "Reading of 沢弥 taken from the in-game katakana サワミ (cAF_0194); verify in context."
+  },
+  {
+   "type": "character",
+   "jp": "三鷹",
+   "en": "Mitaka",
+   "short": "Mitaka",
+   "gender": "M",
+   "role": "Game-original; Sawami's junior researcher",
+   "voice": "casual, deferential to Sawami (-ssu speech)",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "faces": [],
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "シロウ",
+   "en": "Shiro",
+   "short": "Shiro",
+   "gender": "?",
+   "role": "Game-original; also appears as 管理人 (caretaker)",
+   "voice": "",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "faces": [],
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "鎌下 ツトム",
+   "en": "Tsutomu Kamashita",
+   "short": "Kamashita",
+   "gender": "M",
+   "role": "Game-original; pilot of the red Ingram \"Salamander\", second son of Kamashita Oil",
+   "voice": "",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "faces": [],
+   "status": "needs check",
+   "note": "Reading of 鎌下 unconfirmed."
+  },
+  {
+   "type": "character",
+   "jp": "雅子",
+   "en": "Masako",
+   "short": "Masako",
+   "gender": "F",
+   "role": "Case 1: wife of the drunk Bulldog operator",
+   "voice": "(mentioned only)",
+   "source": "in-game katakana マサコ",
+   "faces": [],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "レイバー",
+   "en": "Labor",
+   "context": "the machines; capitalised",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "パトレイバー",
+   "en": "Patlabor",
+   "context": "patrol Labor",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "イングラム",
+   "en": "Ingram",
+   "context": "AV-98",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "1号機 / 2号機",
+   "en": "Unit 1 / Unit 2",
+   "context": "Ingram numbers",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "特車二課",
+   "en": "Special Vehicles Section 2",
+   "context": "abbrev. SV2 where space is tight",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "第2小隊 / 第二小隊",
+   "en": "Division 2",
+   "context": "the player's team",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "警視庁",
+   "en": "Metropolitan Police",
+   "context": "",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "隊長",
+   "en": "Captain",
+   "context": "address for Gotoh",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "巡査部長",
+   "en": "Sergeant",
+   "context": "Kumagami's rank",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "巡査",
+   "en": "Officer",
+   "context": "rank suffix, e.g. Officer Ohta",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "指揮車",
+   "en": "command car",
+   "context": "",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "キャリア",
+   "en": "carrier",
+   "context": "Labor carrier truck",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "搭乗者 / 操縦者",
+   "en": "operator / pilot",
+   "context": "operator for civilian Labors, pilot for Ingrams",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "バビロン・プロジェクト",
+   "en": "Babylon Project",
+   "context": "",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "篠原重工",
+   "en": "Shinohara Heavy Industries",
+   "context": "",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "菱井",
+   "en": "Hishii",
+   "context": "Labor maker",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "ブルドッグ",
+   "en": "Bulldog",
+   "context": "Hishii construction Labor; the script also spells it ブルドック",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "サラマンダー",
+   "en": "Salamander",
+   "context": "the red Ingram",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "グスタフ",
+   "en": "Gustav",
+   "context": "game-original Labor / project",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "グスタフ・プロジェクト",
+   "en": "Gustav Project",
+   "context": "",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "キュマイラ",
+   "en": "Chimaira",
+   "context": "game-original Labor",
+   "source": "",
+   "status": "needs check",
+   "note": "Chimera vs Chimaira; decide when the scene is read."
+  },
+  {
+   "type": "term",
+   "jp": "タイラント",
+   "en": "Tyrant",
+   "context": "Labor model",
+   "source": "",
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "ヘラクレス",
+   "en": "Hercules",
+   "context": "Labor model",
+   "source": "",
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "タイプ7",
+   "en": "Type 7",
+   "context": "Labor model",
+   "source": "",
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "沢弥工業",
+   "en": "Sawami Industries",
+   "context": "absorbed by Shinohara Heavy Industries",
+   "source": "https://wiki3.jp/sunrise/name/%E6%A9%9F%E5%8B%95%E8%AD%A6%E5%AF%9F%E3%83%91%E3%83%88%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC_(%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3)",
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "古柳研究所",
+   "en": "Koyanagi Laboratory",
+   "context": "Hoba's former workplace",
+   "source": "",
+   "status": "needs check",
+   "note": "Reading unconfirmed."
+  },
+  {
+   "type": "term",
+   "jp": "事件ファイル",
+   "en": "Case File",
+   "context": "mission title header, e.g. Case File 01",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "任務完了",
+   "en": "Mission complete",
+   "context": "battle line",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "大将",
+   "en": "Taisho",
+   "context": "Labor model (construction Labor; also a speaker label)",
+   "source": "",
+   "status": "needs check",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "忍童組",
+   "en": "Nindo-gumi",
+   "context": "nationwide yakuza syndicate, case 3",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "瀬神会",
+   "en": "Segami-kai",
+   "context": "local yakuza family, case 3",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "みずほ",
+   "en": "Mizuho",
+   "short": "Mizuho",
+   "gender": "F",
+   "role": "Case 3: high-school granddaughter of the Segami-kai boss",
+   "voice": "fierce, foul-mouthed when provoked",
+   "source": "in-game",
+   "faces": [
+    "24"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "character",
+   "jp": "シバ シゲオ",
+   "en": "Shigeo Shiba",
+   "short": "Shige",
+   "gender": "M",
+   "role": "Mechanic, Sakaki's deputy",
+   "voice": "breezy, fast-talking",
+   "source": "https://en.wikipedia.org/wiki/List_of_Patlabor_characters",
+   "faces": [
+    "10"
+   ],
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "江東区、木場",
+   "en": "Kiba, Koto Ward",
+   "context": "case 1 location",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "朝霞",
+   "en": "Asaka",
+   "context": "case 2 location",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "新宿歌舞伎町",
+   "en": "Kabukicho, Shinjuku",
+   "context": "case 3 location",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "起こします",
+   "en": "Raising her up. / Raising it now.",
+   "context": "carrier driver raising the Ingram; Hiromi / Shinshi",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  },
+  {
+   "type": "term",
+   "jp": "了解",
+   "en": "Roger",
+   "context": "standard acknowledgement",
+   "source": "",
+   "status": "draft",
+   "note": ""
+  }
+ ]
+}

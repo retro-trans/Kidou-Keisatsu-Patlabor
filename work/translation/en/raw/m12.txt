@@ -1,0 +1,65 @@
+84_0066|We've had word that a Labor broke into a church in Higashi-Nakano and carried off the bride.{FD}We don't have the details yet. Division 2, get to the scene, fast.
+84_0067|Carrying off a bride... It's like something out of a movie.
+84_0068|Don't be dumb. It could be a kidnapping. Take it lightly and we'll blow it.
+84_0069|Can everyone hear me? According to the people there, the bride was carried off in a Hishii Hercules.{FD}And I've just got word that two Chimairas from Kojima Security Services are chasing it.
+84_0070|What are a security company's Labors doing out here? And Chimairas, at that? Those are practically military.
+84_0071|The wedding was between the daughter of the president of that Kyoei Real Estate and the son of Kojima's president.
+84_0072|What do you mean, "that" Kyoei Real Estate?
+84_0073|The company that was about to go under until some other company bailed it out with a loan. It was in the paper the other day, remember?
+84_0074|Oh! Wasn't it Kojima Security that bailed them out?
+84_0075|Was it? Still, bringing Labors to a wedding... I'll never understand what rich people do.
+84_0076|Anyway, get in touch with the security company's Labors and head for the scene.{FD}If it's a kidnapping for ransom, this could get messy.
+84_0077|Got it. Noa, the runaway Labor's heading our way.{FD}They've got a hostage. Don't do anything careless.
+84_0078|Got it.
+84_0079|Izumi, I'm raising her up.
+84_0080|Why is a private security company chasing them?
+84_0081|Kyoei Real Estate... I believe they were on the verge of bankruptcy until a loan put them back on their feet.
+84_0082|That's right. And the lender was Kojima Security.
+84_0083|Kidnapping a company president's daughter is no small matter. What's the culprit after?
+84_0084|That's what bothers me most. Get in touch with the security company's Labors and head for the scene.
+84_0085|Roger. Officer Ohta, the runaway Labor is heading our way.{FD}They have a hostage. Don't do anything careless.
+84_0086|Roger.
+84_0087|Ohta, I'm raising it now.
+84_0088|Dammit! If that's how you want it, then I'll fight, too!
+84_0089|I-I'm not about to get caught in a place like this!
+84_0090|W-wait! Please, let us go!
+84_0091|Operator, release your hostage at once and get down from the Labor!
+84_0092|W-wait a second. I want you to hear us out.
+84_0093|Huh?
+84_0094|Please, let us get away. This whole wedding was arranged by the parents to suit themselves. Junko doesn't want this marriage.
+84_0095|Asuma, who's Junko?
+84_0096|That's the bride's name, I think.
+84_0097|I'm begging you. Please just let us go.
+84_0098|What's going on here? I'm completely lost.
+84_0099|We've been seeing each other for five years. But my parents just wouldn't accept us, and at one point we gave up on getting married.
+84_0100|You gave up, so how did it come to this?
+84_0101|After what happened to my father's company, I was going to marry Kojima, because he'd rescued us.{FD}But then Kyosuke told me he still loved me after all...
+84_0102|They bought Junko with money! Kojima's a dirty bastard. He always has been.
+84_0103|Wait, what? Do all three of you know each other?
+84_0104|He and I were at college together. He must have known that Junko and I were together all that time. Please! Let us get away!
+84_0105|What naive nonsense is that, Kyosuke? You haven't changed a bit, either.
+84_0106|Kojima!
+84_0107|Junko, you can still come back. What are you going to do?
+84_0108|...N-no! I'm not going back!
+84_0109|What is it?
+84_0110|Who's Junko?
+84_0111|I believe that is the bride.
+84_0112|What the hell is going on here?
+84_0113|Then why are you doing this now, after all that?
+84_0114|Is there some connection between the three of you?
+84_0115|Please, just spare Junko! I'm begging you!
+84_0116|This is dangerous for civilians. Please stand back.
+84_0117|Shut up! The police aren't supposed to meddle in civil matters!
+84_0118|A-all right. I suppose I have no choice.
+84_0119|Division 2 will take over from here. Please stand back.
+84_0120|Kyosuke. It's about time you grew up.
+84_0121|Damn it!
+84_0122|Come along, Junko. We're going.
+84_0123|Look at all this damage! This is outrageous! I'll sue you!
+84_0124|You're the ones who came at us, you know.{FD}This may be none of my business, but why don't you all sit down and talk it over?{FD}A marriage works when there's both money and love.{FD}It can work with only one of them, but it takes an awful lot of effort.
+84_0125|How dare you! Junko and I can get through anything!
+84_0126|Is that so? Junko, when Kojima asked you just now, you hesitated a little, didn't you?
+84_0127|W-well, that's...
+84_0128|And you, Kojima. You really don't understand women at all. You've got to woo her more romantically than that.
+84_0129|Hmph... H-how rude...
+84_0130|Well, give it some careful thought. All right, we're heading back.

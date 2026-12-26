@@ -1,0 +1,178 @@
+{
+ "units": "256x224 screen pixels",
+ "button_labels": "work/translation/en/ui_buttons.json",
+ "screens": [
+  {
+   "screen": "title",
+   "image": "title.png",
+   "elements": [
+    {
+     "id": "logo",
+     "x": 40,
+     "y": 24,
+     "width": 176,
+     "height": 72,
+     "note": "Mode 7 tiles 1-124, map 22x10 at VRAM word $01A5; title_logo.json"
+    },
+    {
+     "id": "menu",
+     "x": 94,
+     "y": 120,
+     "width": 66,
+     "height": 32,
+     "note": "already English in the original"
+    }
+   ]
+  },
+  {
+   "screen": "file_select",
+   "image": "file_select.png",
+   "elements": [
+    {
+     "id": "slot 1",
+     "x": 72,
+     "y": 103,
+     "width": 112,
+     "height": 32,
+     "note": "text built in RAM ($7E:F000) with the original 16x16 font; year/month/day signs replaced by dots"
+    },
+    {
+     "id": "slot 2",
+     "x": 72,
+     "y": 143,
+     "width": 112,
+     "height": 32,
+     "note": "EMPTY: already English"
+    },
+    {
+     "id": "slot 3",
+     "x": 72,
+     "y": 183,
+     "width": 112,
+     "height": 32,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "screen": "headquarters",
+   "image": "headquarters.png",
+   "elements": [
+    {
+     "id": "h2",
+     "x": 71,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h1",
+     "x": 111,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h0",
+     "x": 151,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    }
+   ]
+  },
+  {
+   "screen": "office_menu",
+   "image": "office_menu.png",
+   "elements": [
+    {
+     "id": "h2",
+     "x": 71,
+     "y": 167,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h4",
+     "x": 71,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h3",
+     "x": 111,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    }
+   ]
+  },
+  {
+   "screen": "records_menu",
+   "image": "records_menu.png",
+   "elements": [
+    {
+     "id": "h0",
+     "x": 71,
+     "y": 167,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h5",
+     "x": 71,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button"
+    },
+    {
+     "id": "h5+h6 (2)",
+     "x": 111,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button, last cell replaced by digit 2"
+    },
+    {
+     "id": "h5+h6 (3)",
+     "x": 151,
+     "y": 183,
+     "width": 33,
+     "height": 14,
+     "note": "button, last cell replaced by digit 3"
+    }
+   ]
+  },
+  {
+   "screen": "sound_room",
+   "image": "sound_room.png",
+   "elements": [
+    {
+     "id": "logo",
+     "x": 80,
+     "y": 160,
+     "width": 88,
+     "height": 40,
+     "note": "BG1 4bpp tiles $10,$26-$2F,$36-$3F,$A9-$C2; sound_logo.json"
+    },
+    {
+     "id": "screen titles",
+     "x": 20,
+     "y": 12,
+     "width": 212,
+     "height": 24,
+     "note": "already English in the original"
+    }
+   ]
+  }
+ ]
+}

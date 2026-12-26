@@ -1,0 +1,60 @@
+83_0316|There's been an incident at a resort industry event being held at Makuhari Messe.{FD}According to the report, a Chimaira suddenly went on a rampage.
+83_0317|Captain, isn't that odd? The Chimaira should be there as part of the event's own security.
+83_0318|Exactly. It was supposed to be on hand in case of a fire or an accident at the venue... Still, Ohta, I'm surprised you knew that.
+83_0319|As a member of Section 2, protecting the peace of this city, it's only natural that I'd know that much. Hahaha!
+83_0320|Oh, please. You just happened to read it in some weekly magazine.{FD}And you only bought that for the pinups.
+83_0321|D-don't be stupid! That's a perfectly good source of information, too!
+83_0322|Anyway, everyone move out!{FD}...So, Ohta. Where is this source of yours? As your captain, I really ought to check it.
+83_0323|C-Captain...
+83_0324|According to the event organizer, the Chimaira's pilot is a part-timer at the security company.
+83_0325|Not a regular employee?
+83_0326|It's cheaper to bring in part-timers just for events than to keep someone on the payroll.
+83_0327|Do we know who he is? What about a motive? Is it terrorism?
+83_0328|We don't know yet. Anyway, you're up against a Chimaira. Don't take it lightly.
+83_0329|Roger. Hiromi, if you would.
+83_0330|Right. Raising her up.
+83_0331|Operator, stop your Labor at once and step down from it immediately.
+83_0332|Shut up! Like hell I'm getting down! What would you people know about how I feel?!
+83_0333|What would we know, he says... But he hasn't told us anything yet.
+83_0334|That's right, I knew it! Nobody ever listens to a word I say!
+83_0335|Asuma, isn't this guy just drunk?
+83_0336|I'm not drunk! I... I blew a million yen on Reiko!
+83_0337|Is Reiko your girlfriend or something?
+83_0338|She's not my "girlfriend or something"! She's Reiko!
+83_0339|Okay, okay. I get it, so please come down from the Labor.
+83_0340|Ohh... Dammit! You're all making fun of me! Where's Reiko? Where is she?!
+83_0341|It's no use. This guy isn't listening at all.
+83_0342|What the hell could his motive be?
+83_0343|I doubt it's someone opposed to the event...{FD}Maybe he was dazzled by the booth girls' swimsuits.
+83_0344|Ahahaha! That sounds like someone we know.
+83_0345|What's that supposed to mean, Shinshi?
+83_0346|In any case, there are a lot of visitors at the venue, so no firing your gun.
+83_0347|I know that!
+83_0348|I'm raising it now. Stay sharp, Ohta.
+83_0349|Attention, operator! Bring your Labor to a halt at once and get down from there!
+83_0350|What's this? It doesn't look like terrorism, at any rate.
+83_0351|Please keep talking to him.
+83_0352|I was an idiot. All because I trusted Reiko...
+83_0353|Because you trusted her, what happened? Let's hear it.
+83_0354|A car, jewelry, clothes, dinners... Before I knew it, I'd spent ten million.{FD}That's how much I loved her, and she was doing it with another guy!
+83_0355|Uh-huh. I see.
+83_0356|Fine, so I'm ugly, I've got no taste and I'm stupid. I know I'm not in her league. That's why I did every last thing she asked me to!
+83_0357|Hmm. Don't you think that's just what she took advantage of?
+83_0358|Shut up! I don't need to hear that from you, you piece of shit!
+83_0359|All right, all right. I get it, so get down from the Labor.
+83_0360|Shut up! To hell with it all now!
+83_0361|Good grief, what a pain in the neck.
+83_0362|Ugh...?
+83_0363|What's wrong, Noa? Don't hold back! You've got way more skill than he does!
+83_0364|R-right. It's just, this Labor's kind of hard to fight.
+83_0365|Ugh!
+83_0366|What's taking you so long? You're fighting a part-timer.
+83_0367|I guess desperation gives a man strength. This one's pretty damn tough!
+83_0368|Damn you, wasting my time like that.
+83_0369|Aah! Reiko, Reikooo! You came back to me, didn't you?
+83_0370|Reiko:\nWho'd ever come back to you? I came to break it off for good. See ya.
+83_0371|Ohh... I can't believe it. Dammiiit!
+83_0372|Why not make a fresh start and find somebody new? Okay?
+83_0373|Reikooo!
+83_0374|He's not listening.
+83_0375|Haah. Good grief.

@@ -1,0 +1,73 @@
+83_0190|Do you all like pigs?
+83_0191|Oh, yes. Grilled pork is so good, isn't it?{FD}Oh! I love hot pot, too!
+83_0192|Are you treating us?
+83_0193|Shinohara, mind your manners. At a time like this you say, "Would you be so kind as to treat us?"
+83_0194|No. Sorry, but you're both a little off.{FD}An overloaded trailer got stopped at a checkpoint, tried to force its way through, and ended up dragging civilian vehicles into it. It's turned into a real mess.
+83_0195|So we're being dispatched to deal with that trailer?
+83_0196|No, not quite.
+83_0197|Captain. The reason you went out of your way to ask about pigs...{FD}You mean we're supposed to catch these?
+83_0198|Bingo.
+83_0199|That's not what you told us at all!
+83_0200|Well, you could take it that way. Seems one of the civilian vehicles happened to be a pig farm truck.
+83_0201|That's practically fraud.
+83_0202|More to the point, if you don't catch those pigs soon, there'll be a traffic jam.
+83_0203|You heard him, Noa. Hurry up and catch them.
+83_0204|Hurry up, you say, but look how many there are! I don't even know how many.
+83_0205|According to the driver, there are eight pigs in all. Please be gentle with them.
+83_0206|I know, Hiromi.
+83_0207|Then I'll raise her up.
+83_0208|Captain. Is our mission...{FD}to catch pigs?
+83_0209|Why do we have to do something like this?
+83_0210|Can't be helped. The dispatch order's already come down.{FD}Besides, we're about the only ones who can pull this off.
+83_0211|According to the driver, there are eight pigs in total.{FD}They're living creatures, so please be careful.
+83_0212|I know that much!
+83_0213|Yes, yes. Raising it now.
+83_0214|Everyone, please, just hold still!
+83_0215|Dammit! Quit scurrying around! Can't you hold still for one second?!
+83_0216|Ah, ah! Izumi, gently, please. Gently.
+83_0217|I know, but... Argh! Hold still!
+83_0218|Hey. Good news.
+83_0219|What is it?
+83_0220|The runaway trailer's been caught, thanks to some helpful citizens. So go ahead and catch those pigs without a care.
+83_0221|Without a care, he says, but this is pretty... Argh! Stop thrashing!
+83_0222|Ah, ah! Ohta, if you grab it that hard...{FD}See? Now it's pooped.
+83_0223|Gwoooooooh!!
+83_0224|Without a care, he says... Why does the glorious Special Vehicles Section 2 have to do this...
+83_0225|Noa. What are you doing?!
+83_0226|Oops. My mistake.
+83_0227|Stop that! Are you trying to kill it?
+83_0228|Grr. If only I could.
+83_0229|Asuma, I caught them all.
+83_0230|All right. Nice work, Noa.
+83_0231|Finally done...
+83_0232|Hmm.
+83_0233|Hey. No praise? After all that hard work.
+83_0234|Well, a few did get away.
+83_0235|You let every one of them get away! Now what?!
+83_0236|Grr. Then you should've done it yourself, Asuma.
+83_0237|Phew. Capture complete!
+83_0238|Good work. Well done.
+83_0239|Damn things, giving me all that trouble.
+83_0240|It wasn't good that some got away.
+83_0241|I did make an effort, but...
+83_0242|When we get back, you're redoing your training. Understood, Officer Ohta?
+83_0243|Ugh...
+83_0244|I didn't hear an answer.
+83_0245|R-roger!
+83_0246|Good work, everyone.
+83_0247|Once in a while I'd like him to show it with something besides words.
+83_0248|Did you say something, Shinohara?
+83_0249|No, sir!
+83_0250|Uh-oh. Asuma's past caring.
+83_0251|I've had my fill of missions like this.
+83_0252|Now, don't say that. Dinner's on me today.
+83_0253|Oh, is that so? Why, thank you very much for the meal, sir!
+83_0254|Honestly, Ohta, you're so easily bought.
+83_0255|Good work. Though letting some get away wasn't great.
+83_0256|The pigs that got away must feel so lost and helpless.{FD}They're delicate creatures to begin with, so I'm a little worried.
+83_0257|Well, no use worrying about it that much.
+83_0258|That wasn't so good, was it? The TV crew got the whole thing on camera.{FD}Division 2's going to be famous all over again.
+83_0259|Chasing pigs is not our proper duty, sir!
+83_0260|Hmm. Taking on a Labor might've been easier.
+83_0261|...*slump*
+83_0262|Well, let's leave the rest to the local police.

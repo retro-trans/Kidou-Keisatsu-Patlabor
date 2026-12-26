@@ -1,0 +1,39 @@
+84_0597|Shinohara. How's it going over there?
+84_0598|What's your situation?
+84_0599|Just what it looks like. It's dead even. Noa's putting up a good fight.
+84_0600|I'm not telling you to win. Just hold them to a draw.
+84_0601|Roger!
+84_0602|Attention, Type 7 operator! You'd better surrender while you still can! ...Not that you're the type to listen.
+84_0603|A-Asuma, you're sapping my strength at a time like this!
+84_0604|Sorry. Noa, today's going to be a bit tough. Hang in there.
+84_0605|A draw's good enough, right? That's easy.
+84_0606|All right. That's the spirit.
+84_0607|I'm only going to say this once. Give yourself up!
+84_0608|Type 7:\n...
+84_0609|Okay, have it your way. I'm not going easy on you!
+84_0610|Noa! This is bad! Fall back for now!
+84_0611|I can still fight!
+84_0612|Please don't push yourself, Izumi. You'll lose if this goes on.
+84_0613|Hiromi's right. Let's regroup!
+84_0614|Ugh... Okay.
+84_0615|I did it. This time I really did it.
+84_0616|That fight could've gone either way.
+84_0617|...???{FD}Huh?{FD}A-Asumaaa!
+84_0618|What's wrong? Noa!
+84_0619|The cockpit's empty! There's nobody in here!
+84_0620|That's impossible! Not so much as a kitten's come out of there!
+84_0621|What's the meaning of this?! Shinshi, do something!
+84_0622|H-hold on a second. I'm looking at it right now!
+84_0623|Please be careful.
+84_0624|There's some kind of remote control device attached. It looks like a really high-performance one.
+84_0625|Who cares about that?! Where's the culprit?!
+84_0626|How should I know?!
+84_0627|Calm down, Officer Ohta.{FD}Officer Shinohara, how is it on your end?
+84_0628|Same here.{FD}It's remote-controlled, but the unit isn't Hishii's or Schaft's. It's an original.
+84_0629|They have far more money and organization than Salamander ever did.{FD}And if they're after Section 2, as the captain says, then they must think a great deal of us.
+84_0630|So, Asuma, what should we do? It looks like we'll have to take the long way back.
+84_0631|You're right. I'll ask the captain.
+84_0632|Huh? What's that truck? It's coming this way.
+84_0633|Whoa!
+84_0634|Waaaah!
+84_0635|Wh-what the hell is that thing?!

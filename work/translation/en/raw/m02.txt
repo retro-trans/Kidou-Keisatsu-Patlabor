@@ -1,0 +1,50 @@
+83_0079|Word is a foreign worker's on a rampage in a modified Labor in Asaka.{FD}There are heavy chemical plants around there, too, so there's a risk of a major explosion.
+83_0080|Why is he rampaging in the first place?
+83_0081|Skimmed wages. Apparently the site bosses gambled the workers' pay away.
+83_0082|Then of course he's angry!
+83_0083|You fool! Anyone who disturbs the peace of the city is a criminal, whatever his reasons!
+83_0084|In any case, we need to settle this quietly before it becomes an international incident.
+83_0085|Sooorry! Unit 1's hydraulic damper still isn't fixed. We'll swap it out right away and catch up, so could you leave this one to Unit 2 and stand by for now?
+83_0086|We have information that the operator is a former Iranian soldier.{FD}What's more, he seems to have planted explosives all over the plant.
+83_0087|An ex-Iranian soldier, huh? Fine by me. I'll fill him full of holes.
+83_0088|Hold on, Ohta. The operator seems to be carrying a detonator. Don't do anything rash.
+83_0089|What?! Then there's no way for me to fight!
+83_0090|Ohta, you need to talk the operator into surrendering. If you fail, it'll be a disaster.
+83_0091|Hmm... It's not my style, but...{FD}Roger, moving in!
+83_0092|We're counting on you, Ohta.
+83_0093|...H-Hello. I am Ohta, policeman. Nice to meet you. And, stop the Labor, OK?
+83_0094|Me Iranian. English, Japanese, only little bit.
+83_0095|Yeah, okay, I see.{FD}Damn, how do you say "I sympathize"?{FD}Uhh. I am so sad, too. Poor you.
+83_0096|Yes, poor me. They trick me. So angry. You, get out. It go boom.
+83_0097|A-all right. Calm down.{FD}I'm on your side. So tell me what happened. I'll do anything I can for you.
+83_0098|Oh, that true?
+83_0099|That's obviously a lie\nIt's true. Trust me
+83_0100|Boss, no give me money. I work very much.
+83_0101|Huh? What did he say?
+83_0102|I worked, but boss won't pay\nBoss was ill. I hit him, got paid
+83_0103|Even if your boss won't pay you, you can't go doing something this reckless.
+83_0104|Children wait in my country. ...Hungry. Me, desperate.
+83_0105|Grr, now what did he say?
+83_0106|I'm desperate, for my kids\nI cramped up like a hungry kid
+83_0107|I see... I understand how you feel. But what should I do for you?
+83_0108|What I worked, you bring for me. Boss's money, money.
+83_0109|I see, so that's what he means...
+83_0110|I didn't take boss's money\nGet my money from the boss
+83_0111|All right. I'll take care of it somehow, so shut down your Labor.
+83_0112|Really?! I can trust you?
+83_0113|Of course. Leave it to me\nNaturally! I'm Isao Ohta!!
+83_0114|Oh, policeman. You true Japanese man.{FD}Samurai, shogun, Fuji, sakura... I leave everything to you.
+83_0115|Sergeant, was that all right?
+83_0116|Well done, Ohta.
+83_0117|Is that so? Hmm, but still...
+83_0118|Shame I couldn't fire my gun\nThat wasn't enough for me...
+83_0119|Whoooa! D-don't do anything hasty!
+83_0120|You get my money back for me?
+83_0121|Y-yeah. Leave it to me. ...Or so I said, but...{FD}Captain, what do I do?
+83_0122|Why not go collect it for him?
+83_0123|Captain, I'm just a local civil servant. Debt collecting is yakuza work...
+83_0124|Ohta, you are god. Children in my country happy, too.
+83_0125|Sergeant...
+83_0126|That persuasion earlier was splendid. Why not go about it the same way?
+83_0127|All right, everyone. We'll leave the rest to Ohta and pull out.
+83_0128|C-Captaaain!

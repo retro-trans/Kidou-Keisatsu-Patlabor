@@ -1,0 +1,42 @@
+83_0037|Everybody here?{FD}A drunk worker's on a rampage in a Labor at a construction site in Kiba, Koto Ward. Division 2 is moving out right away.
+83_0038|According to the site foreman, the drunk got caught drinking on the job and was fired on the spot. There's no telling what a drunk will do, so bring him in quick.
+83_0039|Listen up, Noa. The Labor's a Hishii Bulldog. It's just a work model. It shouldn't give you any trouble.
+83_0040|I know, I know.
+83_0041|Raising her up.
+83_0042|The Labor is a Hishii Bulldog.{FD}He's very drunk, so I'm worried about the people around him and about him, too. Finish this as quickly as you can.
+83_0043|Roger!
+83_0044|Raising it now.
+83_0045|Hold on, Noa! The operator's saying something.
+83_0046|Dammit, you bastards... *hic*... So I had a drink, *hic*... and you go and fire me! You don't know a thing about how I feel... Masakooo! Come back to me! It was all my fau...
+83_0047|Hm?
+83_0048|...Urp. Bleeargh.
+83_0049|Waaah! W-wait, time out!
+83_0050|Hold on, Ohta. The operator seems to be saying something.
+83_0051|What's that?
+83_0052|Gwaah! He actually did it!
+83_0053|You bastard, what the hell're you doing?! Dammit, my head's spinnin'...
+83_0054|Operator, stop your Labor at once and step down immediately.
+83_0055|Shut up! Like hell I'm getting down. Masakooo!
+83_0056|Please, forgive me already... It was my fault. So please come back to me. Masakooo!
+83_0057|Who's Masako?
+83_0058|Don't ask me.
+83_0059|Operator, stop your Labor and step down at once.
+83_0060|Shut up! Like hell I'm getting down, you tax thief!
+83_0061|What was that?! I go easy on you and you get cocky!
+83_0062|Who is this Masako, Sergeant?
+83_0063|Who knows?
+83_0064|Please, no more!
+83_0065|All right, that's it, Noa.
+83_0066|That's enough, Ohta.
+83_0067|Ohh... Masako...
+83_0068|You've been going on about Masako this whole time. Who is she?
+83_0069|My wife.
+83_0070|Foreman:\nHe's a good guy normally, but once he gets some liquor in him, well... Today he was drinking on the job and tearing the place up. Even I couldn't look after him anymore, so I had to let him go.
+83_0071|So, what about Masako?
+83_0072|...She ran off. She up and left me!
+83_0073|Foreman:\nWith drinking habits that bad, sure. Even a wife runs out of patience.
+83_0074|Then you'll just have to quit drinking.
+83_0075|Ma-sa-kooo!
+83_0076|Sheesh. I don't know what to say...
+83_0077|This is as far as our job goes. C'mon, we're heading back.
+83_0078|So it was your own fault all along. And you took it out on everyone else!
