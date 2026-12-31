@@ -1,4 +1,4 @@
-# Coverage - build 0.2.2
+# Coverage - build 0.8.0
 
 ## Translation
 | Category | Source | Records | Status |

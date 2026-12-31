@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.0 (2026-12-31) - first public release
+- The game is the same as 0.2.3 except for the version tag inside the ROM and its checksum.
+- Checks repeated: 1,686 strings, 1,615 dialogue pages and 286 cutscene lines match. An in-game save from 0.2.3 loads.
+- Released as an xdelta patch for the Japanese ROM. Added the licenses: PolyForm Noncommercial for the tools, CC BY-NC 4.0 for the translation.
+
+## 0.2.3 (2026-12-26) - map label style, local only, not released
+- The base label on the Tokyo map is now bold yellow with a black edge, chosen by the project lead, and reads "SV. II". The original's pixels show "SV.II" with one dot, after the V.
+- Only the label's picture changed. Text checks repeated: 1,615 dialogue pages and 286 cutscene lines match. Seen on day and night maps and during a sortie.
+
 ## 0.2.2 (2026-12-26) - map label as text, local only, not released
 - The base label on the Tokyo map now reads "S.V II" in the dialogue font, white with a black edge. It replaces the "SV2" drawing of 0.2.1.
 - The label painted on the map is covered with plain water and the new one is two sprites, so the map's 1.6x stretch no longer distorts it.

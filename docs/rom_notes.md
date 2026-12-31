@@ -78,7 +78,7 @@ but it has not been proven. See "Hardware risks" below.
 | Headquarters buttons (6 + digits 2, 3) | list entry `$81:EC59`, VRAM word `$4D00`, length `$C00` | same |
 | Title logo | Mode 7 tiles 1-`$7F`, `$D6`-`$EA`; map entry `$81:F825` = width, height, VRAM word, source | own tiles and map in bank `$B7`, built from the game's English logo (tiles `$80`-`$D5`) |
 | Sound Room logo | list entry `$81:ECB1`, 4bpp tiles `$10`, `$26`-`$2F`, `$36`-`$3F`, `$A9`-`$C2` | same method |
-| Base label on the Tokyo map | Mode 7 tiles 202-207 (24x16 px, compressed in the ROM), list entry `$81:EC20` | tiles replaced with water by hook `$82:B969`; "S.V II" drawn as two 16x16 sprites (tiles `$130`/`$132`, date palette) by hook `$80:9345`; data in bank `$B7` |
+| Base label on the Tokyo map | Mode 7 tiles 202-207 (24x16 px, compressed in the ROM), list entry `$81:EC20` | tiles replaced with water by hook `$82:B969`; "SV. II" (original: "SV.II") drawn as two 16x16 sprites (tiles `$130`/`$132`, date palette) by hook `$80:9345`; data in bank `$B7` |
 | (label risks) | 640 bytes are sent while the screen is blanked; flag byte `$7E:1C18` (looked unused in the RAM audit); two extra sprites per map frame | not tested on real hardware. During a sideways scroll the label can drift a few pixels from the base marker for a moment |
 | Save date (year/month/day signs) | string `$81:F28A`, drawn with the original 16x16 font | three font glyphs (`$0C2`, `$288`, `$06B`) redrawn as `.` `.` and blank |
 

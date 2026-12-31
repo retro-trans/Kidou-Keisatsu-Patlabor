@@ -5,9 +5,9 @@ Savestates are in `work/emulator/states`, screenshots in `work/emulator/shots`.
 
 | Task | Command |
 | --- | --- |
-| Build | `python tools/build.py 0.2.2` |
-| Check a built ROM (strings, changed bytes, checksum) | `python tools/verify_rom.py work/output/Patlabor_EN_0.2.2.sfc` |
-| Follow the base label on the sortie maps | `python tools/check_map_label.py work/output/Patlabor_EN_0.2.2.sfc 2 5 12` (case index, 0 = case 1) |
+| Build | `python tools/build.py 0.8.0` |
+| Check a built ROM (strings, changed bytes, checksum) | `python tools/verify_rom.py work/output/Patlabor_EN_0.8.0.sfc` |
+| Follow the base label on the sortie maps | `python tools/check_map_label.py work/output/Patlabor_EN_0.8.0.sfc 2 5 12` (case index, 0 = case 1) |
 | Draw every dialogue page in the running game and compare tiles | `python tools/verify_dialogue.py <rom>` (needs `talk.mss`) |
 | Draw every cutscene line in the running game and compare pixels | `python tools/verify_cutscenes.py <rom>` (needs `en_a.mss` from the same build: run `python tools/make_states.py <rom> boot` first) |
 | Play the opening of all 21 cases, screenshots + RAM guard | `python tools/tour_all.py <rom> [first last]` -> `shots/all_NN` |

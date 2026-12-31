@@ -15,30 +15,49 @@ or the next, please join my Discord:
 
 ## Play it
 
-**No patch has been released yet.** The current build is 0.2.2, and it is still
-being tested. It covers the dialogue, cutscenes, case titles, choices, menu
-buttons, ending, and the title and Sound Room logos.
+The latest release is
+**[v0.8.0](https://github.com/retro-trans/Kidou-Keisatsu-Patlabor/releases/tag/v0.8.0)**,
+the first public one. It puts the dialogue, cutscenes, case titles, choices,
+menu buttons, ending, and the title and Sound Room logos in English.
 
-You can build it now from your own copy of the game. See
-[Translate it](#translate-it).
+### Apply
+
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest),
+choose **Automatic**, and click **Refresh catalog**. Select your Japanese `.sfc`
+file, choose **Latest**, and click **Patch**.
+
+To patch by hand, use Delta Patcher or xdelta3 and keep checksum verification on.
+
+| Platform | Edition | Required input | Patch |
+| --- | --- | --- | --- |
+| Super Famicom | Japan | Japanese cartridge dump, uncompressed `.sfc` with no copier header, 1,572,864 bytes | `Kidou-Keisatsu-Patlabor-English-v0.8.0.xdelta` |
+
+    xdelta3 -d -s "Kidou Keisatsu Patlabor (Japan).sfc" Kidou-Keisatsu-Patlabor-English-v0.8.0.xdelta "Kidou Keisatsu Patlabor (English v0.8.0).sfc"
+
+| | Japanese ROM | English v0.8.0 |
+| --- | --- | --- |
+| Size | 1,572,864 bytes | 2,097,152 bytes |
+| CRC32 | `0BAC88BB` | `EA4F2E3F` |
+| SHA-1 | `a2bd5fdad41f4687b882c52c040226da0dfcf10e` | `4a8d16405834c2d88787cdd8f5f426089294c045` |
+
+If your file is 512 bytes larger, it has a copier header. Remove the header first.
+
+**Start from power-on.** Do not load an emulator save state from the Japanese
+game, because it keeps old data in memory. Saves made in the Japanese game have
+not been tested, so back yours up first.
 
 ## Translate it
 
 You need Python 3 and your own dump of the Japanese cartridge, without a copier
 header. Put it in the project folder as `Kidou Keisatsu Patlabor (Japan).sfc`.
-
-| | Source ROM |
-| --- | --- |
-| Size | 1,572,864 bytes |
-| CRC32 | `0BAC88BB` |
-| SHA-1 | `a2bd5fdad41f4687b882c52c040226da0dfcf10e` |
+Its size and checksums are in the table [above](#apply).
 
 ```sh
 python tools/extract_text.py                                      # read the Japanese text from your ROM
 #   ... edit the English in work/translation/en/raw/*.txt ...
 mkdir -p work/output
-python tools/build.py 0.2.2                                       # build the English ROM
-python tools/verify_rom.py work/output/Patlabor_EN_0.2.2.sfc      # never skip this
+python tools/build.py 0.8.0                                       # build the English ROM
+python tools/verify_rom.py work/output/Patlabor_EN_0.8.0.sfc      # never skip this
 ```
 
 Each line in `work/translation/en/raw/` starts with its record ID. Keep the ID
@@ -49,7 +68,7 @@ names and layout limits.
 To make a patch from your build:
 
 ```sh
-python tools/bps.py make "Kidou Keisatsu Patlabor (Japan).sfc" work/output/Patlabor_EN_0.2.2.sfc Patlabor_EN_0.2.2.bps
+python tools/bps.py make "Kidou Keisatsu Patlabor (Japan).sfc" work/output/Patlabor_EN_0.8.0.sfc Patlabor_EN_0.8.0.bps
 ```
 
 ## What is here
@@ -87,6 +106,11 @@ This is an unofficial fan translation. The game belongs to its owners, credited
 on its title screen as HEADGEAR, EMOTION, TFC, SHOGAKUKAN and BEC. This
 repository has no ROM and no dump of the Japanese script. You supply your own
 copy of the game.
+
+You are welcome to fork this, change it, or translate the game into another
+language, as long as it is noncommercial and you give credit. The tools use the
+PolyForm Noncommercial license and the translation uses CC BY-NC 4.0. See
+[LICENSE.md](LICENSE.md).
 
 ## Credits
 
